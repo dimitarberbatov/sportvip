@@ -924,6 +924,18 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1
 #KODIPROP:inputstream.adaptive.license_key=42d037632738d5ab9ceab3c7bf34bb3d:92f0994a5d3c1f4b71df4160fdc687b4
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kakccnursa/out/v1/fd145d5e3bd2484498077b0306467ada/cenc.mpd
 
+#EXTINF:-1 tvg-id="SKY TOP EVENT " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", SKY TOP EVENT - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 tvg-id="SKY TOP EVENT " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", SKY TOP EVENT - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
 
 
 ===================================
