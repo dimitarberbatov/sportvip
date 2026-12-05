@@ -915,7 +915,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #EXTINF:-1 tvg-id="Peacock " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", Peacock AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc
+#KODIPROP:inputstream.adaptive.license_key=6a886a4d0dfdc79b45473ae44c04cfda:f266a4e379dfae9bab14dbb5fbbf51ff
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd
 
 #EXTINF:-1 tvg-id="PARAMOUNT+ " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+ - AQ
@@ -930,11 +930,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kakccnursa/out/v1
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 tvg-id="SKY TOP EVENT " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", SKY TOP EVENT - AQ
+#EXTINF:-1 tvg-id="LaLiga Hypermotion " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", LaLiga Hypermotion
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 
 
