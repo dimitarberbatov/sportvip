@@ -912,11 +912,17 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 
 ===================================
 
-#EXTINF:-1 tvg-id="Peacock " tvg-logo="https://i.ibb.co/J8mRpf6/peacock-beveled-logo.jpg" group-title="🌟SPORTS UPDATE🌟", Peacock MPD
+#EXTINF:-1 tvg-id="Peacock " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", Peacock MPD
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/imrqqctlqg/out/v1/a98ed68176e84953a0b557ad1da293a8/cenc.mpd
+
+#EXTINF:-1 tvg-id="DAZN Sport " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", DAZN Sports MPD
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d33rymgffs/out/v1/7b2771da8a0c4f05b36e0f2e3b4cebf8/cenc.mpd
 
 ===================================
 
