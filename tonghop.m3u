@@ -912,7 +912,7 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 
 ===================================
 
-#EXTINF:-1 tvg-id="Peacock " tvg-logo="https://ibb.co/LBYzgLj" group-title="🌟SPORTS UPDATE🌟", Peacock MPD
+#EXTINF:-1 tvg-id="Peacock " tvg-logo="https://i.ibb.co/J8mRpf6/peacock-beveled-logo.jpg" group-title="🌟SPORTS UPDATE🌟", Peacock MPD
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=821d9f67965b36b2cdd155b93a437aa5:dd691eaa2303c32645f49233fec00fdc
