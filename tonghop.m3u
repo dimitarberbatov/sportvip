@@ -2806,15 +2806,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 =====================================================
 
-#EXTINF:-1 group-title="🌟SPORTS aspaltvpasti🌟" tvg-uid="28463ea187c2a097ccd11272a3fc7f92" data-source="Gremani" tvg-logo="https://promo.matchtv.ru/img/brandbook/logo-match-bw.svg", MATCH TV 1 
-http://stream.mcquack.net/130/index.m3u8
-
-#EXTINF:-1 group-title="🌟SPORTS aspaltvpasti🌟" tvg-uid="918474e98bd45af70ef10c7b0b012e08" data-source="Gremani" tvg-logo="https://promo.matchtv.ru/img/brandbook/logo-match-bw.svg", MATCH TV 2 
-http://stream.mcquack.net/142/index.m3u8
-
-#EXTINF:-1 group-title="🌟SPORTS aspaltvpasti🌟" tvg-uid="cca0c0eb4e02544aee3f9a1a81fbbae8" data-source="Gremani" tvg-logo="https://promo.matchtv.ru/img/brandbook/logo-match-bw.svg", MATCH TV 3 
-http://stream.mcquack.net/185/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORT-TV 1
 http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179120
 
@@ -2829,15 +2820,6 @@ http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179126
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ldsp6c1700902696.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORT-TV 5
 http://lite1kh.com:80/190799414865/CDt6HaugYo2jLWl/179129
-
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mqed821604073947.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORT KLUB SI 1
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL1.m3u8
-
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/axtu9e1604073980.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORT KLUB SL 2
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL2.m3u8
-
-#EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/0swmzk1604074014.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORT KLUB SI 3
-https://raw.githubusercontent.com/B-inal-123/s-eropa/inal-22/SportKlubSL3.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TP8V8PK.png" group-title="🌟SPORTS aspaltvpasti🌟", SPORTV AO VIVO
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
