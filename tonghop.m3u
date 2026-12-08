@@ -24,6 +24,48 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/u7pyhe5khq/out/v1
 #KODIPROP:inputstream.adaptive.license_key=10eefd18e7d6eacbc883574c63522dc6:303720cbcee240cb2e7b0494169601ab
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zqxovvel7b/out/v1/b2b851a870524ef09baef85e1da6c46f/cenc.mpd
 
+#EXTINF:-1 tvg-id="PARAMOUNT3 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+3 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d4eb980cf988e3076116e7ed60451606:aaf7ffa1f6880bccf701f4ad8c35365a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/catqnkma2g/out/v1/5e1635b6920d480587a732749dc2d5af/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT4 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+4 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT5 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+5 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e249c09de17f39af2b615e79871199d2:c556b79fd98631e859f992ea1a2cc255
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT6 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+6 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=50940476b5f7f79abd26136265bcbe77:e211fb6c1ed269e8740b4ea93b8d2cbb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ithc3fpv3d/out/v1/e743da44eb8c4a2f9748a86f1a2e36d5/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT7 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+7 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5399217c0ce5a05cecc1b20df0725410:7523817f0afe1d137081c0ae929a8ed7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wrfbhxf7qa/out/v1/26e041ef483344419409c266d47b9e74/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT8 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+8 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4ac337f8da0af5839cb3c6c4c2ab980:9458c5ebe84740ca2f4f7279fc3c55a2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4hvm3rqvmh/out/v1/19cdcbd5ab864561b21dbdd7102bdb71/cenc.mpd
+
+#EXTINF:-1 tvg-id="PARAMOUNT9 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PARAMOUNT+9 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=813f7e9dcb1db493862e7ca640911004:7e5513acabc6ab987e6d004ff019b4c2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wogigzyyhr/out/v1/bf85aac6801e4deb862b3b01ead557e5/cenc.mpd
+
 #EXTINF:-1 tvg-id="VIX " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", VIX SPANISH - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
