@@ -95,13 +95,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
-#EXTINF:-1 tvg-id="TNT SPORTS 4 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", TNT SPORTS 4 - AQ
+#EXTINF:-1 tvg-id="TNT SPORTS 1 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 tvg-id="TNT SPORTS 3 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", TNT SPORTS 3 - AQ
+#EXTINF:-1 tvg-id="TNT SPORTS 4 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", TNT SPORTS 4 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
@@ -169,15 +169,6 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 
 #EXTINF:-1 tvg-id="migu" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", Migu - AFC Champions League Elite
 https://hdl4.hzzdkj.cn/live/30205969.m3u8
-
-#EXTINF:-1 tvg-id="TEN SPORTS HD" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="UNITE8 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", UNITE8 SPORTS - IN
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
 #EXTINF:-1 tvg-id="CBS " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", CBS SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
