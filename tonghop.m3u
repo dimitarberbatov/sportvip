@@ -124,9 +124,6 @@ https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ
 #EXTINF:-1 tvg-id="beIN XTRA" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", beIN XTRA - AQ
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https
 
-#EXTINF:-1 tvg-id="SETANTASPORTS" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", SETANTA SPORTS AQ
-https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8
-
 #EXTINF:-1 tvg-id="TNT SPORTS 1 " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -277,11 +274,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 #KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
-#EXTINF:-1 tvg-id="MEWATCH " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", MEWATCH AQ
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=91b9592c819246c68b3b08a1fe08ba22:fa0d80dfd865b34077bae44cd4a0c5e6
-https://hoast-plm.shop/playztv/links.php?id=mewatch5.mpd
+
 
 ================================
 
