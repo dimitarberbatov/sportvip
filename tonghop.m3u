@@ -295,6 +295,34 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #KODIPROP:inputstream.adaptive.license_key=d185684e2330de5bea436daa094a5e86:014f0116154f5bf0050e03a6b0a23157
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/72sjo8hygl/out/v1/3079be34d72a4985852d299a02406a0c/cenc.mpd
 
+#EXTINF:-1 tvg-id="TEN SPORTS" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="DAZNS " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9472e32594dd94354eafff2f13490aca:887a7258c51d93c30b3a882ea4293ba0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gzkomejr5w/out/v1/e7ccde992da64a4491b68c840f540e56/cenc.mpd
+
+#EXTINF:-1 tvg-id="PRIME " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", PRIME VIDEO - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
+
+#EXTINF:-1 tvg-id="AD SPORTS " tvg-logo="" group-title="🌟SPORTS UPDATE🌟", AD SPORTS EN/AR - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
+https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
+
+#EXTINF:-1 tvg-id="Sky Sports+" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", Sky Sports+
+https://tims-001.servehttp.com/main/secure/e461e4bfca05a93491de611952a83edc051f2e1fbe42e1e2812175ef37c35686/1797018385/skysportsplus-uk.m3u8
+
+
+
+
+
 ================================
 
 
