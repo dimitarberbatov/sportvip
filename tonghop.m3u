@@ -4119,38 +4119,3 @@ https://livesport.io.vn/ott/vstb.php?id=be9fr
 #EXTINF:-1 tvg-id="beIN.SPORTS.MAX.10.fr" group-logo="https://upload.wikimedia.org/wikipedia/commons/a/a4/Animated-Flag-France.gif" tvg-logo="https://livesport.io.vn/logo/sport/m10.png" group-title="FRANCE SPORTS" ,BEIN SPORTS 10 MAX
 https://livesport.io.vn/ott/vstb.php?id=sky8nz&fresh=1
 
-#EXTINF:-1 tvg-id="FS1.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/fs1.png" group-title="US SPORTS" ,FOX SPORTS 1
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="FS2.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/fs2.png" group-title="US SPORTS" ,FOX SPORTS 2
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-2/index.m3u8
-
-#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fox-soccer-plus-56.png" group-title="US SPORTS" ,FOX SOCCER PLUS
-https://livesport.io.vn/ott/play.php?id=fsplus
-
-#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fox-deportes-62.png" group-title="US SPORTS" ,FOX DEPORTES
-https://livesport.io.vn/ott/play.php?id=fsdeportes
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/espn.png" group-title="US SPORTS" ,ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/espn2.png" group-title="US SPORTS" ,ESPN 2
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/espnu.png" group-title="US SPORTS" ,ESPN U
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNEWS.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/espnews.png" group-title="US SPORTS" ,ESPN NEWS
-https://livesport.io.vn/ott/vstb.php?id=espnews
-
-#EXTINF:-1 tvg-id="ESPN.Deportes.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-espn-deportes-58.png" group-title="US SPORTS" ,ESPN DEPORTES
-https://livesport.io.vn/ott/vstb.php?id=espndeportes
-
-#EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/bxtra.png" group-title="US SPORTS" ,BEIN US
-https://livesport.io.vn/ott/vall.php?id=beinus
-
-#EXTINF:-1 group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://livesport.io.vn/logo/sport/bxtraes.png" group-title="US SPORTS" ,BEIN ES
-https://livesport.io.vn/ott/vall.php?id=beinxtra
-
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" group-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/Animated-Flag-USA.gif" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-usa-network-74.png" group-title="US SPORTS" ,USA NETWORK
-https://livesport.io.vn/ott/play.php?id=usa
