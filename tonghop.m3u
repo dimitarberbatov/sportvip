@@ -85,9 +85,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 tvg-id="SKY SPORTS+" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", SKY SPORTS+
-https://tims-001.servehttp.com/main/secure/65240279a2c8f307e6dc96a290d6c7bec6f7c0849dff46730aa15e9212ed0656/1797054320/skysportsplus-uk.m3u8
-
 #EXTINF:-1 tvg-id="SKY SPORTS EPL" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", SKY SPORTS EPL
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
 
@@ -316,8 +313,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yy
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
-#EXTINF:-1 tvg-id="Sky Sport 4 NZ" group-title="🌟SPORTS UPDATE🌟" tvg-logo="", Sky Sport 4 NZ
-https://matchora.cyou/_e/matchora-edge.newpee.workers.dev/hls/2024775/index.m3u8?t=MjAyNDc3NXwxNzk3MDQ2MTkyfHx8fDZjN2ViNmY0.Ys_KH3btST7FrNc2B5kbsGoFfsOUCVcp14m58x09Khc
 
 
 ================================
