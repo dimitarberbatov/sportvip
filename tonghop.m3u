@@ -1,91 +1,6 @@
 #EXTM3U url-tvg="https://tv.ngoibut-cachmang.workers.dev/epgc.xml,https://epg-coocaa.vercel.app/light-epg.xml.gz,https://epg-coocaa.vercel.app/light-epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz"
 
 
-#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",beIN SPORTS XTRA en Espanol
-https://bein-esp-xumo.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Espn 🇧🇷
-http://45.235.37.226/espnhd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",ESPN 2
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Espn 2 🇧🇷
-http://45.235.37.226/espn2hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Espn 3 🇧🇷
-http://45.235.37.226/espn3hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNPremium.ar_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",ESPN Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-
-#EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Fox Deportes
-https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Fox Sports
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-logo="https://i.imgur.com/O9BapV9.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Fox Sports 1
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="FS2.HD.us2" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s33178_dark_360w_270h.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Fox Sports 2
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cache0.wonvt.st/live/13r6cob1fh05tc1261qhx/master.m3u8
-
-#EXTINF:-1 tvg-id="Futbol.tj" tvg-logo="https://i.imgur.com/RngmCDn.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Futbol
-http://185.121.1.163:8083/FootballHD/index.m3u8
-
-#EXTINF:-1 tvg-id="OkkoFutbol.ru" tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/8986.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Okko Futbol
-http://178.124.179.122:8080/Setanta1/index.m3u8
-
-#EXTINF:-1 tvg-id="7238" tvg-logo="https://i.imgur.com/zlJK7ca.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Setanta Sports 1 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/234/index.m3u8
-
-#EXTINF:-1 tvg-id="7239" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/Setanta_Sports_2_2021.svg/revision/latest?cb=20230805211818" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Setanta Sports 2 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/235/index.m3u8
-
-#EXTINF:-1 tvg-id="Sky.Sport.Top.Event.de" tvg-logo="https://i.imgur.com/kQ6cVNx.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Sky Sport Top Event
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://94.130.48.67:8042/stream/50/index.m3u8
-
-#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Spiler 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler1/index.m3u8
-
-#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Spiler 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler2/index.m3u8
-
-#EXTINF:-1 tvg-id="iptv36.tsports" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",T Sports 7
-https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao", TNT Sports Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
-
-#EXTINF:-1 tvg-id="Win.Sports.co" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Win Sports
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-
-#EXTINF:-1 tvg-id="2044" tvg-logo="https://i.imgur.com/XS2BB02.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Матч! Футбол 1
-http://stream.mcquack.net/130/index.m3u8
-
-#EXTINF:-1 tvg-id="1042" tvg-logo="https://i.imgur.com/WhdGfSo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Матч! Футбол 2
-http://stream.mcquack.net/142/index.m3u8
-
-#EXTINF:-1 tvg-id="2005" tvg-logo="https://i.imgur.com/P2ReH1u.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📡| Thể Thao",Матч! Футбол 3
-http://stream.mcquack.net/185/index.m3u8
-
-
-=====================================================
-
 #EXTINF:-1 tvg-id="Fubo " tvg-logo="" group-title="📺SPORTS UPDATE📺", Fubo
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -410,9 +325,44 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yy
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
+#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="" group-title="📺SPORTS UPDATE📺",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="" group-title="📺SPORTS UPDATE📺",beIN SPORTS XTRA en Espanol
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 🇧🇷
+http://45.235.37.226/espnhd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN 2
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 2 🇧🇷
+http://45.235.37.226/espn2hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 3 🇧🇷
+http://45.235.37.226/espn3hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNPremium.ar_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
+#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="" group-title="📺SPORTS UPDATE📺",Spiler 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler1/index.m3u8
+
+#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="" group-title="📺SPORTS UPDATE📺",Spiler 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler2/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="" group-title="📺SPORTS UPDATE📺", TNT Sports Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 
 
 ================================
+
 
 #EXTINF:-1 tvg-id="tv360plus1" group-title="📺TV360📺" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
