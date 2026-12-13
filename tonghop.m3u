@@ -85,9 +85,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 tvg-id="SKY SPORTS EPL" group-title="📺SPORTS UPDATE📺" tvg-logo="", SKY SPORTS EPL
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-
 #EXTINF:-1 tvg-id="SportDigital FussBall " tvg-logo="" group-title="📺SPORTS UPDATE📺", SportDigital FussBall
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -129,15 +126,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
-
-#EXTINF:-1 tvg-id="beIN SPORTS HD" group-title="📺SPORTS UPDATE📺" tvg-logo="", beIN SPORTS HD
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https
-
-#EXTINF:-1 tvg-id="beIN XTRA" group-title="📺SPORTS UPDATE📺" tvg-logo="", beIN XTRA - AQ
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https
-
-#EXTINF:-1 tvg-id="beINXTRA" group-title="📺SPORTS UPDATE📺" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s113143_dark_360w_270h.png", beIN SPORTS XTRA
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNT SPORTS 1 " tvg-logo="" group-title="📺SPORTS UPDATE📺", TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -325,41 +313,6 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yy
 #KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
-#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="" group-title="📺SPORTS UPDATE📺",A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="" group-title="📺SPORTS UPDATE📺",beIN SPORTS XTRA en Espanol
-https://bein-esp-xumo.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 🇧🇷
-http://45.235.37.226/espnhd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN 2
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 2 🇧🇷
-http://45.235.37.226/espn2hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="" group-title="📺SPORTS UPDATE📺",Espn 3 🇧🇷
-http://45.235.37.226/espn3hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNPremium.ar_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-logo="" group-title="📺SPORTS UPDATE📺",ESPN Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-
-#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="" group-title="📺SPORTS UPDATE📺",Spiler 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler1/index.m3u8
-
-#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="" group-title="📺SPORTS UPDATE📺",Spiler 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.7.14/live/spiler2/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="" group-title="📺SPORTS UPDATE📺", TNT Sports Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
-
 #EXTINF:-1 data-source="Manual" group-title="📺SPORTS UPDATE📺" tvg-logo="https://i.ibb.co/ccwZ7DLJ/fox-one-logo.jpg" tvg-uid="8a4953b152ce41bf62065f2d247e0616",FOX ONE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
@@ -368,6 +321,497 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b788
 
 ================================
 
+
+#EXTINF:-1 tvg-id="SKY SPORTS EPL" group-title="📺SPORTS m3u8📺" tvg-logo="", SKY SPORTS EPL
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
+
+#EXTINF:-1 tvg-id="beIN SPORTS HD" group-title="📺SPORTS m3u8📺" tvg-logo="", beIN SPORTS HD
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https
+
+#EXTINF:-1 tvg-id="beIN XTRA" group-title="📺SPORTS m3u8📺" tvg-logo="", beIN XTRA - AQ
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https
+
+#EXTINF:-1 tvg-id="beINXTRA" group-title="📺SPORTS m3u8📺" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s113143_dark_360w_270h.png", beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="" group-title="📺SPORTS m3u8📺",A Spor
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="" group-title="📺SPORTS m3u8📺",beIN SPORTS XTRA en Espanol
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="" group-title="📺SPORTS m3u8📺",ESPN
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="" group-title="📺SPORTS m3u8📺",Espn 🇧🇷
+http://45.235.37.226/espnhd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="" group-title="📺SPORTS m3u8📺",ESPN 2
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="" group-title="📺SPORTS m3u8📺",Espn 2 🇧🇷
+http://45.235.37.226/espn2hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="" group-title="📺SPORTS m3u8📺",Espn 3 🇧🇷
+http://45.235.37.226/espn3hd/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNPremium.ar_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-logo="" group-title="📺SPORTS m3u8📺",ESPN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
+#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="" group-title="📺SPORTS m3u8📺",Spiler 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler1/index.m3u8
+
+#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="" group-title="📺SPORTS m3u8📺",Spiler 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/spiler2/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="" group-title="📺SPORTS m3u8📺", TNT Sports Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="ALB: EUROSPORT 1" tvg-logo="" group-title="📺SPORTS m3u8📺",ALB: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/158027
+#EXTINF:-1 tvg-id="" tvg-name="AR: IRAQIA SPORT" tvg-logo="https://docdog.top/logo/countries/arab/iraqiasport.png" group-title="📺SPORTS m3u8📺",AR: IRAQIA SPORT
+http://31.43.191.125:8080/restream/restream/6578
+#EXTINF:-1 tvg-id="" tvg-name="AR: KSA SPORT 1" tvg-logo="https://docdog.top/logo/countries/arab/ksasport1.png" group-title="📺SPORTS m3u8📺",AR: KSA SPORT 1
+http://31.43.191.125:8080/restream/restream/6718
+#EXTINF:-1 tvg-id="" tvg-name="AR: KSA SPORT 2" tvg-logo="https://docdog.top/logo/countries/arab/ksasport2.png" group-title="📺SPORTS m3u8📺",AR: KSA SPORT 2
+http://31.43.191.125:8080/restream/restream/6719
+#EXTINF:-1 tvg-id="" tvg-name="AR: KSA SPORT 4" tvg-logo="https://docdog.top/logo/countries/arab/ksasport4.png" group-title="📺SPORTS m3u8📺",AR: KSA SPORT 4
+http://31.43.191.125:8080/restream/restream/6721
+#EXTINF:-1 tvg-id="" tvg-name="AR: LIBYA SPORT TV HD" tvg-logo="https://docdog.top/logo/countries/arab/libyasport.png" group-title="📺SPORTS m3u8📺",AR: LIBYA SPORT TV HD
+http://31.43.191.125:8080/restream/restream/6880
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 2" tvg-logo="https://docdog.top/logo/countries//argentina/espn-2-ar.png" group-title="📺SPORTS m3u8📺",ARG: ESPN 2
+http://31.43.191.125:8080/restream/restream/4758
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN 3" tvg-logo="https://docdog.top/logo/countries//argentina/espn-3-ar.png" group-title="📺SPORTS m3u8📺",ARG: ESPN 3
+http://31.43.191.125:8080/restream/restream/4759
+#EXTINF:-1 tvg-id="" tvg-name="ARG: ESPN PREMIUM" tvg-logo="" group-title="📺SPORTS m3u8📺",ARG: ESPN PREMIUM
+http://31.43.191.125:8080/restream/restream/4828
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 1" tvg-logo="https://asiagrandiptv.us/logo/foxsports.png" group-title="📺SPORTS m3u8📺",ARG: FOX SPORTS 1
+http://31.43.191.125:8080/restream/restream/4764
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 2" tvg-logo="https://asiagrandiptv.us/logo/foxsport2.png" group-title="📺SPORTS m3u8📺",ARG: FOX SPORTS 2
+http://31.43.191.125:8080/restream/restream/4765
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS 3" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-3-ar.png" group-title="📺SPORTS m3u8📺",ARG: FOX SPORTS 3
+http://31.43.191.125:8080/restream/restream/4766
+#EXTINF:-1 tvg-id="" tvg-name="ARG: FOX SPORTS PREMIUM" tvg-logo="https://docdog.top/logo/countries//argentina/fox-sports-premium-ar.png" group-title="📺SPORTS m3u8📺",ARG: FOX SPORTS PREMIUM
+http://31.43.191.125:8080/restream/restream/4767
+#EXTINF:-1 tvg-id="" tvg-name="ARG: GOLF CHANNEL" tvg-logo="https://docdog.top/logo/countries//argentina/golf-channel-ar.png" group-title="📺SPORTS m3u8📺",ARG: GOLF CHANNEL
+http://31.43.191.125:8080/restream/restream/4771
+#EXTINF:-1 tvg-id="" tvg-name="AR|SPORT: KSA SPORT 3" tvg-logo="https://docdog.top/logo/countries/ar/KSA_SPORT_3.png" group-title="📺SPORTS m3u8📺",AR|SPORT: KSA SPORT 3
+http://31.43.191.125:8080/restream/restream/131050
+#EXTINF:-1 tvg-id="" tvg-name="AU: ESPN 1" tvg-logo="https:/docdog.top/logo/countries/australia/espn-au.png" group-title="📺SPORTS m3u8📺",AU: ESPN 1
+http://31.43.191.125:8080/restream/restream/25026
+#EXTINF:-1 tvg-id="" tvg-name="AU: ESPN 2" tvg-logo="https:/docdog.top/logo/countries/australia/espn-2-au.png" group-title="📺SPORTS m3u8📺",AU: ESPN 2
+http://31.43.191.125:8080/restream/restream/25027
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 501" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-cricket-501-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 501
+http://31.43.191.125:8080/restream/restream/25029
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 502" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-league-502-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 502
+http://31.43.191.125:8080/restream/restream/25030
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 503" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-503-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 503
+http://31.43.191.125:8080/restream/restream/25031
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 504" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-footy-504-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 504
+http://31.43.191.125:8080/restream/restream/25032
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 505" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-505-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 505
+http://31.43.191.125:8080/restream/restream/25033
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 506" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-506-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 506
+http://31.43.191.125:8080/restream/restream/25034
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS 507" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-507-hd-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS 507
+http://31.43.191.125:8080/restream/restream/25035
+#EXTINF:-1 tvg-id="" tvg-name="AU: FOX SPORTS NEWS" tvg-logo="https:/docdog.top/logo/countries/australia/fox-sports-news-au.png" group-title="📺SPORTS m3u8📺",AU: FOX SPORTS NEWS
+http://31.43.191.125:8080/restream/restream/25036
+#EXTINF:-1 tvg-id="" tvg-name="BE: DAZN 1 FR" tvg-logo="" group-title="📺SPORTS m3u8📺",BE: DAZN 1 FR
+http://31.43.191.125:8080/restream/restream/158337
+#EXTINF:-1 tvg-id="" tvg-name="BE: DAZN PRO LEAGUE 1 FR" tvg-logo="" group-title="📺SPORTS m3u8📺",BE: DAZN PRO LEAGUE 1 FR
+http://31.43.191.125:8080/restream/restream/158340
+#EXTINF:-1 tvg-id="" tvg-name="BE: DAZN PRO LEAGUE 2 FR" tvg-logo="" group-title="📺SPORTS m3u8📺",BE: DAZN PRO LEAGUE 2 FR
+http://31.43.191.125:8080/restream/restream/158341
+#EXTINF:-1 tvg-id="" tvg-name="BE: DAZN PRO LEAGUE 3 FR" tvg-logo="" group-title="📺SPORTS m3u8📺",BE: DAZN PRO LEAGUE 3 FR
+http://31.43.191.125:8080/restream/restream/158342
+#EXTINF:-1 tvg-id="" tvg-name="BE: EUROSPORT 1 FR" tvg-logo="" group-title="📺SPORTS m3u8📺",BE: EUROSPORT 1 FR
+http://31.43.191.125:8080/restream/restream/158332
+#EXTINF:-1 tvg-id="" tvg-name="BG: DIEMA SPORT" tvg-logo="https://docdog.top/logo/countries/bulgaria/diemasport.png" group-title="📺SPORTS m3u8📺",BG: DIEMA SPORT
+http://31.43.191.125:8080/restream/restream/3336
+#EXTINF:-1 tvg-id="" tvg-name="BG: DIEMA SPORT 2" tvg-logo="https://docdog.top/logo/countries/bulgaria/diemasport2.png" group-title="📺SPORTS m3u8📺",BG: DIEMA SPORT 2
+http://31.43.191.125:8080/restream/restream/3337
+#EXTINF:-1 tvg-id="" tvg-name="BG: DIEMA SPORT 3" tvg-logo="https://docdog.top/logo/countries/bulgaria/diema_sport_3.png" group-title="📺SPORTS m3u8📺",BG: DIEMA SPORT 3
+http://31.43.191.125:8080/restream/restream/97136
+#EXTINF:-1 tvg-id="" tvg-name="BG: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/bulgaria/eurosport-2.png" group-title="📺SPORTS m3u8📺",BG: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/56486
+#EXTINF:-1 tvg-id="" tvg-name="BR: ESPN 2" tvg-logo="https://docdog.top/logo/countries/brazil/espn2.png" group-title="📺SPORTS m3u8📺",BR: ESPN 2
+http://31.43.191.125:8080/restream/restream/4855
+#EXTINF:-1 tvg-id="" tvg-name="BR: FOX SPORTS 2" tvg-logo="https://docdog.top/logo/countries/brazil/foxsports3.png" group-title="📺SPORTS m3u8📺",BR: FOX SPORTS 2
+http://31.43.191.125:8080/restream/restream/4860
+#EXTINF:-1 tvg-id="" tvg-name="CA: BEIN SPORTS" tvg-logo="https://docdog.top/logo/countries/canada/beinsports.png" group-title="📺SPORTS m3u8📺",CA: BEIN SPORTS
+http://31.43.191.125:8080/restream/restream/5405
+#EXTINF:-1 tvg-id="" tvg-name="CA: FOX SPORTS RACING" tvg-logo="https://docdog.top/logo/countries/canada/foxsportsracing.png" group-title="📺SPORTS m3u8📺",CA: FOX SPORTS RACING
+http://31.43.191.125:8080/restream/restream/5527
+#EXTINF:-1 tvg-id="" tvg-name="CA: GOLF CHANNEL" tvg-logo="https://docdog.top/logo/countries/canada/golfchannel.png" group-title="📺SPORTS m3u8📺",CA: GOLF CHANNEL
+http://31.43.191.125:8080/restream/restream/5461
+#EXTINF:-1 tvg-id="" tvg-name="CA: TVA SPORTS" tvg-logo="https://docdog.top/logo/countries/canada/tvasports.png" group-title="📺SPORTS m3u8📺",CA: TVA SPORTS
+http://31.43.191.125:8080/restream/restream/5516
+#EXTINF:-1 tvg-id="" tvg-name="CAR: ESPN 2 CARIBBEAN" tvg-logo="https://docdog.top/logo/countries/caribbean/espn2caribbean.png" group-title="📺SPORTS m3u8📺",CAR: ESPN 2 CARIBBEAN
+http://31.43.191.125:8080/restream/restream/5340
+#EXTINF:-1 tvg-id="" tvg-name="CAR: ESPN CARIBBEAN" tvg-logo="https://docdog.top/logo/countries/caribbean/espncaribbean.png" group-title="📺SPORTS m3u8📺",CAR: ESPN CARIBBEAN
+http://31.43.191.125:8080/restream/restream/5341
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="📺SPORTS m3u8📺",CCTV-Storm Football (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CRO: ARENA SPORT 1" tvg-logo="https://docdog.top/logo/countries/croatia/arenasport1.png" group-title="📺SPORTS m3u8📺",CRO: ARENA SPORT 1
+http://31.43.191.125:8080/restream/restream/2991
+#EXTINF:-1 tvg-id="" tvg-name="CRO: ARENA SPORT 2" tvg-logo="https://docdog.top/logo/countries/croatia/arenasport2.png" group-title="📺SPORTS m3u8📺",CRO: ARENA SPORT 2
+http://31.43.191.125:8080/restream/restream/2992
+#EXTINF:-1 tvg-id="" tvg-name="CRO: ARENA SPORT 3" tvg-logo="https://docdog.top/logo/countries/croatia/arenasport3.png" group-title="📺SPORTS m3u8📺",CRO: ARENA SPORT 3
+http://31.43.191.125:8080/restream/restream/2993
+#EXTINF:-1 tvg-id="" tvg-name="CRO: ARENA SPORT 6" tvg-logo="https://docdog.top/logo/countries/croatia/arenasport6.png" group-title="📺SPORTS m3u8📺",CRO: ARENA SPORT 6
+http://31.43.191.125:8080/restream/restream/2996
+#EXTINF:-1 tvg-id="" tvg-name="CZ: Eurosport 1" tvg-logo="" group-title="📺SPORTS m3u8📺",CZ: Eurosport 1
+http://31.43.191.125:8080/restream/restream/2261
+#EXTINF:-1 tvg-id="" tvg-name="CZ: GOLF CHANNEL" tvg-logo="https://docdog.top/logo/countries/cz/golfchannel.png" group-title="📺SPORTS m3u8📺",CZ: GOLF CHANNEL
+http://31.43.191.125:8080/restream/restream/2195
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | DAZN 1" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_DAZN_1.png" group-title="📺SPORTS m3u8📺",DE: DAZN | DAZN 1
+http://31.43.191.125:8080/restream/restream/134829
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | DAZN 2" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_DAZN_2.png" group-title="📺SPORTS m3u8📺",DE: DAZN | DAZN 2
+http://31.43.191.125:8080/restream/restream/134830
+#EXTINF:-1 tvg-id="" tvg-name="DE: DAZN | RED BULL TV" tvg-logo="https://docdog.top/logo/countries/germany/new/DAZN_DE_RED_BULL_TV.png" group-title="📺SPORTS m3u8📺",DE: DAZN | RED BULL TV
+http://31.43.191.125:8080/restream/restream/134842
+#EXTINF:-1 tvg-id="" tvg-name="DE: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/germany/new/EUROSPORT_1_HD.png" group-title="📺SPORTS m3u8📺",DE: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/135425
+#EXTINF:-1 tvg-id="" tvg-name="DE: MAGENTA SPORT" tvg-logo="https://docdog.top/logo/countries/germany/new/MAGENTA_SPORT.png" group-title="📺SPORTS m3u8📺",DE: MAGENTA SPORT
+http://31.43.191.125:8080/restream/restream/142261
+#EXTINF:-1 tvg-id="" tvg-name="DE: MS SPORT" tvg-logo="https://docdog.top/logo/countries/germany/new/MS_SPORT.png" group-title="📺SPORTS m3u8📺",DE: MS SPORT
+http://31.43.191.125:8080/restream/restream/135429
+#EXTINF:-1 tvg-id="" tvg-name="DE: SPORTDIGITAL EDGE" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORTDIGITAL_EDGE.png" group-title="📺SPORTS m3u8📺",DE: SPORTDIGITAL EDGE
+http://31.43.191.125:8080/restream/restream/135461
+#EXTINF:-1 tvg-id="" tvg-name="DE: SPORTDIGITAL1+ 720P" tvg-logo="https://docdog.top/logo/countries/germany/new/SPORTDIGITAL1_720P.png" group-title="📺SPORTS m3u8📺",DE: SPORTDIGITAL1+ 720P
+http://31.43.191.125:8080/restream/restream/135358
+#EXTINF:-1 tvg-id="2576" tvg-name="Diema Sport 2 HD [BG]" tvg-logo="http://tvfor.pro/img/images/Chanels/diema_sport_2.png" catchup-days="0" group-title="📺SPORTS m3u8📺",Diema Sport 2 HD [BG]
+http://ronaldo.tvfor.pro/yEa58Rr77G/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 tvg-id="2575" tvg-name="Diema Sport HD [BG]" tvg-logo="http://tvfor.pro/img/images/Chanels/diema_sport_1.png" catchup-days="0" group-title="📺SPORTS m3u8📺",Diema Sport HD [BG]
+http://ronaldo.tvfor.pro/59Xxas4T4N/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 tvg-id="" tvg-name="DK : Eurosport 2" tvg-logo="https://docdog.top/logo/countries/denmark/eurosport2.png" group-title="📺SPORTS m3u8📺",DK : Eurosport 2
+http://31.43.191.125:8080/restream/restream/87098
+#EXTINF:-1 tvg-id="" tvg-name="DK: Eurosport 1" tvg-logo="https://docdog.top/logo/countries/denmark/eurosport1.png" group-title="📺SPORTS m3u8📺",DK: Eurosport 1
+http://31.43.191.125:8080/restream/restream/87097
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",ES - DAZN 5
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=612268&extension=ts&play_token=HtYVY6NnPF
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",ES - DAZN BAR 1 FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1108482&extension=ts&play_token=J65nCCdMwn
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",ES - DAZN MOTOGP FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1366413&extension=ts&play_token=yhQT4SJJF6
+#EXTINF:-1 tvg-id="IberaliaTV.es" tvg-name="ES: (FHD) DAZN 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_1.png" group-title="📺SPORTS m3u8📺",ES: (FHD) DAZN 1
+http://31.43.191.125:8080/restream/restream/247
+#EXTINF:-1 tvg-id="DAZN F1" tvg-name="ES: (HD REPUESTO) DAZN F1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_F1.png" group-title="📺SPORTS m3u8📺",ES: (HD REPUESTO) DAZN F1
+http://31.43.191.125:8080/restream/restream/97147
+#EXTINF:-1 tvg-id="daznlaliga.es" tvg-name="ES: (HD REPUESTO) DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="📺SPORTS m3u8📺",ES: (HD REPUESTO) DAZN LALIGA
+http://31.43.191.125:8080/restream/restream/244
+#EXTINF:-1 tvg-id="daznlaliga.es" tvg-name="ES: (HD REPUESTO2) DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="📺SPORTS m3u8📺",ES: (HD REPUESTO2) DAZN LALIGA
+http://31.43.191.125:8080/restream/restream/147167
+#EXTINF:-1 tvg-id="DAZN F1" tvg-name="ES: (HD) DAZN F1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_F1.png" group-title="📺SPORTS m3u8📺",ES: (HD) DAZN F1
+http://31.43.191.125:8080/restream/restream/56469
+#EXTINF:-1 tvg-id="IberaliaTV.es" tvg-name="ES: (HD) DAZN LALIGA" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA.png" group-title="📺SPORTS m3u8📺",ES: (HD) DAZN LALIGA
+http://31.43.191.125:8080/restream/restream/243
+#EXTINF:-1 tvg-id="DAZN2.es" tvg-name="ES: DAZN 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_2.png" group-title="📺SPORTS m3u8📺",ES: DAZN 2
+http://31.43.191.125:8080/restream/restream/248
+#EXTINF:-1 tvg-id="DAZN 3" tvg-name="ES: DAZN 3" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_3.png" group-title="📺SPORTS m3u8📺",ES: DAZN 3
+http://31.43.191.125:8080/restream/restream/249
+#EXTINF:-1 tvg-id="DAZN 4" tvg-name="ES: DAZN 4" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_4.png" group-title="📺SPORTS m3u8📺",ES: DAZN 4
+http://31.43.191.125:8080/restream/restream/250
+#EXTINF:-1 tvg-id="mlaliga1.es" tvg-name="ES: DAZN LALIGA 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_LALIGA_2.png" group-title="📺SPORTS m3u8📺",ES: DAZN LALIGA 2
+http://31.43.191.125:8080/restream/restream/128942
+#EXTINF:-1 tvg-id="" tvg-name="ES: DAZN MOTOGP FHD" tvg-logo="https://docdog.top/logo/countries/spain/movistar/DAZN_MOTOGP.png" group-title="📺SPORTS m3u8📺",ES: DAZN MOTOGP FHD
+http://31.43.191.125:8080/restream/restream/154467
+#EXTINF:-1 tvg-id="" tvg-name="ES: ESPN DEPORTES" tvg-logo="https://docdog.top/logo/countries/spain/movistar/ESPN_DEPORTES.png" group-title="📺SPORTS m3u8📺",ES: ESPN DEPORTES
+http://31.43.191.125:8080/restream/restream/280
+#EXTINF:-1 tvg-id="IberaliaTV.es" tvg-name="ES: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_1.png" group-title="📺SPORTS m3u8📺",ES: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/281
+#EXTINF:-1 tvg-id="Eurosport2.es" tvg-name="ES: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/spain/movistar/Eurosport_2.png" group-title="📺SPORTS m3u8📺",ES: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/282
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 1 (BIH)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_1_BIH.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 1 (BIH)
+http://31.43.191.125:8080/restream/restream/144491
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 1 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_1_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 1 (CRO)
+http://31.43.191.125:8080/restream/restream/144492
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 1 (SRB)  FHD" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_1_SRB__FHD.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 1 (SRB)  FHD
+http://31.43.191.125:8080/restream/restream/144493
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 10 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_10_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 10 (CRO)
+http://31.43.191.125:8080/restream/restream/144495
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 10 (SRB) FHD" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_10_SRB_FHD.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 10 (SRB) FHD
+http://31.43.191.125:8080/restream/restream/144496
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 6 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_6_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 6 (CRO)
+http://31.43.191.125:8080/restream/restream/144512
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 6 (SRB)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_6_SRB.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 6 (SRB)
+http://31.43.191.125:8080/restream/restream/144513
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 7 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_7_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 7 (CRO)
+http://31.43.191.125:8080/restream/restream/144514
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 7 (SRB)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_7_SRB.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 7 (SRB)
+http://31.43.191.125:8080/restream/restream/144515
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 8 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_8_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 8 (CRO)
+http://31.43.191.125:8080/restream/restream/144516
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 8 (SRB)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_8_SRB.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 8 (SRB)
+http://31.43.191.125:8080/restream/restream/144517
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 9 (CRO)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_9_CRO.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 9 (CRO)
+http://31.43.191.125:8080/restream/restream/144518
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT 9 (SRB) FHD" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_9_SRB_FHD.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT 9 (SRB) FHD
+http://31.43.191.125:8080/restream/restream/144519
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT PREMIUM 1 (BIH)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_PREMIUM_1_BIH.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT PREMIUM 1 (BIH)
+http://31.43.191.125:8080/restream/restream/144520
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT PREMIUM 1 (SRB) FHD" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_PREMIUM_1_SRB_FHD.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT PREMIUM 1 (SRB) FHD
+http://31.43.191.125:8080/restream/restream/144521
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT PREMIUM 2 (BIH)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_PREMIUM_2_BIH.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT PREMIUM 2 (BIH)
+http://31.43.191.125:8080/restream/restream/144523
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT PREMIUM 3 (BIH)" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_PREMIUM_3_BIH.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT PREMIUM 3 (BIH)
+http://31.43.191.125:8080/restream/restream/144526
+#EXTINF:-1 tvg-id="" tvg-name="EXYU: ARENA SPORT PREMIUM 3 (SRB) FHD" tvg-logo="https://docdog.top/logo/countries/EXYUNEW/ARENA_SPORT_PREMIUM_3_SRB_FHD.png" group-title="📺SPORTS m3u8📺",EXYU: ARENA SPORT PREMIUM 3 (SRB) FHD
+http://31.43.191.125:8080/restream/restream/144527
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.8s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",FR - DAZN 1 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1141407&extension=ts&play_token=N5hvcmvEcS
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="FR: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/france/canal_plus/EUROSPORT_1.png" group-title="📺SPORTS m3u8📺",FR: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/383
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="FR: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/france/canal_plus/EUROSPORT_2.png" group-title="📺SPORTS m3u8📺",FR: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/384
+#EXTINF:-1 tvg-id="" tvg-name="GR: EUROSPORT 1" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/157451
+#EXTINF:-1 tvg-id="" tvg-name="GR: EUROSPORT 2" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/157452
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 1" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS 1
+http://31.43.191.125:8080/restream/restream/157413
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 2" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS 2
+http://31.43.191.125:8080/restream/restream/157414
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 3" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS 3
+http://31.43.191.125:8080/restream/restream/157415
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 4" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS 4
+http://31.43.191.125:8080/restream/restream/157416
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS 6" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS 6
+http://31.43.191.125:8080/restream/restream/157418
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS EXTRA 1" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS EXTRA 1
+http://31.43.191.125:8080/restream/restream/157419
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS EXTRA 2" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS EXTRA 2
+http://31.43.191.125:8080/restream/restream/157420
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS EXTRA 3" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS EXTRA 3
+http://31.43.191.125:8080/restream/restream/157421
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS EXTRA 4" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS EXTRA 4
+http://31.43.191.125:8080/restream/restream/157422
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS NEWS" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS NEWS
+http://31.43.191.125:8080/restream/restream/157423
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS PREMIER LEAGUE" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS PREMIER LEAGUE
+http://31.43.191.125:8080/restream/restream/157424
+#EXTINF:-1 tvg-id="" tvg-name="GR: NOVA SPORTS PRIME" tvg-logo="" group-title="📺SPORTS m3u8📺",GR: NOVA SPORTS PRIME
+http://31.43.191.125:8080/restream/restream/157425
+#EXTINF:-1 tvg-id="" tvg-name="HU: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/hungary/eurosport1.png" group-title="📺SPORTS m3u8📺",HU: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/3783
+#EXTINF:-1 tvg-id="" tvg-name="HU: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/hungary/eurosport2.png" group-title="📺SPORTS m3u8📺",HU: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/3784
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",IT - SKY DAZN WEB 2 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=601790&extension=ts&play_token=WxDkk64LFQ
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | 10 HD" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | 10 HD
+http://31.43.191.125:8080/restream/restream/136444
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | 4 HD" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | 4 HD
+http://31.43.191.125:8080/restream/restream/136438
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | 5 HD" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | 5 HD
+http://31.43.191.125:8080/restream/restream/136439
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | 8 HD" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | 8 HD
+http://31.43.191.125:8080/restream/restream/136442
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | 9 HD" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | 9 HD
+http://31.43.191.125:8080/restream/restream/136443
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | EVENT 3" tvg-logo="https://docdog.top/logo/countries/italy/dazn.png" group-title="📺SPORTS m3u8📺",IT: DAZN | EVENT 3
+http://31.43.191.125:8080/restream/restream/136380
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | NFL NETWORK" tvg-logo="https://docdog.top/logo/countries/italy/NFL_Network.png" group-title="📺SPORTS m3u8📺",IT: DAZN | NFL NETWORK
+http://31.43.191.125:8080/restream/restream/136366
+#EXTINF:-1 tvg-id="" tvg-name="IT: DAZN | RED BULL TV" tvg-logo="https://docdog.top/logo/countries/italy/Red_Bull_TV.png" group-title="📺SPORTS m3u8📺",IT: DAZN | RED BULL TV
+http://31.43.191.125:8080/restream/restream/136369
+#EXTINF:-1 tvg-id="" tvg-name="IT: EUROSPORT 1 FHD" tvg-logo="https://docdog.top/logo/countries/italy/Eurosport_1.png" group-title="📺SPORTS m3u8📺",IT: EUROSPORT 1 FHD
+http://31.43.191.125:8080/restream/restream/136456
+#EXTINF:-1 tvg-id="" tvg-name="IT: EUROSPORT 4 FHD" tvg-logo="" group-title="📺SPORTS m3u8📺",IT: EUROSPORT 4 FHD
+http://31.43.191.125:8080/restream/restream/136356
+#EXTINF:-1 tvg-id="" tvg-name="IT: ZONA DAZN FHD" tvg-logo="https://docdog.top/logo/countries/italy/zona_dazn.png" group-title="📺SPORTS m3u8📺",IT: ZONA DAZN FHD
+http://31.43.191.125:8080/restream/restream/136514
+#EXTINF:-1 tvg-id="" tvg-name="LA: ESPN 2" tvg-logo="https://docdog.top/logo/countries/latino/espn2.png" group-title="📺SPORTS m3u8📺",LA: ESPN 2
+http://31.43.191.125:8080/restream/restream/5059
+#EXTINF:-1 tvg-id="" tvg-name="MEX: ESPN 3" tvg-logo="https://docdog.top/logo/countries/mexico/espn3.png" group-title="📺SPORTS m3u8📺",MEX: ESPN 3
+http://31.43.191.125:8080/restream/restream/5154
+#EXTINF:-1 tvg-id="" tvg-name="MEX: FOX SPORTS 2" tvg-logo="https://docdog.top/logo/countries/mexico/foxsports.png" group-title="📺SPORTS m3u8📺",MEX: FOX SPORTS 2
+http://31.43.191.125:8080/restream/restream/5236
+#EXTINF:-1 tvg-id="" tvg-name="MEX: FOX SPORTS PREMIUM" tvg-logo="https://docdog.top/logo/countries/mexico/foxsportspremium.png" group-title="📺SPORTS m3u8📺",MEX: FOX SPORTS PREMIUM
+http://31.43.191.125:8080/restream/restream/5234
+#EXTINF:-1 tvg-id="" tvg-name="MY: EUROSPORT" tvg-logo="https://docdog.top/logo/countries/malaysia/eurosport.png" group-title="📺SPORTS m3u8📺",MY: EUROSPORT
+http://31.43.191.125:8080/restream/restream/34611
+#EXTINF:-1 tvg-id="ESPN 1 [TV]" tvg-name="NL: ESPN 1" tvg-logo="https://docdog.top/logo/countries/netherlands/espn1.png" group-title="📺SPORTS m3u8📺",NL: ESPN 1
+http://31.43.191.125:8080/restream/restream/1308
+#EXTINF:-1 tvg-id="ESPN 2 [TV]" tvg-name="NL: ESPN 2" tvg-logo="https://docdog.top/logo/countries/netherlands/espn2.png" group-title="📺SPORTS m3u8📺",NL: ESPN 2
+http://31.43.191.125:8080/restream/restream/1309
+#EXTINF:-1 tvg-id="ESPN 3 [TV]" tvg-name="NL: ESPN 3" tvg-logo="https://docdog.top/logo/countries/netherlands/espn3.png" group-title="📺SPORTS m3u8📺",NL: ESPN 3
+http://31.43.191.125:8080/restream/restream/1310
+#EXTINF:-1 tvg-id="ESPN 4 [TV]" tvg-name="NL: ESPN 4" tvg-logo="https://docdog.top/logo/countries/netherlands/espn4.png" group-title="📺SPORTS m3u8📺",NL: ESPN 4
+http://31.43.191.125:8080/restream/restream/1311
+#EXTINF:-1 tvg-id="Eurosport 2 [TV]" tvg-name="NL: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/netherlands/eurosport2.png" group-title="📺SPORTS m3u8📺",NL: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/1270
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT
+http://31.43.191.125:8080/restream/restream/128986
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT 2" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT 2
+http://31.43.191.125:8080/restream/restream/128987
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT 3" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT 3
+http://31.43.191.125:8080/restream/restream/128988
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT 4" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT 4
+http://31.43.191.125:8080/restream/restream/128994
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT 5" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT 5
+http://31.43.191.125:8080/restream/restream/128995
+#EXTINF:-1 tvg-id="" tvg-name="NL: ZIGGO SPORT 6" tvg-logo="" group-title="📺SPORTS m3u8📺",NL: ZIGGO SPORT 6
+http://31.43.191.125:8080/restream/restream/128996
+#EXTINF:-1 tvg-id="" tvg-name="NO: EUROSPORT NORGE" tvg-logo="https://docdog.top/logo/countries/norway/eurosportnorge.png" group-title="📺SPORTS m3u8📺",NO: EUROSPORT NORGE
+http://31.43.191.125:8080/restream/restream/3622
+#EXTINF:-1 tvg-id="" tvg-name="NO: EUROSPORT PLUSS 1" tvg-logo="https://docdog.top/logo/countries/norway/eurosportpluss1.png" group-title="📺SPORTS m3u8📺",NO: EUROSPORT PLUSS 1
+http://31.43.191.125:8080/restream/restream/3623
+#EXTINF:-1 tvg-id="" tvg-name="NO: EUROSPORT PLUSS 2" tvg-logo="https://docdog.top/logo/countries/norway/eurosportpluss2.png" group-title="📺SPORTS m3u8📺",NO: EUROSPORT PLUSS 2
+http://31.43.191.125:8080/restream/restream/3624
+#EXTINF:-1 tvg-id="Canal+ Sport" tvg-name="PL: CANAL+ SPORT" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT
+http://31.43.191.125:8080/restream/restream/876
+#EXTINF:-1 tvg-id="Canal+ Sport 2" tvg-name="PL: CANAL+ SPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_2.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 2
+http://31.43.191.125:8080/restream/restream/877
+#EXTINF:-1 tvg-id="Canal+ Sport 3" tvg-name="PL: CANAL+ SPORT 3" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_3.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 3
+http://31.43.191.125:8080/restream/restream/878
+#EXTINF:-1 tvg-id="Canal+ Sport 4" tvg-name="PL: CANAL+ SPORT 4" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_4.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 4
+http://31.43.191.125:8080/restream/restream/879
+#EXTINF:-1 tvg-id="Canal+ Sport 5" tvg-name="PL: CANAL+ SPORT 5" tvg-logo="https://docdog.top/logo/countries/poland/CANAL_SPORT_5.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 5
+http://31.43.191.125:8080/restream/restream/889
+#EXTINF:-1 tvg-id="Canal+ Sport 6" tvg-name="PL: CANAL+ SPORT 6" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_6.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 6
+http://31.43.191.125:8080/restream/restream/158703
+#EXTINF:-1 tvg-id="Canal+ Sport 7" tvg-name="PL: CANAL+ SPORT 7" tvg-logo="https://docdog.top/logo/countries/pl/CANAL_SPORT_7.png" group-title="📺SPORTS m3u8📺",PL: CANAL+ SPORT 7
+http://31.43.191.125:8080/restream/restream/158702
+#EXTINF:-1 tvg-id="Eleven Sports 1" tvg-name="PL: ELEVEN SPORTS 1" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_1.png" group-title="📺SPORTS m3u8📺",PL: ELEVEN SPORTS 1
+http://31.43.191.125:8080/restream/restream/880
+#EXTINF:-1 tvg-id="Eleven Sports 2" tvg-name="PL: ELEVEN SPORTS 2" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_2.png" group-title="📺SPORTS m3u8📺",PL: ELEVEN SPORTS 2
+http://31.43.191.125:8080/restream/restream/881
+#EXTINF:-1 tvg-id="Eleven Sports 3" tvg-name="PL: ELEVEN SPORTS 3" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_3.png" group-title="📺SPORTS m3u8📺",PL: ELEVEN SPORTS 3
+http://31.43.191.125:8080/restream/restream/882
+#EXTINF:-1 tvg-id="Eleven Sports 4" tvg-name="PL: ELEVEN SPORTS 4" tvg-logo="https://docdog.top/logo/countries/poland/ELEVEN_SPORTS_4.png" group-title="📺SPORTS m3u8📺",PL: ELEVEN SPORTS 4
+http://31.43.191.125:8080/restream/restream/883
+#EXTINF:-1 tvg-id="Eurosport" tvg-name="PL: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/poland/eurosport1.png" group-title="📺SPORTS m3u8📺",PL: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/884
+#EXTINF:-1 tvg-id="" tvg-name="PL: EUROSPORT 4" tvg-logo="https://docdog.top/logo/countries/pl/EUROSPORT_4.png" group-title="📺SPORTS m3u8📺",PL: EUROSPORT 4
+http://31.43.191.125:8080/restream/restream/157592
+#EXTINF:-1 tvg-id="Extreme Sports Channel" tvg-name="PL: EXTREME SPORTS" tvg-logo="https://docdog.top/logo/countries/poland/EXTREME_SPORTS_HD.png" group-title="📺SPORTS m3u8📺",PL: EXTREME SPORTS
+http://31.43.191.125:8080/restream/restream/128952
+#EXTINF:-1 tvg-id="Motowizja" tvg-name="PL: MOTOWIZJA" tvg-logo="https://docdog.top/logo/countries/poland/motowizja.png" group-title="📺SPORTS m3u8📺",PL: MOTOWIZJA
+http://31.43.191.125:8080/restream/restream/967
+#EXTINF:-1 tvg-id="Polsat Sport" tvg-name="PL: POLSAT SPORT 1" tvg-logo="https://docdog.top/logo/countries/poland/polsatsport.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT 1
+http://31.43.191.125:8080/restream/restream/34309
+#EXTINF:-1 tvg-id="Polsat Sport Extra" tvg-name="PL: POLSAT SPORT 2" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportextra.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT 2
+http://31.43.191.125:8080/restream/restream/886
+#EXTINF:-1 tvg-id="Polsat Sport News" tvg-name="PL: POLSAT SPORT 3" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportnews.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT 3
+http://31.43.191.125:8080/restream/restream/887
+#EXTINF:-1 tvg-id="Polsat Sport Premium 5" tvg-name="PL: POLSAT SPORT EXTRA 1" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_1.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT EXTRA 1
+http://31.43.191.125:8080/restream/restream/874
+#EXTINF:-1 tvg-id="Polsat Sport Premium 3" tvg-name="PL: POLSAT SPORT EXTRA 3" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_3.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT EXTRA 3
+http://31.43.191.125:8080/restream/restream/872
+#EXTINF:-1 tvg-id="Polsat Sport Premium 4" tvg-name="PL: POLSAT SPORT EXTRA 4" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_4.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT EXTRA 4
+http://31.43.191.125:8080/restream/restream/873
+#EXTINF:-1 tvg-id="Polsat Sport Fight" tvg-name="PL: POLSAT SPORT FIGHT" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportfight.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT FIGHT
+http://31.43.191.125:8080/restream/restream/888
+#EXTINF:-1 tvg-id="Polsat Sport Premium 6" tvg-name="PL: POLSAT SPORT PEXTRA 2" tvg-logo="https://docdog.top/logo/countries/pl/POLSAT_SPORT_EXTRA_2.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT PEXTRA 2
+http://31.43.191.125:8080/restream/restream/875
+#EXTINF:-1 tvg-id="Polsat Sport Premium 1" tvg-name="PL: POLSAT SPORT PREMIUM 1" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportpremium1.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT PREMIUM 1
+http://31.43.191.125:8080/restream/restream/870
+#EXTINF:-1 tvg-id="Polsat Sport Premium 2" tvg-name="PL: POLSAT SPORT PREMIUM 2" tvg-logo="https://docdog.top/logo/countries/poland/polsatsportpremium2.png" group-title="📺SPORTS m3u8📺",PL: POLSAT SPORT PREMIUM 2
+http://31.43.191.125:8080/restream/restream/871
+#EXTINF:-1 tvg-id="" tvg-name="PL: SPORTKLUB" tvg-logo="https://docdog.top/logo/countries/poland/" group-title="📺SPORTS m3u8📺",PL: SPORTKLUB
+http://31.43.191.125:8080/restream/restream/134712
+#EXTINF:-1 tvg-id="TVP Sport" tvg-name="PL: TVP SPORT" tvg-logo="https://docdog.top/logo/countries/poland/tvpsport.png" group-title="📺SPORTS m3u8📺",PL: TVP SPORT
+http://31.43.191.125:8080/restream/restream/1030
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",PT -  DAZN 2 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=812993&extension=ts&play_token=UIAvYSMe3r
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",PT -  DAZN 4 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=812995&extension=ts&play_token=gMXNoNa2Rg
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",PT - DAZN 5 UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=250638&extension=ts&play_token=lvOzPWpmrD
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 1" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport1.png" group-title="📺SPORTS m3u8📺",PT: ELEVEN SPORT 1
+http://31.43.191.125:8080/restream/restream/99475
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 2" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport2.png" group-title="📺SPORTS m3u8📺",PT: ELEVEN SPORT 2
+http://31.43.191.125:8080/restream/restream/99476
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 3" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport3.png" group-title="📺SPORTS m3u8📺",PT: ELEVEN SPORT 3
+http://31.43.191.125:8080/restream/restream/99477
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 4" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport4.png" group-title="📺SPORTS m3u8📺",PT: ELEVEN SPORT 4
+http://31.43.191.125:8080/restream/restream/99478
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 5" tvg-logo="https://docdog.top/logo/countries/portugal/Eleven_Sports_5.png" group-title="📺SPORTS m3u8📺",PT: ELEVEN SPORT 5
+http://31.43.191.125:8080/restream/restream/99479
+#EXTINF:-1 tvg-id="" tvg-name="PT: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-1.png" group-title="📺SPORTS m3u8📺",PT: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/99481
+#EXTINF:-1 tvg-id="" tvg-name="PT: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-2.png" group-title="📺SPORTS m3u8📺",PT: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/99482
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV +" tvg-logo="https://docdog.top/logo/countries/portugal/sport-tv-mais-pt.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV +
+http://31.43.191.125:8080/restream/restream/99483
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 1" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv1.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV 1
+http://31.43.191.125:8080/restream/restream/99484
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 2" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv2.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV 2
+http://31.43.191.125:8080/restream/restream/99485
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 4" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv4.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV 4
+http://31.43.191.125:8080/restream/restream/99487
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 5" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv5.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV 5
+http://31.43.191.125:8080/restream/restream/99488
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 6" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv6.png" group-title="📺SPORTS m3u8📺",PT: SPORT TV 6
+http://31.43.191.125:8080/restream/restream/99489
+#EXTINF:-1 tvg-id="" tvg-name="RO: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/romania/eurosport.png" group-title="📺SPORTS m3u8📺",RO: EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/3226
+#EXTINF:-1 tvg-id="" tvg-name="RO: PRIMA SPORT" tvg-logo="" group-title="📺SPORTS m3u8📺",RO: PRIMA SPORT
+http://31.43.191.125:8080/restream/restream/3249
+#EXTINF:-1 tvg-id="" tvg-name="RUS: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/russian/eurosport2.png" group-title="📺SPORTS m3u8📺",RUS: EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/4213
+#EXTINF:-1 tvg-id="TNTSports2.uk" tvg-name="TNT Sports 2 HD [UK]" tvg-logo="http://tvfor.pro/img/images/Chanels/tnt_sports_2.png" catchup-days="0" group-title="📺SPORTS m3u8📺",TNT Sports 2 HD [UK]
+http://ronaldo.tvfor.pro/3Z76Abnp8N/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 tvg-id="TNTSports3.uk" tvg-name="TNT Sports 3 HD [UK]" tvg-logo="http://tvfor.pro/img/images/Chanels/tnt_sports_3.png" catchup-days="0" group-title="📺SPORTS m3u8📺",TNT Sports 3 HD [UK]
+http://ronaldo.tvfor.pro/r25HTg8Sx7/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 tvg-id="TNTSports4.uk" tvg-name="TNT Sports 4 HD [UK]" tvg-logo="http://tvfor.pro/img/images/Chanels/tnt_sports_4.png" catchup-days="0" group-title="📺SPORTS m3u8📺",TNT Sports 4 HD [UK]
+http://ronaldo.tvfor.pro/Ff54kV22Cg/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="📺SPORTS m3u8📺",TR: BEIN SPORTS 1 FHD
+http://31.43.191.125:8080/restream/restream/141360
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 1 HD*" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports1.png" group-title="📺SPORTS m3u8📺",TR: BEIN SPORTS 1 HD*
+http://31.43.191.125:8080/restream/restream/141359
+#EXTINF:-1 tvg-id="" tvg-name="TR: BEIN SPORTS 2 FHD" tvg-logo="https://docdog.top/logo/countries/turkey/beinsports2.png" group-title="📺SPORTS m3u8📺",TR: BEIN SPORTS 2 FHD
+http://31.43.191.125:8080/restream/restream/141362
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.7s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - SKY SPORTS FOOTBALL UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577995&extension=ts&play_token=LeP2SXOvX3
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="2.1s" gau-resolution="3840x2160" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - SKY SPORTS MAIN EVENT FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577978&extension=ts&play_token=JCujxj0RE7
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - SKY SPORTS MAIN EVENTS UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577997&extension=ts&play_token=LVvfKbOefG
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - SKY SPORTS PL UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577996&extension=ts&play_token=eEJPpYEb0E
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - TNT SPORTS 2 FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577966&extension=ts&play_token=RH9hEtwew9
+#EXTINF:-1 tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ" group-title="📺SPORTS m3u8📺",UK - TNT SPORTS 3 FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577965&extension=ts&play_token=uh02NNfpnd
+#EXTINF:-1 tvg-id="" tvg-name="UK: VIP ESPN" tvg-logo="https://docdog.top/logo/countries/uk/espn.png" group-title="📺SPORTS m3u8📺",UK: VIP ESPN
+http://31.43.191.125:8080/restream/restream/1892
+#EXTINF:-1 tvg-id="" tvg-name="USA: BEIN SPORTS" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: BEIN SPORTS
+http://31.43.191.125:8080/restream/restream/154700
+#EXTINF:-1 tvg-id="" tvg-name="USA: CA NBA TV" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: CA NBA TV
+http://31.43.191.125:8080/restream/restream/154754
+#EXTINF:-1 tvg-id="" tvg-name="USA: CBS SPORTS NETWORK" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: CBS SPORTS NETWORK
+http://31.43.191.125:8080/restream/restream/154891
+#EXTINF:-1 tvg-id="" tvg-name="USA: ESPN" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: ESPN
+http://31.43.191.125:8080/restream/restream/155107
+#EXTINF:-1 tvg-id="" tvg-name="USA: ESPN 2" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: ESPN 2
+http://31.43.191.125:8080/restream/restream/155108
+#EXTINF:-1 tvg-id="" tvg-name="USA: ESPN NEWS" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: ESPN NEWS
+http://31.43.191.125:8080/restream/restream/155109
+#EXTINF:-1 tvg-id="" tvg-name="USA: FOX SPORTS" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: FOX SPORTS
+http://31.43.191.125:8080/restream/restream/155481
+#EXTINF:-1 tvg-id="" tvg-name="USA: FOX SPORTS 2" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: FOX SPORTS 2
+http://31.43.191.125:8080/restream/restream/155482
+#EXTINF:-1 tvg-id="" tvg-name="USA: MLB NETWORK" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: MLB NETWORK
+http://31.43.191.125:8080/restream/restream/155754
+#EXTINF:-1 tvg-id="" tvg-name="USA: NBC SPORTS PHILADELPHIA PLUS" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: NBC SPORTS PHILADELPHIA PLUS
+http://31.43.191.125:8080/restream/restream/156141
+#EXTINF:-1 tvg-id="" tvg-name="USA: NHL 02 - ESPN" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: NHL 02 - ESPN
+http://31.43.191.125:8080/restream/restream/156343
+#EXTINF:-1 tvg-id="" tvg-name="USA: NHL 03 - ESPN 2" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: NHL 03 - ESPN 2
+http://31.43.191.125:8080/restream/restream/156344
+#EXTINF:-1 tvg-id="" tvg-name="USA: TENNIS CHANNEL" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: TENNIS CHANNEL
+http://31.43.191.125:8080/restream/restream/156662
+#EXTINF:-1 tvg-id="" tvg-name="USA: WOMENS SPORTS NETWORK" tvg-logo="" group-title="📺SPORTS m3u8📺",USA: WOMENS SPORTS NETWORK
+http://31.43.191.125:8080/restream/restream/156821
+
+
+
+
+================================
 
 #EXTINF:-1 tvg-id="tv360plus1" group-title="📺TV360📺" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
