@@ -40,8 +40,6 @@ https://php.946985.filegear-sg.me/mytv265.php?id=EVT7
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0d57dc882191c22a9f8185ab7e9a629b:0d2b2edbea04dde8ff880d20e20261ad
 https://php.946985.filegear-sg.me/mytv265.php?id=SSPT
-#EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-name="TRACE Sport Stars" tvg-logo="https://php.946985.filegear-sg.me/logo/TRACE-Sport-Stars.png" group-title="Sports-Other",TRACE Sport Stars
-https://php.946985.filegear-sg.me/mytv265.php?id=TRSP
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="Sports-CN",CCTV5
 https://cdn.qd.je/163189/cctv5
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="Sports-CN",CCTV5
@@ -58,7 +56,4 @@ https://cdn.qd.je/163189/cctv16-2
 https://cdn.qd.je/163189/wxty
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://iptv.yang-1989.xyz/logo/广东体育.webp" group-title="Sports-CN",广东体育
 https://cdn.qd.je/163189/gdty
-#EXTINF:-1 tvg-id="澳門體育" tvg-name="澳門體育" tvg-logo="https://iptv.yang-1989.xyz/logo/澳門體育.webp" group-title="Sports-Other",澳門體育
-https://cdn.qd.je/163189/amty
-#EXTINF:-1 tvg-id="緯來體育台" tvg-name="緯來體育台" tvg-logo="https://iptv.yang-1989.xyz/logo/緯來體育台.webp" group-title="Sports-Other",緯來體育台
-https://cdn.qd.je/163189/wlty
+
