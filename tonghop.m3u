@@ -360,7 +360,23 @@ http://88.212.7.14/live/spiler2/index.m3u8
 #EXTINF:-1 tvg-id="TNTSports.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-logo="" group-title="📺SPORTS UPDATE📺", TNT Sports Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 
+#EXTINF:-1 tvg-id="MLBNetwork.us" tvg-logo="https://i.imgur.com/ZGrahiw.png" group-title="📺SPORTS UPDATE📺",MLB Network
+https://7pal.short.gy/mlbnw
 
+#EXTINF:-1 tvg-id="CCTV5Plus.cn@SD" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="📺SPORTS UPDATE📺s",CCTV-5+
+https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
+
+#EXTINF:-1 data-source="Manual" group-title="📺SPORTS UPDATE📺" tvg-logo="https://i.ibb.co/ccwZ7DLJ/fox-one-logo.jpg" tvg-uid="8a4953b152ce41bf62065f2d247e0616",FOX ONE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd
+
+#EXTINF:-1 data-source="Manual" group-title="📺SPORTS UPDATE📺" tvg-logo="https://i.ibb.co/dw87FDpb/images.png" tvg-uid="4078e8b069853229bb2d02b0163e354a",FOX UHD 4K
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1f68713028d439ec03be07f56c1d6213:20093db6455160fffed4c394def3193d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/lsilniwjf7/out/v1/fc40f22f10374517a2784e1d97cb23f4/cenc.mpd
 ================================
 
 
