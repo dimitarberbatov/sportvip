@@ -322,6 +322,18 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b788
 ================================
 
 
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5.webp" group-title="📺SPORTS m3u8📺",CCTV5
+https://cdn.qd.je/163189/cctv5
+
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV5%2B.webp" group-title="📺SPORTS m3u8📺",CCTV5+
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV16.webp" group-title="📺SPORTS m3u8📺",CCTV16
+https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
+
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://iptv.yang-1989.xyz/logo/CCTV16.webp" group-title="📺SPORTS m3u8📺",CCTV16
+https://cdn.qd.je/163189/cctv16-2
+
 #EXTINF:-1 tvg-id="SKY SPORTS EPL" group-title="📺SPORTS m3u8📺" tvg-logo="", SKY SPORTS EPL
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
 
