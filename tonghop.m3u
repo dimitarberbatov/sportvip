@@ -1476,16 +1476,6 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19154/index.m3u8
 #EXTINF:-1 tvg-id="ESPNU.us@HD" tvg-logo="https://i.imgur.com/HiBrysh.png" group-title="📺SPORTS m3u8 2📺",ESPNU HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-#EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN 1 UHD
-http://saplix23.com:80/RQZ9MG5/6WC2K23/1052168
-#EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN 2 UHD
-http://saplix23.com:80/RQZ9MG5/6WC2K23/1052169
-#EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN 3 UHD
-http://saplix23.com:80/RQZ9MG5/6WC2K23/1052170
-#EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN 4 UHD
-http://saplix23.com:80/RQZ9MG5/6WC2K23/1052171
-#EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN UHD (ONLY 4K DEVICE)
-http://saplix23.com:80/RQZ9MG5/6WC2K23/1052167
 #EXTINF:-1 tvg-id="128" tvg-name="EUROSPORT" tvg-logo="https://layout.eurosport.com/i/v8_5/logo/epg/e1_new.png" group-title="📺SPORTS m3u8 2📺" ,EUROSPORT
 http://client.nodomain.vip:80/be9Ty48iL7/a7442zga58/128
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Eurosport 1
@@ -1882,24 +1872,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15184/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31756/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky 1 AU
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6122/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 1 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19118/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 2 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19119/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 3 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19120/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 4 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19121/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 5 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19122/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 6 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19123/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 7 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19124/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 8 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19125/index.m3u8
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Primafila 9 HD IT
-http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19126/index.m3u8
 #EXTINF:-1 tvg-id="SkyRacing1.au@SD" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-title="📺SPORTS m3u8 2📺",Sky Racing 1 (720p)
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Sky Sport 1 FHD DE
@@ -2438,8 +2410,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/11111/index.m3u8
 https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Viju+ Sport
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/160/index.m3u8
-#EXTINF:-1 tvg-id="VinhLongTV4.vn@SD" tvg-logo="https://i.imgur.com/ARhIkvR.png" group-title="📺SPORTS m3u8 2📺",Vinh Long TV 4 (720p)
-https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="📺SPORTS m3u8 2📺",Vinx TV (1080p)
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",ViP Sport 3
