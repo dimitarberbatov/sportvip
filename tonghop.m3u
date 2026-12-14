@@ -1749,7 +1749,7 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport HD IN
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/32031/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports",Eurosport 4K Czechia
+#EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" group-title="📺SPORTS m3u8 2📺",Eurosport 4K Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - EUROSPORT 1 UHD
 http://saplix23.com:80/RQZ9MG5/6WC2K23/1052180
@@ -1869,7 +1869,7 @@ http://line.ottcst.net:80/70:09:71:45:cc:f3/F6W1FILSXS/3372
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/519/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",KHL Prime HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19396/index.m3u8
-#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p)
+#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="📺SPORTS m3u8 2📺",L'Equipe (1080p)
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 #EXTINF:-1 tvg-id="L1Max.pe@SD" tvg-logo="https://i.imgur.com/2fziU2B.png" group-title="📺SPORTS m3u8 2📺",L1 Max (1080p)
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
@@ -1941,7 +1941,7 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31588/index.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="Match4.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006" group-title="📺SPORTS m3u8 2📺",Match4 (1080p)
 http://141.94.193.53/Match4_HD/index.m3u8
-#EXTINF:-1 tvg-id="MaxSport1.bg@SD" tvg-logo="https://i.imgur.com/0ohnpql.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/149.0.0.0 Safari/537.36x" group-title="Sports",Max Sport 1 (720p)
+#EXTINF:-1 tvg-id="MaxSport1.bg@SD" tvg-logo="https://i.imgur.com/0ohnpql.png" group-title="📺SPORTS m3u8 2📺",Max Sport 1 (720p)
 http://213.91.179.28:8000/play/a0as
 #EXTINF:-1 tvg-id="481" tvg-name="MAX SPORT 1 HR FHD" tvg-logo="https://www.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/250x250_maxsport1.png" group-title="📺SPORTS m3u8 2📺" ,MAX SPORT 1 HR FHD
 http://client.nodomain.vip:80/be9Ty48iL7/a7442zga58/481
@@ -2067,7 +2067,7 @@ https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15238/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Rai Sport HD IT
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19106/index.m3u8
-#EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",Real Madrid TV (1080p)
+#EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="📺SPORTS m3u8 2📺",Real Madrid TV (1080p)
 http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="📺SPORTS m3u8 2📺",Real Madrid TV English
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
@@ -2429,11 +2429,11 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31941/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31904/index.m3u8
 #EXTINF:-1 tvg-id="2399" tvg-name="ZONASPORT TV HD" tvg-logo="https://channels2.digital.ugbb.net/wp-content/uploads/2025/05/zonasporttv-384x216-16-300x169-1.png" group-title="📺SPORTS m3u8 2📺" ,ZONASPORT TV HD
 http://client.nodomain.vip:80/be9Ty48iL7/a7442zga58/2399
-#EXTINF:-1 tvg-id="Sport1.cz@SD" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport1 (Czech Republic)
+#EXTINF:-1 tvg-id="Sport1.cz@SD" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="📺SPORTS m3u8 2📺",Sport1 (Czech Republic)
 http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport1.de@SD" tvg-logo="https://i.imgur.com/Tsjt7v9.png" group-title="📺SPORTS m3u8 2📺",Sport1 (Germany) (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport2.cz@SD" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="Sports",Sport2
+#EXTINF:-1 tvg-id="Sport2.cz@SD" tvg-logo="https://i.imgur.com/UxflVoU.png" group-title="📺SPORTS m3u8 2📺",Sport2
 http://88.212.15.50/live/test_sport_2/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sportdigital Fussball HD DE
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19023/index.m3u8
@@ -5323,11 +5323,6 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u
 #EXTINF:-1 group-title="📺SPORTS MPD 2📺" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv9PXRemftthrhaZypzSt1FedNe2tJ2kNRhg&s", Oman Sport
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 
-#EXTINF:-1 group-title="📺SPORTS MPD 2📺" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s", SKY SPORTS LALIGA
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNXw53gnUV1zL1tDoAFLmfHNOtpMBx7goFFg&s" group-title="Sports", Sky Sports Premiere League
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/One_Sports_logo.svg/1200px-One_Sports_logo.svg.png" group-title="Sports", ONE SPORTS+
-#EXTINF:-1 group-title="Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpBCcb1KEPQExETydv1YGAGNnzzDu_ZgVKbg&s", Sport TV Turkiye
-
 #EXTINF:-1 group-title="📺SPORTS MPD 2📺" tvg-logo="https://motorvision.tv/wp-content/uploads/2023/09/MV_Plus_Logo_1920x1080.png",Motorvision TV
 #EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux; Android 15) Media3/1.6.0
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
@@ -5388,19 +5383,12 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/
 #KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpFVJGATy70KVBZ0txjIVDSVXTQUCSykt_5A&s" group-title="📺SPORTS MPD 2📺",CAZE TV 3
-
-#EXTINF:-1 group-title="📺SPORTS MPD 2📺" tvg-logo="https://shorter.me/lfBd1", SPOTV NOW
-
 #EXTINF:-1 group-title="📺SPORTS MPD 2📺" tvg-logo="https://shorter.me/YVfIC", Sportdigital Fussball DE
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-id="sky.sports.f1.gb" group-title="📺SPORTS MPD 2📺" tvg-logo="https://docdog.top/Logotv/countries/uk/skysportsf1.png",Sky Sport F1
-#EXTINF:-1 tvg-id="sky.sports.racing.gb" group-title="Sports" tvg-logo="https://docdog.top/Logotv/countries/uk/skysportsracing.png",Sky Sport Racing
 
 #EXTINF:-1 tvg-id="TNT 1" tvg-logo="https://i.ibb.co.com/7dNPfNGB/Tntsports1.png" group-title="📺SPORTS MPD 2📺",TNT SPORTS 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
