@@ -1116,20 +1116,6 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Band Sports BR
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6158/index.m3u8
-#EXTINF:0 tvg-id="ch227" tvg-name="AR: Bein Sports 1 HD" tvg-logo="https://hls.gd/images/chIcons/227.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 1 HD
-https://4.hls.gd/ch227/mono.m3u8?token=olgasergej.v2_EgU8oRRCtC4ohWPd6UFuiOziPHMokmRRdncdPGgJG6YmMkfOLXp4Vwi0lpnJoKEtpyktUp1NYxSmMg
-#EXTINF:0 tvg-id="ch228" tvg-name="AR: Bein Sports 2 HD" tvg-logo="https://hls.gd/images/chIcons/228.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 2 HD
-https://4.hls.gd/ch228/mono.m3u8?token=olgasergej.v2_7FMtW9Y9Xh48zsc1dbjT8HLflODC7yUP0qLQYR34Z2deWTTv-Fu-g5oiFQwiZKV5ugbI1bB-bUwx7Q
-#EXTINF:0 tvg-id="ch229" tvg-name="AR: Bein Sports 3 HD" tvg-logo="https://hls.gd/images/chIcons/229.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 3 HD
-https://4.hls.gd/ch229/mono.m3u8?token=olgasergej.v2_hQHT1vzRF1-uAXrvfiHgUuzHvFGW_msryApr7qacyWLf7MvT1WicIKjXA2eJ4YdA2XEFVlZSMhu8fw
-#EXTINF:0 tvg-id="ch230" tvg-name="AR: Bein Sports 4 HD" tvg-logo="https://hls.gd/images/chIcons/230.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 4 HD
-https://4.hls.gd/ch230/mono.m3u8?token=olgasergej.v2_w6V6O-OIlyqkQRRv2Im5ZD_ujnZaz68WGF8_hQk5uEPLe5sdTRywcQ0-Oq2DGI_g7YDAFxyx1gdBNQ
-#EXTINF:0 tvg-id="ch231" tvg-name="AR: Bein Sports 5 HD" tvg-logo="https://hls.gd/images/chIcons/231.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 5 HD
-https://4.hls.gd/ch231/mono.m3u8?token=olgasergej.v2_ubVHZ5qyopQhA-yE-IF8rvM0Ij0gzhIHACRtX6Kd-gwModkdmMbL3NGtTYn3Sz0Ysko0TI9tyKh62A
-#EXTINF:0 tvg-id="ch232" tvg-name="AR: Bein Sports 6 HD" tvg-logo="https://hls.gd/images/chIcons/232.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 6 HD
-https://4.hls.gd/ch232/mono.m3u8?token=olgasergej.v2_0YEziF-XGRKoR2NkShnNzk0HE8rLGLOE-_GM-tX20Au6VRZYLpFAQiVX0ZWKj_Y_qzRBzs5HM8UxVg
-#EXTINF:0 tvg-id="ch1062" tvg-name="AR: Bein Sports 7 HD" tvg-logo="https://hls.gd/images/chIcons/1062.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", AR: Bein Sports 7 HD
-https://4.hls.gd/ch1062/mono.m3u8?token=olgasergej.v2_ux_3TBQAQ3xaZEcznIH0w6OgPldelR3cQ0gsM5N9ggU-eU3MZucIgS9h4wJCYlY3XdQEtzd1zNMjlhU
 #EXTINF:-1 tvg-id="" tvg-name="AR| beIN SPORTS HD" tvg-logo="https://www.cafonline.com/media/sa4cpure/afcon2025_logo_land_color-v1.png" group-title="📺SPORTS m3u8 2📺",AR| beIN SPORTS HD
 http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/239672
 #EXTINF:-1 tvg-id="" tvg-name="AR| beIN SPORTS HD" tvg-logo="https://www.cafonline.com/media/sa4cpure/afcon2025_logo_land_color-v1.png" group-title="📺SPORTS m3u8 2📺",AR| beIN SPORTS HD
@@ -1270,12 +1256,6 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="📺SPORTS m3u8 2📺",beIN SPORTS XTRA en Espanol (1080p)
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:0 tvg-id="ch3334" tvg-name="HK: Bein Sports 1 HD" tvg-logo="https://hls.gd/images/chIcons/3334.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Bein Sports 1 HD
-https://4.hls.gd/ch3334/mono.m3u8?token=olgasergej.v2_Vmf0rDC6vhCuT-l4Ul1Ed0xnC2s3HHFeL2YeC5LC7qPnZG-X3ldylhLTu-A7HsCVBhfYbPFn0O0AIN8
-#EXTINF:0 tvg-id="ch3335" tvg-name="HK: Bein Sports 2 HD" tvg-logo="https://hls.gd/images/chIcons/3335.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Bein Sports 2 HD
-https://4.hls.gd/ch3335/mono.m3u8?token=olgasergej.v2_IzHc3zV_f_ZUbFNgnmlzrsDR7WsTNUsBh4P1ywfh9AZ3RKr3tvklGXMjYB2WkC7NNS0kW9GhHiLo-Zs
-#EXTINF:0 tvg-id="ch3336" tvg-name="HK: Bein Sports 3 HD" tvg-logo="https://hls.gd/images/chIcons/3336.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Bein Sports 3 HD
-https://4.hls.gd/ch3336/mono.m3u8?token=olgasergej.v2_jyvKu3WJMOmuufXkqCkxqSg_6JzaV-U-hLxxbGOemd9k1PHm242dpDEKcCv1Hk1F9YDNA2rCbC-mia4
 #EXTINF:-1 tvg-id="BEKSports.us@West" tvg-logo="https://i.imgur.com/1l3t5jd.png" group-title="📺SPORTS m3u8 2📺",BEK Sports West (720p)
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-logo="https://i.imgur.com/NJsRFud.png" group-title="📺SPORTS m3u8 2📺",Belarus-5 (1080p) [Not 24/7]
@@ -1286,60 +1266,12 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31952/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19160/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Best4Sport HD LV
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/18016/index.m3u8
-#EXTINF:0 tvg-id="ch2096" tvg-name="CH: Blue Sport 1 HD" tvg-logo="https://hls.gd/images/chIcons/2096.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", CH: Blue Sport 1 HD
-https://4.hls.gd/ch2096/mono.m3u8?token=olgasergej.v2_Rqz5hZod12xJVxNAzZ1LehoHZEwwTqlyM3M7zIEzObyEeN8RHFNPHDkvphpgbZ73eZG3wgf7mgWkpco
-#EXTINF:0 tvg-id="ch2097" tvg-name="CH: Blue Sport 2 HD" tvg-logo="https://hls.gd/images/chIcons/2097.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", CH: Blue Sport 2 HD
-https://4.hls.gd/ch2097/mono.m3u8?token=olgasergej.v2_xsvxRokHgRbzKlf6XirlVW9m2lbq4LMpuHJU_zjFMSeNHwaxRADoyg8Nx7EsIHRdYtyo82QZtnnbbZU
-#EXTINF:0 tvg-id="ch2810" tvg-name="Box AutoTrend HD" tvg-logo="https://hls.gd/images/chIcons/2810.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Box AutoTrend HD
-https://4.hls.gd/ch2810/mono.m3u8?token=olgasergej.v2_bK1bRQhyTpx9igUVavnz9G8WDGLCmDK2X7-UYfBEiNtsumqtqGa_Xj-CstxoWbX1aks3UD3eLSiNcHA
-#EXTINF:0 tvg-id="ch2283" tvg-name="Box Be ON Edge 1 Live HD" tvg-logo="https://hls.gd/images/chIcons/2283.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Be ON Edge 1 Live HD
-https://4.hls.gd/ch2283/mono.m3u8?token=olgasergej.v2_E7Skz3M_Nzx4Z7M3HZbectUc5w_nFw9OAygoLkRV8hPNLtNvG5HbrvO20dhXOHX-RR7gHTnUIEi6kYk
-#EXTINF:0 tvg-id="ch2284" tvg-name="Box Be ON Edge 2 Live HD" tvg-logo="https://hls.gd/images/chIcons/2284.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Be ON Edge 2 Live HD
-https://4.hls.gd/ch2284/mono.m3u8?token=olgasergej.v2_ui9uucQeBhaRRx_wBNWfZc7-7y6FzcZYpRAzd_NktMqNrh51OePzT2QZMCecU2DSTP9BClfZpwnasfc
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX Be On Edge HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19424/index.m3u8
-#EXTINF:0 tvg-id="ch2282" tvg-name="Box Be ON Edge HD" tvg-logo="https://hls.gd/images/chIcons/2282.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Be ON Edge HD
-https://4.hls.gd/ch2282/mono.m3u8?token=olgasergej.v2_rnOdLJnLE5ZhfjYUSHuW8BsziMu5pOfW-dfnZo4HXLZ1v6bcbZCNuXFTs0QNcVrYkOn9qJQ3-vXkWlI
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX Be On Edge Live 1 HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19422/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX Be On Edge Live 2 HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19423/index.m3u8
-#EXTINF:0 tvg-id="ch711" tvg-name="Box Be ON Edge Live 3 HD" tvg-logo="https://hls.gd/images/chIcons/711.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Box Be ON Edge Live 3 HD
-https://4.hls.gd/ch711/mono.m3u8?token=olgasergej.v2_MCTbBNZbcXBWY6iGsdhDhfW3G79gGwIjzi55cKeyro2w_GTp7yAIxulEsLdvCDl8jHxbSxmFtlXphg
-#EXTINF:0 tvg-id="ch3164" tvg-name="BOX Sport 3 Live HD" tvg-logo="https://hls.gd/images/chIcons/3164.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 3 Live HD
-https://4.hls.gd/ch3164/mono.m3u8?token=olgasergej.v2_yFgWegxwouSDvE-BCAWs0Y_kSJZuEKlJeoQRegZyC1ZLBzGCTdyXFdEPkHpSdQXXqrukC1MAwQIcuf4
-#EXTINF:0 tvg-id="ch3165" tvg-name="BOX Sport 4 Live HD" tvg-logo="https://hls.gd/images/chIcons/3165.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 4 Live HD
-https://4.hls.gd/ch3165/mono.m3u8?token=olgasergej.v2_ANXJpD0juf-Pkraiaf7cXniRUPNkub_3FHE48aQUobp8QknQFgcdnPYeF-xNTYVjFfUW_EdkOz3i5LA
-#EXTINF:0 tvg-id="ch3166" tvg-name="BOX Sport 5 Live HD" tvg-logo="https://hls.gd/images/chIcons/3166.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 5 Live HD
-https://4.hls.gd/ch3166/mono.m3u8?token=olgasergej.v2_2B9QmWNDTa0FwQ3-gu-XYIt7N5XVWJGIYulATYrGg6bhYvzBQNZb5QIbR3msBi_GNC5G8a9-ErbdSpQ
-#EXTINF:0 tvg-id="ch3167" tvg-name="BOX Sport 6 Live HD" tvg-logo="https://hls.gd/images/chIcons/3167.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 6 Live HD
-https://4.hls.gd/ch3167/mono.m3u8?token=olgasergej.v2_Au8QEKLB6jbbo8V9hr6EUWoVRwugDT_R0pVQCAJb7_l8Bik624cdh_H2s_JYkN3A9YBfDdHjDV3LknM
-#EXTINF:0 tvg-id="ch3168" tvg-name="BOX Sport 7 Live HD" tvg-logo="https://hls.gd/images/chIcons/3168.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 7 Live HD
-https://4.hls.gd/ch3168/mono.m3u8?token=olgasergej.v2_UFvMAaOHMua0G8lPh_RteN2pBOxRqO1ZoDq6LCWqq_7C5zW4qo5G4faLflHvHVS_Bq0yKLI-CncAIsE
-#EXTINF:0 tvg-id="ch3169" tvg-name="BOX Sport 8 Live HD" tvg-logo="https://hls.gd/images/chIcons/3169.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 8 Live HD
-https://4.hls.gd/ch3169/mono.m3u8?token=olgasergej.v2_RMOLPrELiDcQ9jJFQtZhHpDl24PZ1iw0vlUiiOkLyBPTT99FFrSXtlc4hoxDD2rdp8auuS8k2azGAIA
-#EXTINF:0 tvg-id="ch3170" tvg-name="BOX Sport 9 Live HD" tvg-logo="https://hls.gd/images/chIcons/3170.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 9 Live HD
-https://4.hls.gd/ch3170/mono.m3u8?token=olgasergej.v2_BgEqFD0fV0xUBCf8TQFZzZWwB5AijiMC_RRXjkcyuZ8LJ46_IBeqjOOx5jiMKVcNpYWcDL4DmfF86bQ
-#EXTINF:0 tvg-id="ch2336" tvg-name="Box Sport Cast 1 Live" tvg-logo="https://hls.gd/images/chIcons/2336.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 1 Live
-https://4.hls.gd/ch2336/mono.m3u8?token=olgasergej.v2_8lNZhEsClKs5ns09nc_II1SbWSYxFKisFLx1btoUt7qr1f9mQWd9aqHei7ieKwT1K08evor3ev68rzw
-#EXTINF:0 tvg-id="ch2337" tvg-name="Box Sport Cast 2 Live" tvg-logo="https://hls.gd/images/chIcons/2337.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 2 Live
-https://4.hls.gd/ch2337/mono.m3u8?token=olgasergej.v2_kxBZ5vsJKG6JQiaDD7KaPZ_fcIuL3QjDwWlzXM4beSaRpnKitIyYBlylPADcZ0j2gOHtcQ0LwHJgfqI
-#EXTINF:0 tvg-id="ch2338" tvg-name="Box Sport Cast 3 Live" tvg-logo="https://hls.gd/images/chIcons/2338.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 3 Live
-https://4.hls.gd/ch2338/mono.m3u8?token=olgasergej.v2_uWSvcLb8-cdRAFYpcpRLOrSAe8vIoi5Fm7wU49sdN8zxJguwR6ppPy0hFuiIFnTZpv7VAyztZU76YGk
-#EXTINF:0 tvg-id="ch2339" tvg-name="Box Sport Cast 4 Live" tvg-logo="https://hls.gd/images/chIcons/2339.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 4 Live
-https://4.hls.gd/ch2339/mono.m3u8?token=olgasergej.v2_HdLX8LX8nKANNyiurPnyQxEBEPIZVyVybwpGYZzL9CzPxz3nTtASgmi07OrZOLCZEwYeW4qnNI6zpYs
-#EXTINF:0 tvg-id="ch2340" tvg-name="Box Sport Cast 5 Live" tvg-logo="https://hls.gd/images/chIcons/2340.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 5 Live
-https://4.hls.gd/ch2340/mono.m3u8?token=olgasergej.v2_NqvbzMG-qeYIteCdYkJSyIlZGlBSOrrFMn5t07ppgv7HnffR-wQlYtUe-QEuBqsXAKYama0DpfICHWY
-#EXTINF:0 tvg-id="ch2465" tvg-name="Box Sport Cast 6 Live" tvg-logo="https://hls.gd/images/chIcons/2465.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 6 Live
-https://4.hls.gd/ch2465/mono.m3u8?token=olgasergej.v2_zCwhK8cl3U8paOpk7Fu3rmj0MffUedBuq6hhExSWo3SAbPuHcGn6hwNKo6dgpVWLmPPlwDg2OrXvkTM
-#EXTINF:0 tvg-id="ch2466" tvg-name="Box Sport Cast 7 Live" tvg-logo="https://hls.gd/images/chIcons/2466.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 7 Live
-https://4.hls.gd/ch2466/mono.m3u8?token=olgasergej.v2_gdlTKbcEHd45h9wqR9-3fLV_xJHuUoAeyPEE-g04PE67ptPKLfzM3bdJ6LRAqdnrN-55GTjcEyeCFbA
-#EXTINF:0 tvg-id="ch1819" tvg-name="Box Sport Cast 8 Live" tvg-logo="https://hls.gd/images/chIcons/1819.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 8 Live
-https://4.hls.gd/ch1819/mono.m3u8?token=olgasergej.v2_L8sg7JSYzkftG7skExyIBD3MZEwV-XHsDGW1v3jPpP_eyQfdfXE_Fc7dF3vOxwpwux6GrxY45F-EvS8
-#EXTINF:0 tvg-id="ch700" tvg-name="Box Sport Cast 9 Live" tvg-logo="https://hls.gd/images/chIcons/700.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Box Sport Cast 9 Live
-https://4.hls.gd/ch700/mono.m3u8?token=olgasergej.v2_Swig3geLeUPyY_DjlDoJjINLQErMFnJe0AsdpBlKbxz-OTCjXg88oZ2_KtmPkP34g7InyTfx5ABbiQ
-#EXTINF:0 tvg-id="ch2467" tvg-name="Box Sport Cast HD" tvg-logo="https://hls.gd/images/chIcons/2467.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box Sport Cast HD
-https://4.hls.gd/ch2467/mono.m3u8?token=olgasergej.v2_H5gx1X7QEoCyXSdxgDDvsfbT9jSV5yXbCDlFNTBz0pUVoTkmzUln6cBu-NfByOmTrEDXaVyitokrFW8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX SportCast HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31650/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX SportCast Live 1 HD
@@ -1356,16 +1288,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20170/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31648/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",BOX SportCast Live 7 HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31649/index.m3u8
-#EXTINF:0 tvg-id="ch2916" tvg-name="BOX SR Sport 3 Live 4K 4K" tvg-logo="https://hls.gd/images/chIcons/2916.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", BOX SR Sport 3 Live 4K 4K
-https://4.hls.gd/ch2916/mono.m3u8?token=olgasergej.v2_VIwZvuXX2aUMQi2UbPpyNqdBLDMmGilqGxDTcUt0uSqwFHAoMtxqMZe1Lc7t4yQ3tpYIHC1gPfJ2lgU
-#EXTINF:0 tvg-id="ch2956" tvg-name="BOX SR Sport 4 Live 4K" tvg-logo="https://hls.gd/images/chIcons/2956.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", BOX SR Sport 4 Live 4K
-https://4.hls.gd/ch2956/mono.m3u8?token=olgasergej.v2_8daVp11NnJWzPTykVAR8DjOErnl3-_3lZn2AdrtIySND-JK_A68UVWk_bFrRb1x_GZHA_bpeIijZX2Y
-#EXTINF:0 tvg-id="ch2808" tvg-name="Box SR Sport 4K 4K" tvg-logo="https://hls.gd/images/chIcons/2808.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Box SR Sport 4K 4K
-https://4.hls.gd/ch2808/mono.m3u8?token=olgasergej.v2_Dr-8ALwwmiGXP1VqHuLQKZlEUiPea1wJ2WA7zWi3Cq6srt3hhyJWYBQ_qmUieKs7ZfUFRyP8-7-lntU
-#EXTINF:0 tvg-id="ch3820" tvg-name="BOX SR Sport 5 Live 4K" tvg-logo="https://hls.gd/images/chIcons/3820.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX SR Sport 5 Live 4K
-https://4.hls.gd/ch3820/mono.m3u8?token=olgasergej.v2_3KU6fh8EWmdggupwdeHX71WLk-y6vhbiOfF8XMGBSp2k0uB7k7A6iESfdXJUFQvMqUFJz9rn5N7Qjfc
-#EXTINF:0 tvg-id="ch3821" tvg-name="BOX SR Sport 6 Live 4K" tvg-logo="https://hls.gd/images/chIcons/3821.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX SR Sport 6 Live 4K
-https://4.hls.gd/ch3821/mono.m3u8?token=olgasergej.v2_lnaiiAtr_1L6nfRQIai2aew5xqi7yw-A9BW6LUebhN0vdglBmlVAETDAnsYBn9YE6wt59_fbv3YOqZc
 #EXTINF:-1 tvg-id="685029cda1e091e16ff57fc8" tvg-logo="https://images.pluto.tv/channels/685029cda1e091e16ff57fc8/colorLogoPNG_1750246109707.png" group-title="📺SPORTS m3u8 2📺",Brondby TV
 https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 #EXTINF:-1 group-title="📺SPORTS m3u8 2📺",PT- BTV HEVC
@@ -1388,8 +1310,6 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7324/index.m3u8
 #EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="📺SPORTS m3u8 2📺",CCTV-Storm Football (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:0 tvg-id="ch2923" tvg-name="CineMan Фитнес" tvg-logo="https://hls.gd/images/chIcons/2923.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", CineMan Фитнес
-https://4.hls.gd/ch2923/mono.m3u8?token=olgasergej.v2_J8YPFSqxQv-ZPHGqseUD90EZEEE06aKOYaqXtrKLG4G1qHRtQvdanytYFQtENZ2cLr_IaIeBk9ezWbQ
 #EXTINF:-1 tvg-id="ColimdoTV.do@SD" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="📺SPORTS m3u8 2📺",Colimdo TV (1080p)
 https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 #EXTINF:-1 tvg-id="CRTV.cl@SD" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="📺SPORTS m3u8 2📺",CRTV (Chile) (720p)
@@ -1472,12 +1392,6 @@ http://43.250.127.220:80/a4:30:7a:bd:da:cf/6ix5gc90tv/909941
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 #EXTINF:-1 tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="📺SPORTS m3u8 2📺",DD Sports HD (1080p)
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:0 tvg-id="ch1988" tvg-name="BG: Diema Sport 1 HD" tvg-logo="https://hls.gd/images/chIcons/1988.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: Diema Sport 1 HD
-https://4.hls.gd/ch1988/mono.m3u8?token=olgasergej.v2_m91j5FdVTO4-zpNT6kd6PdpYLlv0u2T9zQzKDExOS98TD0TV9ptrp9AGSLbh6XMcWjONOyZe51bwR88
-#EXTINF:0 tvg-id="ch1991" tvg-name="BG: Diema Sport 2 HD" tvg-logo="https://hls.gd/images/chIcons/1991.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: Diema Sport 2 HD
-https://4.hls.gd/ch1991/mono.m3u8?token=olgasergej.v2_RwMjxwW4fMpYmxxXE6UXA6WT7L52mWgnTNa3NOUZ-8xoArKo6n0ZbrT22sh4Mm8rqLuDkcE75jiylfk
-#EXTINF:0 tvg-id="ch1992" tvg-name="BG: Diema Sport 3 HD" tvg-logo="https://hls.gd/images/chIcons/1992.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: Diema Sport 3 HD
-https://4.hls.gd/ch1992/mono.m3u8?token=olgasergej.v2_YlE-ROJdUaMWUILaMQ71rB0jp4YHJRe99tU1HjNKua37UnasVr4UM900idE7Y7s3ks0K4BRwKcSSBMU
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Diema Sport 3 HD BG
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31917/index.m3u8
 #EXTINF:-1 tvg-id="DiemaSport.bg@SD" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="📺SPORTS m3u8 2📺",Diema Sport (1080p)
@@ -1572,22 +1486,12 @@ http://saplix23.com:80/RQZ9MG5/6WC2K23/1052170
 http://saplix23.com:80/RQZ9MG5/6WC2K23/1052171
 #EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ESPN UHD (ONLY 4K DEVICE)
 http://saplix23.com:80/RQZ9MG5/6WC2K23/1052167
-#EXTINF:0 tvg-id="ch2196" tvg-name="NL: ESPN 2 HD" tvg-logo="https://hls.gd/images/chIcons/2196.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: ESPN 2 HD
-https://4.hls.gd/ch2196/mono.m3u8?token=olgasergej.v2_Z3IaTzNCLmgS6d7z-7my0HSk2ohOe9AZq_yZ3zIIKPKq9SmQ_msXWoK_xPgnKNGkfr1_l2EwuEBduHs
-#EXTINF:0 tvg-id="ch2111" tvg-name="NL: ESPN 3 HD" tvg-logo="https://hls.gd/images/chIcons/2111.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: ESPN 3 HD
-https://4.hls.gd/ch2111/mono.m3u8?token=olgasergej.v2__DcMGZIfusegzbzOfP61nLZx10QRA9Rv0NN2MztzCTig-aYRHW1V4_QqVvbRJVbKM-iaiiOZqu7kmv4
-#EXTINF:0 tvg-id="ch2112" tvg-name="NL: ESPN 4 HD" tvg-logo="https://hls.gd/images/chIcons/2112.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: ESPN 4 HD
-https://4.hls.gd/ch2112/mono.m3u8?token=olgasergej.v2_81shzDY6tL0QJV6sCJ4AoisMt6gzxbzWTiDZKKK7l2fHko2JPCdm15kkr6Dt-8dbTso6qX2Iia13uew
-#EXTINF:0 tvg-id="ch2202" tvg-name="NL: ESPN HD" tvg-logo="https://hls.gd/images/chIcons/2202.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: ESPN HD
-https://4.hls.gd/ch2202/mono.m3u8?token=olgasergej.v2_J0kms5hF2SmyPkLF_qmDPkfICExy_5n7UQI5J5YxFuSMKqKxs9LEan5nAJHd1IFKEvLNNsnOrWchMs8
 #EXTINF:-1 tvg-id="128" tvg-name="EUROSPORT" tvg-logo="https://layout.eurosport.com/i/v8_5/logo/epg/e1_new.png" group-title="📺SPORTS m3u8 2📺" ,EUROSPORT
 http://client.nodomain.vip:80/be9Ty48iL7/a7442zga58/128
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Eurosport 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/141/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 1 FHD DE
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15179/index.m3u8
-#EXTINF:0 tvg-id="ch039" tvg-name="Eurosport 1 HD" tvg-logo="https://hls.gd/images/chIcons/39.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Eurosport 1 HD
-https://4.hls.gd/ch039/mono.m3u8?token=olgasergej.v2_RyaGKrC1tKJBFGBCgUbABE3takqC3oRmpW6xw3nV2PvqHMHRcAw-cyl-QEiHhRHrAy-hLzQjL5X5
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 1 HD ES
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31845/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 1 HD PT
@@ -1600,8 +1504,6 @@ https://s7.iptv-24.net/1439/playlist.m3u8
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 1 UHD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19432/index.m3u8
-#EXTINF:0 tvg-id="ch071" tvg-name="Eurosport 2 HD" tvg-logo="https://hls.gd/images/chIcons/71.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Eurosport 2 HD
-https://4.hls.gd/ch071/mono.m3u8?token=olgasergej.v2_n_LxaBV56T-XLUxumun_gpfOXzcJpPGAlKJmhttp7ES2R0YzAAnTl1PVuAXB5KmZhr3HpxAuCHGU
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 2 HD ES
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31848/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport 2 HD IT
@@ -1620,8 +1522,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19431/index.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35
 #EXTINF:-1 tvg-id="Eurosport4Polska.pl@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ae/Eurosport_4_2022.svg/revision/latest?cb=20220418053934" group-title="📺SPORTS m3u8 2📺",Eurosport 4 Polska (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72
-#EXTINF:0 tvg-id="ch064" tvg-name="Eurosport 4k" tvg-logo="https://hls.gd/images/chIcons/64.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Eurosport 4k
-https://4.hls.gd/ch064/mono.m3u8?token=olgasergej.v2_tFr5AvLAZfXXsppLp0J1DKKpCa6x5As9cRaQTQwMQq3Yj1tgt911rU4-VY3AKJAE3Ve0jsbF3miy
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Eurosport HD IN
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/32031/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Sports",Eurosport 4K Czechia
@@ -1646,10 +1546,6 @@ https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playli
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/144/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Extreme Sports HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20028/index.m3u8
-#EXTINF:0 tvg-id="ch476" tvg-name="Extreme Sports HD" tvg-logo="https://hls.gd/images/chIcons/476.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Extreme Sports HD
-https://4.hls.gd/ch476/mono.m3u8?token=olgasergej.v2_Za5ROFO1YbiDUnwFEkm6LzzqXXc2IBhg5CFmVgERxYOBt6nzQCRHa80DiynVUNTN8tFqkHThR3L-bQ
-#EXTINF:0 tvg-id="ch358" tvg-name="Fast and FunBox HD" tvg-logo="https://hls.gd/images/chIcons/358.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Fast and FunBox HD
-https://4.hls.gd/ch358/mono.m3u8?token=olgasergej.v2_xvXh-pFj6EqPM_yohhrPfZ2mXoDk81qtgD2vKO9vWkxGkCT5WowhgjkgV51BUv_Kn2ivrAF4T5_znQ
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="📺SPORTS m3u8 2📺",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Fast Sports 1 HD AM
@@ -1662,24 +1558,14 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/30199/index.m3u8
 https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Fint Ga 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20091/index.m3u8
-#EXTINF:0 tvg-id="ch2583" tvg-name="Fint Ga 1 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2583.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Fint Ga 1 (Sport Event)
-https://4.hls.gd/ch2583/mono.m3u8?token=olgasergej.v2_SxQNHOfPy0NLT7vqYawobbWTUetUxOCNx9w6And_KacKS7s_bCUBezW8nkXT9YrATcn4WiMDegArFM0
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Fint Ga 2
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20092/index.m3u8
-#EXTINF:0 tvg-id="ch2584" tvg-name="Fint Ga 2 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2584.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Fint Ga 2 (Sport Event)
-https://4.hls.gd/ch2584/mono.m3u8?token=olgasergej.v2_pXEmxCywCkUEAfn4NWb3xn66NG7z0S0XRvK5Y6YOJtQCUZ6qgRMgv-fw_SnqPVvWeTyi-AgQNSyUa2I
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Fint Ga 3
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20093/index.m3u8
-#EXTINF:0 tvg-id="ch2585" tvg-name="Fint Ga 3 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2585.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Fint Ga 3 (Sport Event)
-https://4.hls.gd/ch2585/mono.m3u8?token=olgasergej.v2_2D0-N17zZeUTtjz9pJABibdFkgZ_EORv85DLyRXYbw--l4nnQqlnyiIAq7RGASQWUMS78xpqWHgM04k
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Fint Ga 4
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31682/index.m3u8
-#EXTINF:0 tvg-id="ch2586" tvg-name="Fint Ga 4 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2586.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Fint Ga 4 (Sport Event)
-https://4.hls.gd/ch2586/mono.m3u8?token=olgasergej.v2_amk4Kyf89kU4QVRI8Fz9lbLHNGyVadL2tG_bRx3RTrVnGiXP0VwtiEXGOAdM_msmz897mMCiEsGsXv0
 #EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="📺SPORTS m3u8 2📺",FloRacing (1080p)
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0 tvg-id="ch593" tvg-name="FON TV" tvg-logo="https://hls.gd/images/chIcons/593.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", FON TV
-https://4.hls.gd/ch593/mono.m3u8?token=olgasergej.v2_C2oxtezfgxCHW449NKX0flR3hLU3EzYlUJKXS31_3fsNLvDp9IKq7co6NK6zNfonloXvnirlKbVi4A
 #EXTINF:-1 tvg-id="FOXCentral.mx@CostaRica" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="📺SPORTS m3u8 2📺",FOX Central (1080p)
 http://181.78.106.127:5000/play/a009/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@ElSalvador" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="📺SPORTS m3u8 2📺",FOX Central ElSalvador (1080p)
@@ -1768,8 +1654,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31859/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31865/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",LaLiga TV Hypermotion HD ES
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31823/index.m3u8
-#EXTINF:0 tvg-id="ch1768" tvg-name="Liberty Автогир FHD" tvg-logo="https://hls.gd/images/chIcons/1768.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Liberty Автогир FHD
-https://4.hls.gd/ch1768/mono.m3u8?token=olgasergej.v2_AwYgfa6-SjfZF-rwfKQ_d9iWa4hpNI1-EoSQDuRBuD_bOrDHAXzB3usMqY6Gh6KYieFsYWcfG74_HfU
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Liverpool FC TV UK
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31596/index.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="📺SPORTS m3u8 2📺",M Sports (1080p)
@@ -1832,14 +1716,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31588/index.m3u8
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="Match4.hu@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006" group-title="📺SPORTS m3u8 2📺",Match4 (1080p)
 http://141.94.193.53/Match4_HD/index.m3u8
-#EXTINF:0 tvg-id="ch1066" tvg-name="BG: MAX Sport 1 HD" tvg-logo="https://hls.gd/images/chIcons/1066.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: MAX Sport 1 HD
-https://4.hls.gd/ch1066/mono.m3u8?token=olgasergej.v2_JQNtatLBqEi0M91bCIfC1YDTdB6znMrwyC2slqYix3rGCHpft6PRv8jZ3laZCv8cqYnNYxx3kV-nWT0
-#EXTINF:0 tvg-id="ch1716" tvg-name="BG: MAX Sport 2 HD" tvg-logo="https://hls.gd/images/chIcons/1716.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: MAX Sport 2 HD
-https://4.hls.gd/ch1716/mono.m3u8?token=olgasergej.v2_kkxQ9-OwYmN_J0WIWhAvKiD7bXoJQP4OBiLC5nU6sztvSlRdhlRYKoXVVD_kOTOB56wvXF7PecXaoZo
-#EXTINF:0 tvg-id="ch1717" tvg-name="BG: MAX Sport 3 HD" tvg-logo="https://hls.gd/images/chIcons/1717.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: MAX Sport 3 HD
-https://4.hls.gd/ch1717/mono.m3u8?token=olgasergej.v2_AMi-T3dL6tblnEF46SzK-Zby6MEnnJKewMxI92-E9SlPnTNNUVGdnVO5VKhxdt4C747_EcC_jWXClD0
-#EXTINF:0 tvg-id="ch1115" tvg-name="BG: MAX Sport 4 HD" tvg-logo="https://hls.gd/images/chIcons/1115.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", BG: MAX Sport 4 HD
-https://4.hls.gd/ch1115/mono.m3u8?token=olgasergej.v2_j8Iwr4f1aiyOZhAgTjCs9sjg7jzKiW-3ytQuI63W7ujM0HQ7nFUTQwnWfvPc7DYPXueoB2XmOnzxgz4
 #EXTINF:-1 tvg-id="MaxSport1.bg@SD" tvg-logo="https://i.imgur.com/0ohnpql.png" group-title="📺SPORTS m3u8 2📺",like Gecko) Chrome/149.0.0.0 Safari/537.36x" group-title="Sports",Max Sport 1 (720p)
 http://213.91.179.28:8000/play/a0as
 #EXTINF:-1 tvg-id="481" tvg-name="MAX SPORT 1 HR FHD" tvg-logo="https://www.hrvatskitelekom.hr/webresources/images/maxtv-new/programi/250x250_maxsport1.png" group-title="📺SPORTS m3u8 2📺" ,MAX SPORT 1 HR FHD
@@ -1870,16 +1746,10 @@ https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6112/index.m3u8
 #EXTINF:-1 tvg-id="MpiraTV.mw@SD" tvg-logo="https://i.imgur.com/n9RQLIM.jpg" group-title="📺SPORTS m3u8 2📺",Mpira TV (1080p)
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
-#EXTINF:0 tvg-id="ch144" tvg-name="FI: MTV Max HD" tvg-logo="https://hls.gd/images/chIcons/144.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", FI: MTV Max HD
-https://4.hls.gd/ch144/mono.m3u8?token=olgasergej.v2_GZUDM2N98yamKk0NP7LeiJI6wqiZ0VYwwaLJJoGWVrLfduSsGZabBajdKC0k8Zu6AxqkMiN2GFIIEQ
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",MTV Viihde HD FI
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2541/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",MTV Katsomo FI
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/32022/index.m3u8
-#EXTINF:0 tvg-id="ch1103" tvg-name="FI: MTV Urheilu 1 HD" tvg-logo="https://hls.gd/images/chIcons/1103.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", FI: MTV Urheilu 1 HD
-https://4.hls.gd/ch1103/mono.m3u8?token=olgasergej.v2_CjxvpCIk9fgdJSXGtIOmnqknmHhfjeyJn_okPWbFYi7XU-nCLkumxrWlH2zbMAsj6UklXT-umy98W3k
-#EXTINF:0 tvg-id="ch1090" tvg-name="FI: MTV Urheilu 2 HD" tvg-logo="https://hls.gd/images/chIcons/1090.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", FI: MTV Urheilu 2 HD
-https://4.hls.gd/ch1090/mono.m3u8?token=olgasergej.v2_UQZdEwolW4jhtNR0_NWWrbNwVHuyMFMoxJaDQqI_ByvfhNDE3X_IiQweGTMF2p89vrmdDD0uP4_dZWo
 #EXTINF:-1 tvg-id="MUTV.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-title="📺SPORTS m3u8 2📺",MUTV (720p)
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-title="📺SPORTS m3u8 2📺",Nautical Channel (720p)
@@ -1904,36 +1774,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/32016/index.m3u8
 http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640575
 #EXTINF:-1 tvg-id="" tvg-name="SRB⚜️ NOVA SPORT HD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/Nova_sport.png" group-title="📺SPORTS m3u8 2📺",SRB⚜️ NOVA SPORT HD
 http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640574
-#EXTINF:0 tvg-id="ch2753" tvg-name="HK: Now Sports 1 HD" tvg-logo="https://hls.gd/images/chIcons/2753.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 1 HD
-https://4.hls.gd/ch2753/mono.m3u8?token=olgasergej.v2_9w5gMpQvMKpGo5D3pCL-AodE2CcyqXrpCN3S8cLOEirYFKNwGRFakXARUHeU9MimkvEQMfkDx4g_jmQ
-#EXTINF:0 tvg-id="ch2755" tvg-name="HK: Now Sports 2 HD" tvg-logo="https://hls.gd/images/chIcons/2755.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 2 HD
-https://4.hls.gd/ch2755/mono.m3u8?token=olgasergej.v2_avoq93evSMVpVxCy-uNCrk0HTulw1ejDpfJlQRuAwzq4SQj7wrG1Y771TS9eulhKbzFslJJ7QI1vRQY
-#EXTINF:0 tvg-id="ch1738" tvg-name="HK: Now Sports 3 HD" tvg-logo="https://hls.gd/images/chIcons/1738.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 3 HD
-https://4.hls.gd/ch1738/mono.m3u8?token=olgasergej.v2_ZDTbSyRjdm8GEkHGAaykyh172MSUTBtcFaN9qFTgg0IPadQ1GHjW27ZzB5QEu0gDgWB3MRA41etA4eE
-#EXTINF:0 tvg-id="ch1905" tvg-name="HK: Now Sports 4 HD" tvg-logo="https://hls.gd/images/chIcons/1905.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 4 HD
-https://4.hls.gd/ch1905/mono.m3u8?token=olgasergej.v2_PwpF9Q343BZMQbSsCgd55kUn2CTjEAhY6ZvefICc6HC7HwbNIbPTOKHk1pDi-Mb1RZ6A6_SXwzmnZds
-#EXTINF:0 tvg-id="ch2742" tvg-name="HK: Now Sports 4K" tvg-logo="https://hls.gd/images/chIcons/2742.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 4K
-https://4.hls.gd/ch2742/mono.m3u8?token=olgasergej.v2_SeP5l0oUMsascHF9LHjXt0JBy_MpUl-VcT6LaSXSuBd5m7xiWOl7ONo0nCt8oyYaEDmlSfTPsLpGSlQ
-#EXTINF:0 tvg-id="ch1906" tvg-name="HK: Now Sports 5 HD" tvg-logo="https://hls.gd/images/chIcons/1906.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 5 HD
-https://4.hls.gd/ch1906/mono.m3u8?token=olgasergej.v2_U2lWV9ev5s3EnxybZSxEcodlnVUZfHWMK4j3YA-QFDfAFEeUg3H8anNzbu9_0MH1ihM5CezdvmvsZwQ
-#EXTINF:0 tvg-id="ch1907" tvg-name="HK: Now Sports 6 HD" tvg-logo="https://hls.gd/images/chIcons/1907.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 6 HD
-https://4.hls.gd/ch1907/mono.m3u8?token=olgasergej.v2_lZfncaBJKMXZfZdmmjZ2YgMj7lLRpV1BYBAeK2FmPJXjiYaKRYHlOQJ-EnK20wqgQO8oUCMApTlRA78
-#EXTINF:0 tvg-id="ch1908" tvg-name="HK: Now Sports 7 HD" tvg-logo="https://hls.gd/images/chIcons/1908.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports 7 HD
-https://4.hls.gd/ch1908/mono.m3u8?token=olgasergej.v2_LSbEDB-_ezFBXl_nvL4nzEU864NO6m3RR-bL7trpm2wGzbEsuAPlKW63ovRTUddPR-YyTcuQ8hfiiXA
-#EXTINF:0 tvg-id="ch1909" tvg-name="HK: Now Sports PL 1 HD" tvg-logo="https://hls.gd/images/chIcons/1909.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 1 HD
-https://4.hls.gd/ch1909/mono.m3u8?token=olgasergej.v2_WlWRAYAbj79RfuV2dy25o7o2Wd6cDd4LtTXMstNd6ex_LVfX35kVpzgdHK_L5tqjF4Z8ltlAZUajQA8
-#EXTINF:0 tvg-id="ch1910" tvg-name="HK: Now Sports PL 2 HD (Ondemand)" tvg-logo="https://hls.gd/images/chIcons/1910.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 2 HD (Ondemand)
-https://4.hls.gd/ch1910/mono.m3u8?token=olgasergej.v2_g38-e0lLZXL5B2hd1uoku6YatnTfflDUnklsf7GoJhM-uoEojAsltBbXmtz_VJmlBxYl7uD2uqRHOwg
-#EXTINF:0 tvg-id="ch2783" tvg-name="HK: Now Sports PL 3 HD (Ondemand)" tvg-logo="https://hls.gd/images/chIcons/2783.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 3 HD (Ondemand)
-https://4.hls.gd/ch2783/mono.m3u8?token=olgasergej.v2_YIiDFr3nX3vPz2noeoRh3XmAaDPoTQGwCSe_ZodxP29oYFy-w3uh-5ou8cAZEop03huolWulMGh8NFU
-#EXTINF:0 tvg-id="ch721" tvg-name="HK: Now Sports PL 4 HD (Ondemand)" tvg-logo="https://hls.gd/images/chIcons/721.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 4 HD (Ondemand)
-https://4.hls.gd/ch721/mono.m3u8?token=olgasergej.v2_vebh5IlWlzkSfGRxJdnY7UgSJdcurMmeBZbC8uKVToO_NBoAKBv1UwYz9-ZuNdZTqt6X2NdAU_jfxA
-#EXTINF:0 tvg-id="ch2784" tvg-name="HK: Now Sports PL 5 HD (Ondemand)" tvg-logo="https://hls.gd/images/chIcons/2784.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 5 HD (Ondemand)
-https://4.hls.gd/ch2784/mono.m3u8?token=olgasergej.v2_4QXh-L-uTmh7Z3IAxYUhvJYtiqhPrPZoL4Nc3SP_uIFxAsJ6sH_ZCpQ8PprrdNKl0sn3wY2MpGa6IvU
-#EXTINF:0 tvg-id="ch2785" tvg-name="HK: Now Sports PL 6 HD (Ondemand)" tvg-logo="https://hls.gd/images/chIcons/2785.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", HK: Now Sports PL 6 HD (Ondemand)
-https://4.hls.gd/ch2785/mono.m3u8?token=olgasergej.v2_KnWgpRXXJA075J1HHZpAoUH44QxmC3NfPiOFBE-xsfRdFQ8UgUyNe7_DvnlYC8WWDwaqilYDvpjGjZU
-#EXTINF:0 tvg-id="ch2665" tvg-name="Oasis Фитнес" tvg-logo="https://hls.gd/images/chIcons/2665.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Oasis Фитнес
-https://4.hls.gd/ch2665/mono.m3u8?token=olgasergej.v2_Zh1QER_XNImSNLIiXcNXuujVzwo1pHBwYx9Bu4Dq7_ozIj8jas8Dp605tSkemCKA7N8xqj6jwOwo45U
 #EXTINF:-1 tvg-id="OmanSportsTV.om@SD" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="📺SPORTS m3u8 2📺",Oman Sports TV (1080p) [Not 24/7]
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="ONSports.vn@HD" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="📺SPORTS m3u8 2📺",ON Sports HD (720p)
@@ -1958,28 +1798,16 @@ https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 http://43.250.127.220:80/a4:30:7a:bd:da:cf/6ix5gc90tv/909948
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Pimple TV 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20094/index.m3u8
-#EXTINF:0 tvg-id="ch2577" tvg-name="Pimple TV 1 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2577.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 1 (Sport Event)
-https://4.hls.gd/ch2577/mono.m3u8?token=olgasergej.v2_GRzesItKkJJ9cEGhOv-B0UjzrkM7GrNE3_P3XdUVoDyX_p7rYIDQPvxEhNch6aKZSRgFyfgHSCTU7is
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Pimple TV 2
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20095/index.m3u8
-#EXTINF:0 tvg-id="ch2578" tvg-name="Pimple TV 2 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2578.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 2 (Sport Event)
-https://4.hls.gd/ch2578/mono.m3u8?token=olgasergej.v2_VnTLqru4m41lmHYxlZ61PsYhoXSz5vuz4D6oI2NAiDWTxQXtnsfoJr-RKcchMOGUs2aOL0XFXBB7kv8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Pimple TV 3
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20096/index.m3u8
-#EXTINF:0 tvg-id="ch2579" tvg-name="Pimple TV 3 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2579.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 3 (Sport Event)
-https://4.hls.gd/ch2579/mono.m3u8?token=olgasergej.v2_4ABb75PxfBeQrvS-aqPfBPfj9tMv-8NW4tKRX_3jUf7qp1sDYjsRt3HVFL_ffSoUlveu4qQnEPChEKA
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Pimple TV 4
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20097/index.m3u8
-#EXTINF:0 tvg-id="ch2580" tvg-name="Pimple TV 4 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2580.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 4 (Sport Event)
-https://4.hls.gd/ch2580/mono.m3u8?token=olgasergej.v2_sdBotbTz-JAz095A902m3Om11384gGPWO06ORKxVWRt4b2HnyAw6rzhM8ZwGeiSDDKhxABtJXBGafCk
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Pimple TV 5
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20098/index.m3u8
-#EXTINF:0 tvg-id="ch2581" tvg-name="Pimple TV 5 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2581.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 5 (Sport Event)
-https://4.hls.gd/ch2581/mono.m3u8?token=olgasergej.v2_ou4yn3dn5YmGqug5DZ3rgnXs3SVnGVgDSDJt2bektJa1q_XB8aAKyQvitVWXKaVYmCgiM5tffMG7R50
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Pimple TV 6
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31681/index.m3u8
-#EXTINF:0 tvg-id="ch2582" tvg-name="Pimple TV 6 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2582.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", Pimple TV 6 (Sport Event)
-https://4.hls.gd/ch2582/mono.m3u8?token=olgasergej.v2_cHXgOpwghMi6vNTAoZP-oDzqkTYZvZ0OSFtaw51MDtUyCcRBbD1UQY44r_g6sMXUex2RRxsj9pUdPKc
 #EXTINF:-1 tvg-id="603fde9026ecbf0007752c2c" tvg-logo="https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png" group-title="📺SPORTS m3u8 2📺",Pluto TV Competition
 https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8
 #EXTINF:-1 tvg-id="5dcde07af1c85b0009b18651" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" group-title="📺SPORTS m3u8 2📺",Pluto TV Deportes
@@ -2024,22 +1852,16 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31847/index.m3u8
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1 tvg-id="Right.Now.TV.us2" tvg-logo="https://i.imgur.com/u8zXUOg.png" group-title="📺SPORTS m3u8 2📺",Right Now TV (720p)
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
-#EXTINF:0 tvg-id="ch378" tvg-name="Russian Extreme 4K" tvg-logo="https://hls.gd/images/chIcons/378.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Russian Extreme 4K
-https://4.hls.gd/ch378/mono.m3u8?token=olgasergej.v2_IQ90XCV5g94JnlnQdHQ8TjZOPp6J5QJli2vz7MnjR23-usKFtF7njuFrFlb1JYZFCg4K6Ks5Y4fSmg
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Moldova FHD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20074/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Sports 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6543/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Sports 1 FHD KZ
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20065/index.m3u8
-#EXTINF:0 tvg-id="ch1993" tvg-name="Setanta Sports 1 HD" tvg-logo="https://hls.gd/images/chIcons/1993.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Setanta Sports 1 HD
-https://4.hls.gd/ch1993/mono.m3u8?token=olgasergej.v2_epwwlxlPkCtrO0bflYyagyGJ6XByzUUDOgCkczE_8RSjK0XF34x-yHyxDPHFvWM7ojl9DE3A8fJtFSw
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Sports 1 HD orig
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6541/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Sports 2
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6544/index.m3u8
-#EXTINF:0 tvg-id="ch477" tvg-name="Setanta Sports 2 HD" tvg-logo="https://hls.gd/images/chIcons/477.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Setanta Sports 2 HD
-https://4.hls.gd/ch477/mono.m3u8?token=olgasergej.v2_-klK5YKxDrl2xbXy1bYjAteiNEHrqWxFizhnruuSncJHg1EDdxPo10MUO4KLeybPZ8m1onmPM2NQmA
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Setanta Sports 2 HD orig
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6542/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-title="📺SPORTS m3u8 2📺",Setanta Sports 3 (1080p)
@@ -2080,26 +1902,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19125/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19126/index.m3u8
 #EXTINF:-1 tvg-id="SkyRacing1.au@SD" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-title="📺SPORTS m3u8 2📺",Sky Racing 1 (720p)
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-#EXTINF:0 tvg-id="ch2812" tvg-name="NZ: Sky Sport 01" tvg-logo="https://hls.gd/images/chIcons/2812.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 01
-https://4.hls.gd/ch2812/mono.m3u8?token=olgasergej.v2_a7dbLgwYyxqjuYti8QbS0jWNdXUHb61np2CTNuLz6HQ1vJLJIu2MmTq6V9bnCBy2vt6AS6o5KvL2Vh4
-#EXTINF:0 tvg-id="ch2813" tvg-name="NZ: Sky Sport 02" tvg-logo="https://hls.gd/images/chIcons/2813.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 02
-https://4.hls.gd/ch2813/mono.m3u8?token=olgasergej.v2_ZdnC44lU0fmMzpDecwQ1aftSYbEvD8LeTCixZThZwtmxMbHp0-XrIpi65MEGL8VjWrr2gjDzBA38K1E
-#EXTINF:0 tvg-id="ch2088" tvg-name="NZ: Sky Sport 03" tvg-logo="https://hls.gd/images/chIcons/2088.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 03
-https://4.hls.gd/ch2088/mono.m3u8?token=olgasergej.v2_KM9ZvyE0wDmK4XLeJXx7KG-02g86e1JvzCYAdC_cuUb7sYmvl-MXjxEnMyuaJ51m5fXcxgKMdOlUyEg
-#EXTINF:0 tvg-id="ch154" tvg-name="NZ: Sky Sport 04" tvg-logo="https://hls.gd/images/chIcons/154.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 04
-https://4.hls.gd/ch154/mono.m3u8?token=olgasergej.v2_tC-vZYtNr2KGZVrhAr8Cu43C5UhSEggRf-sGTVhcyxzKGAvzdAwGEYZ1ztRLrKOYCQCq-E0uPM_aJA
-#EXTINF:0 tvg-id="ch182" tvg-name="NZ: Sky Sport 05" tvg-logo="https://hls.gd/images/chIcons/182.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 05
-https://4.hls.gd/ch182/mono.m3u8?token=olgasergej.v2_1m3I0k58CEkTqOaiG7vE1TK4vw6gGB9HzoeSFGY5vgqCi3gsqtu7ViYG21ru86FW_eCDMlbp2YDJBg
-#EXTINF:0 tvg-id="ch2516" tvg-name="NZ: Sky Sport 06" tvg-logo="https://hls.gd/images/chIcons/2516.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 06
-https://4.hls.gd/ch2516/mono.m3u8?token=olgasergej.v2_RphBdzpNxXUzqQT1btpRto6BH0kRAThM60qIAM2z3q1jE0D15RNxJszmWilqoz2uqWHEZZEomWv6sD8
-#EXTINF:0 tvg-id="ch107" tvg-name="NZ: Sky Sport 07" tvg-logo="https://hls.gd/images/chIcons/107.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 07
-https://4.hls.gd/ch107/mono.m3u8?token=olgasergej.v2_GzHqezgNpu_u7skXVHFSpmiIEMUYzdBNMWz8WlflC1gwZ5XGKsvy0dkf5n38vr7VSbYNzsWLw2gvmQ
-#EXTINF:0 tvg-id="ch1918" tvg-name="NZ: Sky Sport 9" tvg-logo="https://hls.gd/images/chIcons/1918.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport 9
-https://4.hls.gd/ch1918/mono.m3u8?token=olgasergej.v2_QIPh0sbkED5Vsc8YFoWzqHzwdBeJywzVNWieMT6BDKGBPrh6DTWRucgZNJvfd2TAx-Rvl6a4YqYPlAk
-#EXTINF:0 tvg-id="ch979" tvg-name="NZ: Sky Sport Premier League HD" tvg-logo="https://hls.gd/images/chIcons/979.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport Premier League HD
-https://4.hls.gd/ch979/mono.m3u8?token=olgasergej.v2_bi4IWE4U100Uk2h77-p18GL1mRnNSXZ0qOm4NoGLHAOLMTUW-ainczHMdH6uPktbp380JlyBWImBzw
-#EXTINF:0 tvg-id="ch2811" tvg-name="NZ: Sky Sport Select" tvg-logo="https://hls.gd/images/chIcons/2811.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NZ: Sky Sport Select
-https://4.hls.gd/ch2811/mono.m3u8?token=olgasergej.v2_bhmpn8q0ktx-PDPxyp48GhL4tYPE3navzmysC_d_GDP89g0gOA5Ky1m_jER2WV8H3CF695zTHfdUrTs
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Sky Sport 1 FHD DE
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2478/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sky Sport 1 HD DE
@@ -2218,22 +2020,6 @@ http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250000
 http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250001
 #EXTINF:-1 tvg-id="" tvg-name="AR| SOLO SPORT 1 SD" tvg-logo="https://scontent.fcmn3-1.fna.fbcdn.net/v/t39.30808-1/536268349_1188643553288426_5194102762508666988_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s200x200&_nc_cat=100&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=NIBQrddisr8Q7kNvwHsXI-F&_nc_oc=AdoS85gPbdhLhOk7oDxLHsMn9gBYtjRxFUTk382Ubf0jbalLLmiAuJdWLAV9ilNO4Es&_nc_zt=24&_nc_ht=scontent.fcmn3-1.fna&_nc_gid=pD63iqk6q6fK7qqYNE986w&_nc_ss=79289&oh=00_AQLHaL8Nf8HhCAJ4VzQp1bow57ADNlX6-OtnVW03Kq2jhQ&oe=6AA92967" group-title="📺SPORTS m3u8 2📺",AR| SOLO SPORT 1 SD
 http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250003
-#EXTINF:0 tvg-id="ch3162" tvg-name="BOX Sport 1 Live HD" tvg-logo="https://hls.gd/images/chIcons/3162.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 1 Live HD
-https://4.hls.gd/ch3162/mono.m3u8?token=olgasergej.v2_KtHU9HZHho7nf4R666AxZTZE97alRZPbdFijYc9RsQe7ChRSqX7xA4JP5uhmvX2HN-_sNN1HokLDxQk
-#EXTINF:0 tvg-id="ch3171" tvg-name="BOX Sport 10 Live 4K" tvg-logo="https://hls.gd/images/chIcons/3171.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 10 Live 4K
-https://4.hls.gd/ch3171/mono.m3u8?token=olgasergej.v2_DPK7Sqi307re2vazt-K0MZNx5V0vLe_9R6_MO_BotJzX4M2S3-Mwri7K5rZfIFPTKHV0Jj8a8fd-ZpM
-#EXTINF:0 tvg-id="ch3289" tvg-name="BOX Sport 11 Live 4K" tvg-logo="https://hls.gd/images/chIcons/3289.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 11 Live 4K
-https://4.hls.gd/ch3289/mono.m3u8?token=olgasergej.v2_R33_THNBEymWljUc4-x9_sAbrD3NiIV1PbgaxDwB3DMy-3QAOoNPJEhH2hZs54gXbr2f-4WDHW6L0sQ
-#EXTINF:0 tvg-id="ch3469" tvg-name="BOX Sport 12 Live HD" tvg-logo="https://hls.gd/images/chIcons/3469.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 12 Live HD
-https://4.hls.gd/ch3469/mono.m3u8?token=olgasergej.v2_5h2Ml8qFHlt5n-FFx0YyfXvkL30vx0eVxz9zpErkfeg5yZvHSCdcoKm8WAQvlu-yEMeikN8kziuoxKs
-#EXTINF:0 tvg-id="ch3470" tvg-name="BOX Sport 13 Live HD" tvg-logo="https://hls.gd/images/chIcons/3470.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 13 Live HD
-https://4.hls.gd/ch3470/mono.m3u8?token=olgasergej.v2_WFHlzSb7jKYci8ha-jiD6Vf8JQyq0GSYRBZjb40g8J6H7TwhKB6tzq55jlzxmQiM_AoRTveF4_45u4c
-#EXTINF:0 tvg-id="ch2855" tvg-name="BOX Sport 14 Live HD" tvg-logo="https://hls.gd/images/chIcons/2855.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 14 Live HD
-https://4.hls.gd/ch2855/mono.m3u8?token=olgasergej.v2_Ak3mJVc2prZoV9_FDAM-s_yOHZ5TELQ_4wYJX8FSiKs-0GI7LDncI7Du5Md7zFwJ9KAMQo3N0_A8GWE
-#EXTINF:0 tvg-id="ch1509" tvg-name="BOX Sport 15 Live HD" tvg-logo="https://hls.gd/images/chIcons/1509.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 15 Live HD
-https://4.hls.gd/ch1509/mono.m3u8?token=olgasergej.v2_cXnPTvq9mEpTp6U906VojC6lXak_x9OTiFsaoXgo8d7Lfafi2hJM6ncFbG5qjSM71s7nAvJ_wC4ijmY
-#EXTINF:0 tvg-id="ch2809" tvg-name="BOX SR Sport 1 Live 4K 4K" tvg-logo="https://hls.gd/images/chIcons/2809.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", BOX SR Sport 1 Live 4K 4K
-https://4.hls.gd/ch2809/mono.m3u8?token=olgasergej.v2_XUMapgUezRgmkvWIFc_l1lWHQwfo5qG2bs-XnJaPpPeWoDtdnVbOVkvFlawaxVNojm9R-TUDJjiyDT8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Magenta Sport 1 HD GR
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31578/index.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",ON Sport 1 EG
@@ -2256,40 +2042,22 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31568/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2548/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20099/index.m3u8
-#EXTINF:0 tvg-id="ch2558" tvg-name="ViP Sport 1 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2558.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 1 (Sport Event)
-https://4.hls.gd/ch2558/mono.m3u8?token=olgasergej.v2_QUWCYHf4GUb5hfoai0HWBUkPPC8mYCshb9CR84wJMHVRNi0rbK4ZIoE3VZXL9mdeK0r207NI_rIdrNM
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 10
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20100/index.m3u8
-#EXTINF:0 tvg-id="ch2567" tvg-name="ViP Sport 10 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2567.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 10 (Sport Event)
-https://4.hls.gd/ch2567/mono.m3u8?token=olgasergej.v2_Cn9RdElFE7sA-sZu4BJ2zqY5Yq7oqOjYDElZDQNjbLkOdRaqhqVHfd9V5RreAyPSV-5GAurR6pE5R74
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 11
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20101/index.m3u8
-#EXTINF:0 tvg-id="ch2568" tvg-name="ViP Sport 11 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2568.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 11 (Sport Event)
-https://4.hls.gd/ch2568/mono.m3u8?token=olgasergej.v2_5pYoaP8Km1xM-jsnuTWNkJr2MkqQPaLv-CIdJ2FIihAQaYqD_ynUtybHQRch1v1KRq-zTEM4xsKwPtA
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 12
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20102/index.m3u8
-#EXTINF:0 tvg-id="ch2569" tvg-name="ViP Sport 12 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2569.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 12 (Sport Event)
-https://4.hls.gd/ch2569/mono.m3u8?token=olgasergej.v2_kcmp076kVGxmAPJI0gcyQiviY8GNNJqCXBoRctg2iVH91z5UKCC1Q62uJQJMf-Z1___mIAEBuqcfyjU
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 13
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31674/index.m3u8
-#EXTINF:0 tvg-id="ch2570" tvg-name="ViP Sport 13 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2570.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 13 (Sport Event)
-https://4.hls.gd/ch2570/mono.m3u8?token=olgasergej.v2_td1pmm33m0dM0Hg8LBTLgMI_djnd6ju5zAsDawv2Ti5xsmb7vCly-QOQ5U1wdY7QBv2GJiwXDkYRrXo
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 14
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31675/index.m3u8
-#EXTINF:0 tvg-id="ch2571" tvg-name="ViP Sport 14 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2571.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 14 (Sport Event)
-https://4.hls.gd/ch2571/mono.m3u8?token=olgasergej.v2_P5X1S9Pcz4_frqIiTb3PNB14qBZY0--4sM0JOqfYTF19ukvyLZmJPXtgrNZXAL84E5LmXTCYQ-IME4Y
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 15
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31676/index.m3u8
-#EXTINF:0 tvg-id="ch2572" tvg-name="ViP Sport 15 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2572.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 15 (Sport Event)
-https://4.hls.gd/ch2572/mono.m3u8?token=olgasergej.v2_jPI1CfCQ6VcGL9JiSzWoK6_A3rNF_D3CMMJL4OSuVIkYzWQYuPl06-SI0RTI_-HmfsXRDJb2MJxkC4c
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 16
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31677/index.m3u8
-#EXTINF:0 tvg-id="ch2573" tvg-name="ViP Sport 16 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2573.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 16 (Sport Event)
-https://4.hls.gd/ch2573/mono.m3u8?token=olgasergej.v2_tfi_7_Zb-Kd2M2jDwfGOT1CGUqBcP3ydYcurH6ln-5fDQqWZdqH21QLMHPv7krkVTGCFXPV0LdcLVkQ
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 17
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31678/index.m3u8
-#EXTINF:0 tvg-id="ch2574" tvg-name="ViP Sport 17 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2574.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 17 (Sport Event)
-https://4.hls.gd/ch2574/mono.m3u8?token=olgasergej.v2_ORvOyATSoxPOSw0pcPbRnOxUVE9_JhRbQQI-oTu7wdz5vm2_dKgh6wW39r1yXZBx5buGmQS3iDVZPts
 #EXTINF:-1 tvg-id="" tvg-name="AR| SOLO SPORT 2 FHD" tvg-logo="https://scontent.fcmn3-1.fna.fbcdn.net/v/t39.30808-1/536268349_1188643553288426_5194102762508666988_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s200x200&_nc_cat=100&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=NIBQrddisr8Q7kNvwHsXI-F&_nc_oc=AdoS85gPbdhLhOk7oDxLHsMn9gBYtjRxFUTk382Ubf0jbalLLmiAuJdWLAV9ilNO4Es&_nc_zt=24&_nc_ht=scontent.fcmn3-1.fna&_nc_gid=pD63iqk6q6fK7qqYNE986w&_nc_ss=79289&oh=00_AQLHaL8Nf8HhCAJ4VzQp1bow57ADNlX6-OtnVW03Kq2jhQ&oe=6AA92967" group-title="📺SPORTS m3u8 2📺",AR| SOLO SPORT 2 FHD
 http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250004
 #EXTINF:-1 tvg-id="" tvg-name="AR| SOLO SPORT 2 HD" tvg-logo="https://scontent.fcmn3-1.fna.fbcdn.net/v/t39.30808-1/536268349_1188643553288426_5194102762508666988_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s200x200&_nc_cat=100&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=NIBQrddisr8Q7kNvwHsXI-F&_nc_oc=AdoS85gPbdhLhOk7oDxLHsMn9gBYtjRxFUTk382Ubf0jbalLLmiAuJdWLAV9ilNO4Es&_nc_zt=24&_nc_ht=scontent.fcmn3-1.fna&_nc_gid=pD63iqk6q6fK7qqYNE986w&_nc_ss=79289&oh=00_AQLHaL8Nf8HhCAJ4VzQp1bow57ADNlX6-OtnVW03Kq2jhQ&oe=6AA92967" group-title="📺SPORTS m3u8 2📺",AR| SOLO SPORT 2 HD
@@ -2298,10 +2066,6 @@ http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250006
 http://bouygues.c1e.me:8080/SaadiElhaj/b8:bc:5b:c7:9d:05/250007
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Best4Sport 2 HD LV
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/18015/index.m3u8
-#EXTINF:0 tvg-id="ch3163" tvg-name="BOX Sport 2 Live HD" tvg-logo="https://hls.gd/images/chIcons/3163.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", BOX Sport 2 Live HD
-https://4.hls.gd/ch3163/mono.m3u8?token=olgasergej.v2__bKIO9qjQUygUYXKbc1fQ1S_vnM9Lx8MOT9pJR-imsBLBUvD0tP4rJ7YEUIvZuMKDyuYN01Th6Q49DY
-#EXTINF:0 tvg-id="ch2807" tvg-name="Box SR Sport 2 Live 4K 4K" tvg-logo="https://hls.gd/images/chIcons/2807.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", Box SR Sport 2 Live 4K 4K
-https://4.hls.gd/ch2807/mono.m3u8?token=olgasergej.v2_lMayT7Bv5Mp0d0wZWkCkR97jeUyhLlwWRb2us5igzFABEhoGCmNpgqybVyGgefCa6oaGt5ntNu-X5RI
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Canal+ Sport 2 HD PL
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6099/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Magenta Sport 2 HD GR
@@ -2322,8 +2086,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31569/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2540/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 2
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20103/index.m3u8
-#EXTINF:0 tvg-id="ch2559" tvg-name="ViP Sport 2 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2559.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 2 (Sport Event)
-https://4.hls.gd/ch2559/mono.m3u8?token=olgasergej.v2_xQxsP6duY9irPbJSWmQ87Ea5mNbYV0l9-lmhr5QSU7wM_rSYJ54rSoblup2VdSM-g7LQVK97S1-QmjM
 #EXTINF:-1 tvg-id="" tvg-name="|ALB| ART SPORT 2 HD" tvg-logo="http://logo.ottcst.info/ARTSPORT2.png" group-title="📺SPORTS m3u8 2📺",|ALB| ART SPORT 2 HD
 http://line.ottcst.net:80/70:09:71:45:cc:f3/F6W1FILSXS/3367
 #EXTINF:-1 tvg-id="k-sport2.al" tvg-name="|ALB| K SPORT 2 HD" tvg-logo="http://logo.ottcst.info/KSPORT2.png" group-title="📺SPORTS m3u8 2📺",|ALB| K SPORT 2 HD
@@ -2332,8 +2094,6 @@ http://line.ottcst.net:80/70:09:71:45:cc:f3/F6W1FILSXS/3373
 http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sport Extra HD RO
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31595/index.m3u8
-#EXTINF:0 tvg-id="ch1715" tvg-name="INT: Sport Klub 5 HD" tvg-logo="https://hls.gd/images/chIcons/1715.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", INT: Sport Klub 5 HD
-https://4.hls.gd/ch1715/mono.m3u8?token=olgasergej.v2_pT7wTlRzh0O8-j965cXGIWGryQYBtytgnaB-Eu5Tl5HzrjGtCOLN95NXApAx9Dr-zqwpp-HYqr6yMxc
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sport Klub 1 HD HR
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7269/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sport Klub 2 HD HR
@@ -2354,14 +2114,6 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7276/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7278/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Sport Klub Golf HR
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7277/index.m3u8
-#EXTINF:0 tvg-id="ch1711" tvg-name="SR: Sport Klub 1 HD" tvg-logo="https://hls.gd/images/chIcons/1711.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", SR: Sport Klub 1 HD
-https://4.hls.gd/ch1711/mono.m3u8?token=olgasergej.v2_kBAWaVqfGC97MSWxhgRhGoBv6-BVUpU2DSFPzomNvnUPiINhiXweMbhJ1SMcPQ3cvwWlpb5EpJJLjqM
-#EXTINF:0 tvg-id="ch1712" tvg-name="SR: Sport Klub 2 HD" tvg-logo="https://hls.gd/images/chIcons/1712.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", SR: Sport Klub 2 HD
-https://4.hls.gd/ch1712/mono.m3u8?token=olgasergej.v2_VFifPhUJEd6tX853fa3O2LuF634BgBcDv2VhCqBukpIisMNxLeQbI-vTAH9joImpZIPB_sYvFcRcc5o
-#EXTINF:0 tvg-id="ch1713" tvg-name="SR: Sport Klub 3 HD" tvg-logo="https://hls.gd/images/chIcons/1713.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", SR: Sport Klub 3 HD
-https://4.hls.gd/ch1713/mono.m3u8?token=olgasergej.v2_MvFftPVbTdv8HBCRnirk8kMZ7itlc0Fm-pzvrgBkWGy_eRSwfoadbynW908j85QYbrI9WiCf7oVb3Hg
-#EXTINF:0 tvg-id="ch1714" tvg-name="SR: Sport Klub 4 HD" tvg-logo="https://hls.gd/images/chIcons/1714.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", SR: Sport Klub 4 HD
-https://4.hls.gd/ch1714/mono.m3u8?token=olgasergej.v2_1rKalZhKZbgbSKH9KBL_CWDAJrKSgnNCIW0vffgurhze3GOkljcLUlBnF0vrTe6Bl-NTv4dG9pv7i9c
 #EXTINF:-1 tvg-id="" tvg-name="SRB⚜️ SPORT KLUB 1 FHD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/SK1_RS.png" group-title="📺SPORTS m3u8 2📺",SRB⚜️ SPORT KLUB 1 FHD
 http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640619
 #EXTINF:-1 tvg-id="" tvg-name="SRB⚜️ SPORT KLUB 1 HD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/SK1_RS.png" group-title="📺SPORTS m3u8 2📺",SRB⚜️ SPORT KLUB 1 HD
@@ -2586,12 +2338,6 @@ https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="📺SPORTS m3u8 2📺",Trace Sport Stars (1080p)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:0 tvg-id="ch3353" tvg-name="Trace Sport Stars HD" tvg-logo="https://hls.gd/images/chIcons/3353.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Trace Sport Stars HD
-https://4.hls.gd/ch3353/mono.m3u8?token=olgasergej.v2_oaYt2jwvPeypwWz4FXkgQUV51PwnfGez2iFfsi5nsX_vb_mgqfUZvl3pZ48fk4ehTds9PbbUKcl0pos
-#EXTINF:0 tvg-id="ch1098" tvg-name="AL: Tring Sport 1 HD" tvg-logo="https://hls.gd/images/chIcons/1098.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AL: Tring Sport 1 HD
-https://4.hls.gd/ch1098/mono.m3u8?token=olgasergej.v2_Qo63rgA9ZZ0V5YUycFvxZW1XjP_VhRZwZxMvTtTs5EdUIO3ly0aTuhVtg5s42VJmljEJ5csrBjjJOpo
-#EXTINF:0 tvg-id="ch1099" tvg-name="AL: Tring Sport 2 HD" tvg-logo="https://hls.gd/images/chIcons/1099.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", AL: Tring Sport 2 HD
-https://4.hls.gd/ch1099/mono.m3u8?token=olgasergej.v2_Isr89etEyvKt_ZP0i7IMydwEnw9CqOOLyb43qsNldIeKXLCcOF31ZidTw2EKuGeldZTKm_odGKWu_LI
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Tring Sport 1 HD AL
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31563/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Tring Sport 2 HD AL
@@ -2630,14 +2376,8 @@ https://alpha.tv.online.tm/hls/ch004.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7355/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SRB⚜️ TV PARTIZAN HD" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/TV_PARTIZAN.png" group-title="📺SPORTS m3u8 2📺",SRB⚜️ TV PARTIZAN HD
 http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640570
-#EXTINF:0 tvg-id="ch2109" tvg-name="NO: TV2 Sport Premium 2 HD" tvg-logo="https://hls.gd/images/chIcons/2109.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NO: TV2 Sport Premium 2 HD
-https://4.hls.gd/ch2109/mono.m3u8?token=olgasergej.v2_lvmfmmKJ_0UMfQtpNCnEJXIDau7IBRIr5MkWN9xUqbYokHafobAImQct8GGxb8YgmkIVDSkU8qXZGc4
-#EXTINF:0 tvg-id="ch2108" tvg-name="NO: TV2 Sport Premium HD" tvg-logo="https://hls.gd/images/chIcons/2108.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NO: TV2 Sport Premium HD
-https://4.hls.gd/ch2108/mono.m3u8?token=olgasergej.v2_oRIb5BtvI-zpLbmbae8rWNSm7Y0I3TRrdOZxCtEFfgsGxBtGNsUFdmfftxDdlxRmSxDMTc01FQ6BDdo
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",TV3 Sport SE
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/12100/index.m3u8
-#EXTINF:0 tvg-id="ch1114" tvg-name="SE: TV4 Fotboll HD" tvg-logo="https://hls.gd/images/chIcons/1114.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: TV4 Fotboll HD
-https://4.hls.gd/ch1114/mono.m3u8?token=olgasergej.v2_a9TMA-mtNPlcCR0b69sc8ewaMayAppFIU7NcXflXtwQUMUgtCqbsDMnFAJ6i8Be3rAoa_dCirAEf9co
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",TV4 Hits HD SE
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/12034/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",TV4 Sportkanalen HD SE
@@ -2648,14 +2388,10 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/12042/index.m3u8
 http://91.226.96.110:5555/tvpsport/index.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",TVP Sport HD PL
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2520/index.m3u8
-#EXTINF:0 tvg-id="ch3779" tvg-name="TVPlay ЧМ FIFA Плей-офф HD" tvg-logo="https://hls.gd/images/chIcons/3779.png" tvg-rec="3" group-title="📺SPORTS m3u8 2📺", TVPlay ЧМ FIFA Плей-офф HD
-https://4.hls.gd/ch3779/mono.m3u8?token=olgasergej.v2_oyc6Jv8_Vo49_PrNJjeoSrZr9oemUDCqQlqn0YhIuaZ4tDebNIvg7yEJ7YLMcPDJeHwNYWuw21AZbgQ
 #EXTINF:-1 tvg-id="TVR.Sport.HD.ro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" group-title="📺SPORTS m3u8 2📺",TVR Sport (1440p)
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="📺SPORTS m3u8 2📺",TyC Sports (1080p)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:0 tvg-id="ch549" tvg-name="UDAR TV HD" tvg-logo="https://hls.gd/images/chIcons/549.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", UDAR TV HD
-https://4.hls.gd/ch549/mono.m3u8?token=olgasergej.v2_ex2tTwpt6cseDnKn-fy8YoWYmdkCz840lj-_MnB6uDkukomlPoag2x8b2ykJKqHphYQCcFsqv8ShHg
 #EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="📺SPORTS m3u8 2📺",Unbeaten (1080p)
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm@SD" tvg-logo="https://i.imgur.com/DiIei9F.png" group-title="📺SPORTS m3u8 2📺",CRTV Sports and Entertainment SD (360p)
@@ -2674,22 +2410,6 @@ https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
 https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
 #EXTINF:-1 tvg-id="6357f33cb51d2d00077927c6" tvg-logo="https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png" group-title="📺SPORTS m3u8 2📺",Pluto TV Sport (Sweden) NO
 https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
-#EXTINF:0 tvg-id="ch1109" tvg-name="SE: V Sport 1 HD" tvg-logo="https://hls.gd/images/chIcons/1109.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport 1 HD
-https://4.hls.gd/ch1109/mono.m3u8?token=olgasergej.v2_YX2vuCSso15h_AeK6NATL_hy_Xoi8w0w4tAxjDreblR1sfRm0KFH67wVZiVqlX-jSHJ-yEpU1JmpNy4
-#EXTINF:0 tvg-id="ch1690" tvg-name="SE: V Sport 4K" tvg-logo="https://hls.gd/images/chIcons/1690.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport 4K
-https://4.hls.gd/ch1690/mono.m3u8?token=olgasergej.v2_WpG5MriOhg4XZjXET8yLPoGbppUCud3X9oQV7z6H-Sb-lq9_5YfNTN1peRQAyiszn-WrwMPy7yn5Y8o
-#EXTINF:0 tvg-id="ch1687" tvg-name="SE: V Sport Extra" tvg-logo="https://hls.gd/images/chIcons/1687.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport Extra
-https://4.hls.gd/ch1687/mono.m3u8?token=olgasergej.v2_B7S0cKezg8L30O2GmOnGTC5cwwGdHQDFTo9Wi4kPfYX9neAixFDS5nPtq7QtYtHuISVGqFC-W1iXbWE
-#EXTINF:0 tvg-id="ch1110" tvg-name="SE: V Sport Football HD" tvg-logo="https://hls.gd/images/chIcons/1110.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport Football HD
-https://4.hls.gd/ch1110/mono.m3u8?token=olgasergej.v2_gmBDdmjW6D_oC9vRKLFBeCCMnXu-VJ-aB3bRRq50Nh3_YZiTmIsclGUfMX9uBRwdUxpqESYW5Pyh5lg
-#EXTINF:0 tvg-id="ch1111" tvg-name="SE: V Sport Golf HD" tvg-logo="https://hls.gd/images/chIcons/1111.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport Golf HD
-https://4.hls.gd/ch1111/mono.m3u8?token=olgasergej.v2_NJpHwnXTRKTrJe0O5iSbKOY3NL0HuwEuWpTjDL8BmczFd30khnIu3_jdUQD8kkFmaBkhkp6b89_9Fjk
-#EXTINF:0 tvg-id="ch1688" tvg-name="SE: V Sport Motor" tvg-logo="https://hls.gd/images/chIcons/1688.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport Motor
-https://4.hls.gd/ch1688/mono.m3u8?token=olgasergej.v2_ag9HCJlEySkA6BADwKgfAZLFgRBB0teMGykvTmsQqpzXvPDKN5S6APGaCa962n1WnUKiFibcbk1Wf9M
-#EXTINF:0 tvg-id="ch1689" tvg-name="SE: V Sport Premium" tvg-logo="https://hls.gd/images/chIcons/1689.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", SE: V Sport Premium
-https://4.hls.gd/ch1689/mono.m3u8?token=olgasergej.v2__5W4s8lT3_ItNuuHfVO_PfjRPwT_t2hX_dWaVBWGJOPlokUdmQkTapdulRnevKQmciF7dBJ0stNi9QU
-#EXTINF:0 tvg-id="ch1691" tvg-name="SE: V Sport Vinter" tvg-logo="https://hls.gd/images/chIcons/1691.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", SE: V Sport Vinter
-https://4.hls.gd/ch1691/mono.m3u8?token=olgasergej.v2_54F0hPtUuRflPuTa0c9Xb8gODAL04AEdBDC3YIHPfjXTeZS0S1cmrJp_CK9hlonEqsjuqcFCGs--XHE
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",V Sport 1 HD NO
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/32027/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",V Sport 2 HD NO
@@ -2718,40 +2438,24 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/11111/index.m3u8
 https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Viju+ Sport
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/160/index.m3u8
-#EXTINF:0 tvg-id="ch475" tvg-name="Viju+ Sport HD" tvg-logo="https://hls.gd/images/chIcons/475.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Viju+ Sport HD
-https://4.hls.gd/ch475/mono.m3u8?token=olgasergej.v2_4R4m9_AJnBP472_6WaXhlNlcC4gW9fykLyeC5w5b3u_AIlMxr5N9_-IXvvZUNLwnejj1aLn2mcpoFQ
 #EXTINF:-1 tvg-id="VinhLongTV4.vn@SD" tvg-logo="https://i.imgur.com/ARhIkvR.png" group-title="📺SPORTS m3u8 2📺",Vinh Long TV 4 (720p)
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="📺SPORTS m3u8 2📺",Vinx TV (1080p)
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",ViP Sport 3
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20104/index.m3u8
-#EXTINF:0 tvg-id="ch2560" tvg-name="ViP Sport 3 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2560.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 3 (Sport Event)
-https://4.hls.gd/ch2560/mono.m3u8?token=olgasergej.v2_z7vyawpeV5HeDyHlMdnsNyfM-u8H2eth3OniH4icg1EUKq51teGrq_i89VljZul0utUviA8PGVB2BII
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 4
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20105/index.m3u8
-#EXTINF:0 tvg-id="ch2561" tvg-name="ViP Sport 4 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2561.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 4 (Sport Event)
-https://4.hls.gd/ch2561/mono.m3u8?token=olgasergej.v2_rUtV151ZPzKB0TCMVsPvoFXnh9IiKYnuVRxEvQBu7gL1RIpwHKf1OIGEhQMmdQjaBl29LUjMJpPhwss
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 5
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20106/index.m3u8
-#EXTINF:0 tvg-id="ch2562" tvg-name="ViP Sport 5 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2562.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 5 (Sport Event)
-https://4.hls.gd/ch2562/mono.m3u8?token=olgasergej.v2_tukJvj97zENKVfCGmX5fedK9kbf0oJz0x1_ynOQURKFr178n-0WgygaZ1N28dqw5nOSN5aURPG-LT7E
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 6
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20107/index.m3u8
-#EXTINF:0 tvg-id="ch2563" tvg-name="ViP Sport 6 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2563.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 6 (Sport Event)
-https://4.hls.gd/ch2563/mono.m3u8?token=olgasergej.v2_zBmexaWIK2zKo-US8-3oxO1SeazBenerB4kSD_cw40ZAdylwv6rV8D5LbfRCgKOz5tx-SF1HuQpXIUM
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 7
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20108/index.m3u8
 #EXTINF:0 tvg-id="ch2564" tvg-name="ViP Sport 7 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2564.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 7 (Sport Event)
-https://4.hls.gd/ch2564/mono.m3u8?token=olgasergej.v2_mz2QgZOtFAsJa6EIpH29dGiITBMX69RKNZORKoMsE4bH9SKch1ztfGg1IJg0_Hm6BiiwDkBd_TQhhYE
-#EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20109/index.m3u8
-#EXTINF:0 tvg-id="ch2565" tvg-name="ViP Sport 8 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2565.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 8 (Sport Event)
-https://4.hls.gd/ch2565/mono.m3u8?token=olgasergej.v2_i9RcKvfQM5vn4FOpYJU757qqoDReZChTYR0m8Q-DbWbOICMBZiZSz8NuFM8OT92hIw8YwyIGfSlx5V4
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",ViP Sport 9
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/20110/index.m3u8
-#EXTINF:0 tvg-id="ch2566" tvg-name="ViP Sport 9 (Sport Event)" tvg-logo="https://hls.gd/images/chIcons/2566.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", ViP Sport 9 (Sport Event)
-https://4.hls.gd/ch2566/mono.m3u8?token=olgasergej.v2_zSCeFigXXhgGhw41gi2MjP34g5vxKl8jY_cILNTtrCnLH9SFy134QmqjzzClmHZYoY0GaUxcVOUGV8A
 #EXTINF:-1 tvg-id="VTVPlus.uy@SD" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="📺SPORTS m3u8 2📺",VTV Plus (1080p)
 http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:-1 tvg-id="VTV6.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp" group-title="📺SPORTS m3u8 2📺",VTV6 (720p)
@@ -2784,18 +2488,6 @@ http://saplix23.com:80/RQZ9MG5/6WC2K23/1052179
 http://saplix23.com:80/RQZ9MG5/6WC2K23/1052173
 #EXTINF:-1 group-title="📺SPORTS m3u8 2📺",NL - ZIGGO SPORT UHD (ONLY 4K DEVICE)
 http://saplix23.com:80/RQZ9MG5/6WC2K23/1052172
-#EXTINF:0 tvg-id="ch1881" tvg-name="NL: Ziggo Sport 2 HD" tvg-logo="https://hls.gd/images/chIcons/1881.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport 2 HD
-https://4.hls.gd/ch1881/mono.m3u8?token=olgasergej.v2_zxTmTIfS4WnE7ODl2t2h6CO94h1tzXX4lTQCFJkGg9lacpLXMK_9Aia9YGtPtLEqbtHjEpog9V8-zyU
-#EXTINF:0 tvg-id="ch147" tvg-name="NL: Ziggo Sport 3 HD" tvg-logo="https://hls.gd/images/chIcons/147.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport 3 HD
-https://4.hls.gd/ch147/mono.m3u8?token=olgasergej.v2_iJjvQMRU5lGExilp7hxGWWhV72xXeXJdB0KVD133Vjm2g-L-w3sWzlO64rksBHfujZo23rumL2cLGA
-#EXTINF:0 tvg-id="ch2119" tvg-name="NL: Ziggo Sport 4 HD" tvg-logo="https://hls.gd/images/chIcons/2119.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport 4 HD
-https://4.hls.gd/ch2119/mono.m3u8?token=olgasergej.v2_XSE6_Dq3kcIFi8VX3tnGKI0U4Pjp2CKcfglTUcM5LNx_N9XZmNbt2tKl6wM80-svCZdA34Bdp-V9-QA
-#EXTINF:0 tvg-id="ch2515" tvg-name="NL: Ziggo Sport 5 HD" tvg-logo="https://hls.gd/images/chIcons/2515.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport 5 HD
-https://4.hls.gd/ch2515/mono.m3u8?token=olgasergej.v2_ujwApzuUbhtzJ6gbtcvRwdP8Jf8OjX4MZpab8xtaHOzhGLI3Tg2JaogQXl0AoHDmhwTsfDyWvUw1sUs
-#EXTINF:0 tvg-id="ch2118" tvg-name="NL: Ziggo Sport 6 HD" tvg-logo="https://hls.gd/images/chIcons/2118.png" tvg-rec="0" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport 6 HD
-https://4.hls.gd/ch2118/mono.m3u8?token=olgasergej.v2_JZTPYo-4lAv2Dm2L3h2qszZ3n0pJOgWdg8S0bq-0Irf-6BYY2Yh0DkalewpmDv0QjPlvlptheHi8hnA
-#EXTINF:0 tvg-id="ch2113" tvg-name="NL: Ziggo Sport HD" tvg-logo="https://hls.gd/images/chIcons/2113.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", NL: Ziggo Sport HD
-https://4.hls.gd/ch2113/mono.m3u8?token=olgasergej.v2_X-C88p8oXre1V0yZwUQyOk8Qm19PTgGPqSVU_Mo892aD8opVCztJN64r2vUFL60UMcMriY2BbfCK9H4
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Ziggo Sport 2 HD NL
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2561/index.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Ziggo Sport 3 HD NL
@@ -2808,26 +2500,10 @@ http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640573
 http://vip4kfc.xyz:8080/k9cpJjXr/dSXEQYdBgqZS/640572
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Бокс ТВ
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/870/index.m3u8
-#EXTINF:0 tvg-id="ch037" tvg-name="Бокс ТВ" tvg-logo="https://hls.gd/images/chIcons/37.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Бокс ТВ
-https://4.hls.gd/ch037/mono.m3u8?token=olgasergej.v2_cdZvqbfta8DRUIUSyL84wPDODy7S2K683bXZEFK8OBkOuPU0TqWklPkLrhlKGaPhCsfzFSfTtzQ0
-#EXTINF:0 tvg-id="ch3828" tvg-name="БУМ TV" tvg-logo="https://hls.gd/images/chIcons/3828.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", БУМ TV
-https://4.hls.gd/ch3828/mono.m3u8?token=olgasergej.v2_cko4L99xDMrLQITNjLcZma-ZSFWzr6VKufpS23H6cZ9zRf0JADxpZncHKLONJupS3mwZkhF89CPw_tI
-#EXTINF:0 tvg-id="ch537" tvg-name="Волейбол" tvg-logo="https://hls.gd/images/chIcons/537.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Волейбол
-https://4.hls.gd/ch537/mono.m3u8?token=olgasergej.v2_i0MDp4aAQtaV9ykVEJM_Xk3YrmfXAGS9Rb5z_Vz5LHRpuyv5yeqhzKZx2Wx6YMzanDsSWSEEhgGl-Q
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Волейбол HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/31920/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Живи Активно HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15143/index.m3u8
-#EXTINF:0 tvg-id="ch1880" tvg-name="Живи Активно HD" tvg-logo="https://hls.gd/images/chIcons/1880.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Живи Активно HD
-https://4.hls.gd/ch1880/mono.m3u8?token=olgasergej.v2_w_l0zxUFtoY6iw3HJwsLtAF9RUQlLBhhM3OEOCIVnWWRduOVUj72o4aNBR_QH-hji7Be5JC2pLw7vsI
-#EXTINF:0 tvg-id="ch530" tvg-name="Живи!" tvg-logo="https://hls.gd/images/chIcons/530.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Живи!
-https://4.hls.gd/ch530/mono.m3u8?token=olgasergej.v2_d37dfJUPl6Jk4rgeR6uKfBpijGMQ9lWyesiIspIVZKv3RYmyp6yvLBiShAWrwZr2Eha5VZ4L1nfxZg
-#EXTINF:0 tvg-id="ch3826" tvg-name="Игра HD" tvg-logo="https://hls.gd/images/chIcons/3826.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Игра HD
-https://4.hls.gd/ch3826/mono.m3u8?token=olgasergej.v2_JekPsH-9w-os6nKPB83Zbwc9DhmG7JLe8sGQ4GyBWVt0l5ULWDcQlwaFuP6jubg9D4uJEozhmUZTNkM
-#EXTINF:0 tvg-id="ch034" tvg-name="КХЛ HD" tvg-logo="https://hls.gd/images/chIcons/34.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", КХЛ HD
-https://4.hls.gd/ch034/mono.m3u8?token=olgasergej.v2_Ng8AcXqb-O2iAvVvu0I89xca9nJtDlm9LFHTD4k6Tczic8ejArPsk6UWaj7zNOUbr8fvml9rJZq_
-#EXTINF:0 tvg-id="ch138" tvg-name="КХЛ Prime HD" tvg-logo="https://hls.gd/images/chIcons/138.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", КХЛ Prime HD
-https://4.hls.gd/ch138/mono.m3u8?token=olgasergej.v2_ojCa_y8MzEdSY-esgwzmWZHPwhjsCHf45ADQm-kXJQ7PiRUTBBWP2JCT47AUoYoRAJ0GzIjTP4_vtg
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч ТВ
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/535/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Матч ТВ +0 (Белгород)
@@ -2852,96 +2528,30 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15387/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/15335/index.m3u8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч ТВ +8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6052/index.m3u8
-#EXTINF:0 tvg-id="ch057" tvg-name="Матч! FHD" tvg-logo="https://hls.gd/images/chIcons/57.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! FHD
-https://4.hls.gd/ch057/mono.m3u8?token=olgasergej.v2_01t1ES4_swsJYY1fKJllkpx1BXpC5px_0iTbNBZvU5pY533zPqeiH-mJ_Nil0xVu2A6axMfXd1Ba
-#EXTINF:0 tvg-id="ch609" tvg-name="Матч! HD" tvg-logo="https://hls.gd/images/chIcons/609.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! HD
-https://4.hls.gd/ch609/mono.m3u8?token=olgasergej.v2_SgNtRdpwJEC02EscAxA5BAo_HUx97dMTKcfjYqStzrWf9_nJu7H_1SLwQekjbryPqLrKNNo-57JLkg
-#EXTINF:0 tvg-id="ch1951" tvg-name="Матч! HD Double" tvg-logo="https://hls.gd/images/chIcons/1951.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! HD Double
-https://4.hls.gd/ch1951/mono.m3u8?token=olgasergej.v2_yiekFZ9mdK32fanyRfBJNKepNEhgY3ZHZtG92e0k3891SaFP7u-oqoxjnkQXTY2WrnfTn-PypdxkN1I
-#EXTINF:0 tvg-id="ch2126" tvg-name="Матч! SD" tvg-logo="https://hls.gd/images/chIcons/2126.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! SD
-https://4.hls.gd/ch2126/mono.m3u8?token=olgasergej.v2_gY-WtEnt8H9RwiX6X7TBSIfmCFxzDZCt61EcM28Hxug5yxk8ah30LxqjzXr_pDZFMl4u27kTUfRcYKU
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Арена
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/528/index.m3u8
-#EXTINF:0 tvg-id="ch055" tvg-name="Матч! Арена FHD" tvg-logo="https://hls.gd/images/chIcons/55.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Арена FHD
-https://4.hls.gd/ch055/mono.m3u8?token=olgasergej.v2_gShPyZN7Y3zVrh8W3F70M27MUmXLLvK4UQoYlxQ6GraJUgt781K_Hf0x5P5GBgtK4PNzq-eMf_ED
-#EXTINF:0 tvg-id="ch2014" tvg-name="МАТЧ! Арена HD" tvg-logo="https://hls.gd/images/chIcons/2014.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", МАТЧ! Арена HD
-https://4.hls.gd/ch2014/mono.m3u8?token=olgasergej.v2_TbU1MI1UP7iEzism8d77DwxJyVgfPMoVNrmT8iAsFgSH8AUK50nxBhLnlaMHnRz0jlU_oYvelKrb_FE
-#EXTINF:0 tvg-id="ch3305" tvg-name="МАТЧ! Арена HD Double" tvg-logo="https://hls.gd/images/chIcons/3305.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", МАТЧ! Арена HD Double
-https://4.hls.gd/ch3305/mono.m3u8?token=olgasergej.v2_axSGgSZDqtlTadNXiWAYiYha2p9YWNI7sDstis3icPtbLeoGIuo3ZRejx15RsIpniYML-2Ay9tqaZYI
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Боец
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/150/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Матч! Боец HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19221/index.m3u8
-#EXTINF:0 tvg-id="ch036" tvg-name="Матч! Боец HD" tvg-logo="https://hls.gd/images/chIcons/36.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Боец HD
-https://4.hls.gd/ch036/mono.m3u8?token=olgasergej.v2_lePPZdLYhU-XibyDup2JDTBNidSqPF-OlZ4q7r-Bz2G1NadjMfwk6O0yQ4eDnkDwAgr04PCJzish
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Игра
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/529/index.m3u8
-#EXTINF:0 tvg-id="ch056" tvg-name="Матч! Игра FHD" tvg-logo="https://hls.gd/images/chIcons/56.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Игра FHD
-https://4.hls.gd/ch056/mono.m3u8?token=olgasergej.v2_3jry_BdqjfetVIfZ92GDeWQzJbdPdEp7kmaAJjfAr_VAeoK-4yNoNUu0EmHGC4LZpNtgjBubYIhb
-#EXTINF:0 tvg-id="ch3303" tvg-name="Матч! Игра HD" tvg-logo="https://hls.gd/images/chIcons/3303.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Игра HD
-https://4.hls.gd/ch3303/mono.m3u8?token=olgasergej.v2_taBWS4nnMyQ-4zXT9iet0RcHSuQAE5x8U4mcWuxrqBrEta08q5Qklgkq-P9TrWrx2ZJpoS6MC28jXyo
-#EXTINF:0 tvg-id="ch699" tvg-name="Матч! Игра HD Double" tvg-logo="https://hls.gd/images/chIcons/699.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Игра HD Double
-https://4.hls.gd/ch699/mono.m3u8?token=olgasergej.v2_HpOKyRC825U1JByqhIbXSRcgOivGer39r5doFlwKBy_6kRl7Mhk_IzmWsI2qVXtm-wyPkvnKCx5e1A
-#EXTINF:0 tvg-id="ch3304" tvg-name="Матч! Игра SD" tvg-logo="https://hls.gd/images/chIcons/3304.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Игра SD
-https://4.hls.gd/ch3304/mono.m3u8?token=olgasergej.v2_li5x9rLETmTNwezmNvtn-Kp9KyDT833gC6uF1LrSbQDpcsb277lRHwaK256BgRtuSzIk_8rrNnw6WL8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Планета
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/123/index.m3u8
-#EXTINF:0 tvg-id="ch688" tvg-name="Матч! Планета" tvg-logo="https://hls.gd/images/chIcons/688.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Планета
-https://4.hls.gd/ch688/mono.m3u8?token=olgasergej.v2_HiLoD83Y7bWOApH2gtb_yUqskCc-qPO0dcYFkYkKvJJ_g_bKsnZIbIb9EGjTA5g55X8UJi5dWwy8LA
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Премьер
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/531/index.m3u8
-#EXTINF:0 tvg-id="ch135" tvg-name="Матч! Премьер FHD" tvg-logo="https://hls.gd/images/chIcons/135.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Премьер FHD
-https://4.hls.gd/ch135/mono.m3u8?token=olgasergej.v2_ASxrZOIgCbEpyslzioqKVE3H13YpQkuKr74wcUMYd8tExdBOoq-lr3XuFG2ucXQAfswFj5rR7JeBzw
-#EXTINF:0 tvg-id="ch698" tvg-name="Матч! Премьер HD" tvg-logo="https://hls.gd/images/chIcons/698.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Премьер HD
-https://4.hls.gd/ch698/mono.m3u8?token=olgasergej.v2_suVkkaY3mH5Kpwzu0yJn-AOMM6UsTkrpjKBAhNOnX7zaV3l9b_aRsGTfRS0vbiVIKiwDJJPJAnYTSQ
-#EXTINF:0 tvg-id="ch1700" tvg-name="Матч! Премьер HD Double" tvg-logo="https://hls.gd/images/chIcons/1700.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Премьер HD Double
-https://4.hls.gd/ch1700/mono.m3u8?token=olgasergej.v2_M17kfusZ4m59qP7ZEWQAyoCfNTPkpxxIDIxIi2ud2Hszw7AZgKLjxJgbcchesBsAIvWl9BJ6ziRhEUI
-#EXTINF:0 tvg-id="ch2005" tvg-name="Матч! Премьер SD" tvg-logo="https://hls.gd/images/chIcons/2005.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Премьер SD
-https://4.hls.gd/ch2005/mono.m3u8?token=olgasergej.v2_MN10bVnAUL3DxnzeHgsO65X7-uMXKt7_fGKSGccKVDvtYjTijWfSDfzbQuWMnHYWu-wwJtJ5txKqnk4
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Страна
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/107/index.m3u8
-#EXTINF:0 tvg-id="ch471" tvg-name="Матч! Страна FHD" tvg-logo="https://hls.gd/images/chIcons/471.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Страна FHD
-https://4.hls.gd/ch471/mono.m3u8?token=olgasergej.v2_k7PfmFcd4OyW-qw56MkZj11TV6UnV8FJRT93_z0opTpEF-8PiGU2afIe0LyVmZYdgpX1RnY4ZrmPDA
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Матч! Страна HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19219/index.m3u8
-#EXTINF:0 tvg-id="ch2016" tvg-name="МАТЧ! Страна HD Double" tvg-logo="https://hls.gd/images/chIcons/2016.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", МАТЧ! Страна HD Double
-https://4.hls.gd/ch2016/mono.m3u8?token=olgasergej.v2_jj7S1EmGGmasfnPAIbHKE2fAMQGulaPtBNfu2hyIoCe13gZ6aH2vIGT7l1ZJvinzFstu8zkZJOXTaw4
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Футбол 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/124/index.m3u8
-#EXTINF:0 tvg-id="ch061" tvg-name="Матч! Футбол 1 FHD" tvg-logo="https://hls.gd/images/chIcons/61.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 1 FHD
-https://4.hls.gd/ch061/mono.m3u8?token=olgasergej.v2_804vuCOnh8z32vbKmokVIZloP4X_ChsaQY66lxmXQkKM2eQYd9Oi7VB8L03UgPEKxoeyWSdOmGM5
-#EXTINF:0 tvg-id="ch695" tvg-name="Матч! Футбол 1 HD" tvg-logo="https://hls.gd/images/chIcons/695.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 1 HD
-https://4.hls.gd/ch695/mono.m3u8?token=olgasergej.v2_ShJkVPMXdqifKnIv9dsMOLmMIxcz6z6qpDK9UOjSLENcSg_HcPXldiWDrUME9JuhZB_grHAdK1wFRg
-#EXTINF:0 tvg-id="ch1720" tvg-name="Матч! Футбол 1 HD Double" tvg-logo="https://hls.gd/images/chIcons/1720.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 1 HD Double
-https://4.hls.gd/ch1720/mono.m3u8?token=olgasergej.v2_jPijvfwvfS6VtJD1rv5U3TFJ_y3h_KdREMgmMP82rMpVm5xiFGJNRWRqudqwQr8GPFHlS8AkKYWQY00
-#EXTINF:0 tvg-id="ch2123" tvg-name="Матч! Футбол 1 SD" tvg-logo="https://hls.gd/images/chIcons/2123.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 1 SD
-https://4.hls.gd/ch2123/mono.m3u8?token=olgasergej.v2_VAwSs45ifCQeC43WdXXhFOqpptNYUk71HHABq84GcrWJjQRcPpNLdpfELIP_zAXShdxPVbwPogkMrEI
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Футбол 2
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/530/index.m3u8
-#EXTINF:0 tvg-id="ch062" tvg-name="Матч! Футбол 2 FHD" tvg-logo="https://hls.gd/images/chIcons/62.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 2 FHD
-https://4.hls.gd/ch062/mono.m3u8?token=olgasergej.v2_iIGx6zJhh6agQgT-SUddBek96aUCXaDo4DU2leMBWTsC4n2k77faCHXIRwqA7nF74Chny4BgbRm8
-#EXTINF:0 tvg-id="ch696" tvg-name="Матч! Футбол 2 HD" tvg-logo="https://hls.gd/images/chIcons/696.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 2 HD
-https://4.hls.gd/ch696/mono.m3u8?token=olgasergej.v2_UrH1S0yz5CKAKLkVPeO-Y4HQu55sr96MLlCYC2nyK22mEntzg7_zIb2AAzwGQJFhlAmmk_EtsKWijg
-#EXTINF:0 tvg-id="ch1948" tvg-name="Матч! Футбол 2 HD Double" tvg-logo="https://hls.gd/images/chIcons/1948.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 2 HD Double
-https://4.hls.gd/ch1948/mono.m3u8?token=olgasergej.v2_GXs1D_GeLbkyC1Rj8o-yH1fDvvAh4ElaHcOqLW3ajQnwym4mAc5HAg8-MiYDSed9alTWOEymxIgwPvE
-#EXTINF:0 tvg-id="ch2124" tvg-name="Матч! Футбол 2 SD" tvg-logo="https://hls.gd/images/chIcons/2124.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 2 SD
-https://4.hls.gd/ch2124/mono.m3u8?token=olgasergej.v2_G0ZBIJSGNbfwSkxCgIa65nVXc8crYXZ3qRnNE8WuMpKW1I6WX10FjN5rTG1CXAoir1YNAI6XjmjIW9Y
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Матч! Футбол 3
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/522/index.m3u8
-#EXTINF:0 tvg-id="ch063" tvg-name="Матч! Футбол 3 FHD" tvg-logo="https://hls.gd/images/chIcons/63.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 3 FHD
-https://4.hls.gd/ch063/mono.m3u8?token=olgasergej.v2_w0A_flqmMTo-x6e0F3GHK0tn0Yb5TtM1LP3gOQbFcRLVdGNu4nmnm18t4jguxZolqoyI2gNMOGZ5
-#EXTINF:0 tvg-id="ch697" tvg-name="Матч! Футбол 3 HD" tvg-logo="https://hls.gd/images/chIcons/697.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 3 HD
-https://4.hls.gd/ch697/mono.m3u8?token=olgasergej.v2_SZhSOaSkPe-Ov_4t4RqTsdQsDSyf7JJ0ih1uJLsgzNRfxJm_LGFqq7Fm53LBf6g6cFSw4YkpOULRvg
-#EXTINF:0 tvg-id="ch255" tvg-name="Матч! Футбол 3 HD Double" tvg-logo="https://hls.gd/images/chIcons/255.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 3 HD Double
-https://4.hls.gd/ch255/mono.m3u8?token=olgasergej.v2_Wm81rknTZpl06rcBSP1DIv5hvFUmN4BRYkAyBim-HlyCf3EM869vMCVS7v-ksRE-akY9Uv9LN7JyhA
-#EXTINF:0 tvg-id="ch2125" tvg-name="Матч! Футбол 3 SD" tvg-logo="https://hls.gd/images/chIcons/2125.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Матч! Футбол 3 SD
-https://4.hls.gd/ch2125/mono.m3u8?token=olgasergej.v2_iIz8PArFzhtfPReoPUVEgnVaJeR95mBdiox7A3CzNu0z85RsIknZpdMHTOw8FG-1IAw1Uoc-jp7r890
-#EXTINF:0 tvg-id="ch567" tvg-name="Мото Драйв HD" tvg-logo="https://hls.gd/images/chIcons/567.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Мото Драйв HD
-https://4.hls.gd/ch567/mono.m3u8?token=olgasergej.v2_QYGe7WnvpYYkQ5XfQUB9fc2RvTwAACrFGgR8Us3xUixjHDVxYM5rNas9mNoWZGf07a8sUsic-ASF9A
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Мяч HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/10058/index.m3u8
-#EXTINF:0 tvg-id="ch708" tvg-name="Мяч HD" tvg-logo="https://hls.gd/images/chIcons/708.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Мяч HD
-https://4.hls.gd/ch708/mono.m3u8?token=olgasergej.v2_Ru4WINGVYd-RBASfWamQ23eTGh_EcAOpjPFTx2G9vki5yRAE43IZEnMHmoF-CmW0H2O7xv02ae6wYw
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Окко Event 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/14186/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Окко Event 2
@@ -2954,36 +2564,16 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/14189/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/14190/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Окко Event 6
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/14191/index.m3u8
-#EXTINF:0 tvg-id="ch2863" tvg-name="Окко Прайм Спорт HD (без гарантии)" tvg-logo="https://hls.gd/images/chIcons/2863.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Окко Прайм Спорт HD (без гарантии)
-https://4.hls.gd/ch2863/mono.m3u8?token=olgasergej.v2_QXSdSQRuVdkXBXQqsl9e3q8ZxO5WvASi3fWLnF4xjN2ym_OcVfmdl7NKyspWR6bToagiuTJsEslpFc8
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Окко Футбол HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/6554/index.m3u8
-#EXTINF:0 tvg-id="ch3051" tvg-name="Окко Футбол HD (без гарантии)" tvg-logo="https://hls.gd/images/chIcons/3051.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Окко Футбол HD (без гарантии)
-https://4.hls.gd/ch3051/mono.m3u8?token=olgasergej.v2_ts2cJfBo5cc_BUKoUU3cp_xwOEM5OtEi6Za8mXlUmwGn_K7lk70poYbaGM4HKmobE3by675hXEQOVqk
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Окко Футбол UHD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19430/index.m3u8
-#EXTINF:0 tvg-id="ch3911" tvg-name="Окко Чемпионат HD" tvg-logo="https://hls.gd/images/chIcons/3911.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Окко Чемпионат HD
-https://4.hls.gd/ch3911/mono.m3u8?token=olgasergej.v2_egVuYL-o_sX6fSRLuMqmwebG9xpgvoED9JB8Oqk7cRCHBLEabjcUqC-2IJnT-K3_Tfcyg7q1VbvBImQ
-#EXTINF:0 tvg-id="ch3050" tvg-name="Окко Спорт HD (без гарантии)" tvg-logo="https://hls.gd/images/chIcons/3050.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Окко Спорт HD (без гарантии)
-https://4.hls.gd/ch3050/mono.m3u8?token=olgasergej.v2_0txcuiQoAr_7gN3YWIltlJRNZ4frfFe9FoCWihgeyIQysl4ZhkQR30Y3AH7FsqPndIkBd-SfB7otkqc
-#EXTINF:0 tvg-id="ch543" tvg-name="Поединок HD" tvg-logo="https://hls.gd/images/chIcons/543.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Поединок HD
-https://4.hls.gd/ch543/mono.m3u8?token=olgasergej.v2_0p4L6vFM0oZdzNff6yCOK3dzC3LR4cyKHaaJ7BCJ9HKh-VsaXCFNmf2_rRZ-T_GAuNa1A38m_Zrbmw
-#EXTINF:0 tvg-id="ch3827" tvg-name="Сила HD" tvg-logo="https://hls.gd/images/chIcons/3827.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Сила HD
-https://4.hls.gd/ch3827/mono.m3u8?token=olgasergej.v2_vu7XWFTDYrkxFcLNWHZ08b0M5u2Snl2M56kIMy8o7-rmZr-XjKHlrOpJHJLbkej7YDxK5HG_twIUtE0
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",Старт FHD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/2154/index.m3u8
-#EXTINF:0 tvg-id="ch662" tvg-name="Старт HD" tvg-logo="https://hls.gd/images/chIcons/662.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Старт HD
-https://4.hls.gd/ch662/mono.m3u8?token=olgasergej.v2_0f9MIUtVeR9oDW3MZTntCMuW41RtvR_G1kyQnAfwvm0RkIRM4dW_7VxYJMWNbRcwNaHrl0flPKfgvA
-#EXTINF:0 tvg-id="ch3912" tvg-name="Старт Баскет HD" tvg-logo="https://hls.gd/images/chIcons/3912.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Старт Баскет HD
-https://4.hls.gd/ch3912/mono.m3u8?token=olgasergej.v2_vosCsX1escMFGITU7JAQ5xx8c12wVNXci0Py41dP-Znz49wJlEVYwAXy_UuLakM7W_QfWuwB3jhieo0
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Старт Триумф HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/16034/index.m3u8
-#EXTINF:0 tvg-id="ch2502" tvg-name="Старт Триумф HD" tvg-logo="https://hls.gd/images/chIcons/2502.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Старт Триумф HD
-https://4.hls.gd/ch2502/mono.m3u8?token=olgasergej.v2_1QlmxhyzV2Z6WF1ZdhVBgi66wSgSYOYS25VavQOsw3g-d_LeGtE7p9ZhAZFNm3I897-ntiYnQFZHVAs
 #EXTINF:0 tvg-rec="1" group-title="📺SPORTS m3u8 2📺",ТВ Спорт HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/10057/index.m3u8
-#EXTINF:0 tvg-id="ch447" tvg-name="ТВ Спорт HD" tvg-logo="https://hls.gd/images/chIcons/447.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", ТВ Спорт HD
-https://4.hls.gd/ch447/mono.m3u8?token=olgasergej.v2_eEBPF4stq2zomi2Duekb2W44MDZXdxqpdTGYUCfrkeXHpdAnJD-of8x4EipE-_An9TVHHucftvfBcg
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Триколор Спорт 1
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7360/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Триколор Спорт 2
@@ -2998,12 +2588,9 @@ http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/7364/index.m3u8
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/5050/index.m3u8
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Футбол HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/19244/index.m3u8
-#EXTINF:0 tvg-id="ch1702" tvg-name="Футбол HD" tvg-logo="https://hls.gd/images/chIcons/1702.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Футбол HD
-https://4.hls.gd/ch1702/mono.m3u8?token=olgasergej.v2_HGArw0_AQ7fYtwFCQPdAqJbuhu-eIQWTx7k5CfFUBDH3B4EVCZAcn0-TPykYGPzk-r_8tseTYr4N_Ko
 #EXTINF:0 tvg-rec="0" group-title="📺SPORTS m3u8 2📺",Хоккей ТВ HD
 http://b3894634.edemist.com/iptv/9GYX6NAF4P4STU/10039/index.m3u8
-#EXTINF:0 tvg-id="ch663" tvg-name="Хоккей ТВ HD" tvg-logo="https://hls.gd/images/chIcons/663.png" tvg-rec="7" group-title="📺SPORTS m3u8 2📺", Хоккей ТВ HD
-https://4.hls.gd/ch663/mono.m3u8?token=olgasergej.v2_YqOMqdkxru_1ewRCrXyFHQ0IIEjU9fpY-SG5AmOLCSlo-Rmm26yZvpAFFj8dYhghWYMq1II3eYg_XQ
+
 
 
 ================================
