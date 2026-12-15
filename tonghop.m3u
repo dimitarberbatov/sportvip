@@ -322,6 +322,60 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b788
 ================================
 
 
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/icon-DiktaTV/Bein%20Sports%20Xtra%20Espa%C3%B1ol%20US.png",BEIN SPORTS XTRA ESPAÑOL US
+#EXTVLCOPT:http-user-agent=TiviMate/4.7.0
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/icon-DiktaTV/Bein%20Sports%20Xtra%20US.png",BEIN SPORTS Xtra US
+#EXTVLCOPT:http-user-agent=TiviMate/4.7.0
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: Bein Sports LaLiga FHD
+http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/7868
+#EXTINF:-1 tvg-chno="142" tvg-id="SkySp.Action.uk" tvg-name="Sky Sports Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="📺SPORTS m3u8📺",Sky Sports Action
+http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Premier Sports 1 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/200230
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 1 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246323
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 2 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246324
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 3 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/200224
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 4 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246325
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 4K
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/339878
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 5 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246326
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 6 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246327
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-11b0bb82-81b6-4c8c-bd29-93adacefcd8f.jpg", HK: Now Sports 7 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/246328
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: DAZN LaLiga 2 FHD
+http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/283406
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: DAZN LaLiga 2 HD
+http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/377450
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: DAZN LaLiga FHD
+http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/283405
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: DAZN LaLiga HD
+http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/284190
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 1 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/9636
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 1 HD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/304070
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 2 FHD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/90555
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 2 HD
+http://royallivetv.club:80/gTTUesHD/YWRzphB913/304071
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/icon-DiktaTV/CCTV%205.png",CCTV 5
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:contentlookup=false
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/icon-DiktaTV/Barca%20TV.png",BARÇA TV
+#EXTVLCOPT:http-user-agent=OTT Navigator 1.9.6.4 (Android)
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+
 #EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://canvas-lb.tubitv.com/opts/Lz_AGLm13QancA==/0db3dce1-41f0-4900-8fcc-3983ab4d492d/CPwDEJ0COgUxLjEuOQ==" ,FUBO NETWORK 1
 https://wurlfubo.global.transmit.live/hls/67f42332d3dd98936978f581/v1/fubotv_fubo_sports_network_1/lg_us/latest/main/hls/playlist.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://canvas-lb.tubitv.com/opts/Lz_AGLm13QancA==/0db3dce1-41f0-4900-8fcc-3983ab4d492d/CPwDEJ0COgUxLjEuOQ==" ,FUBO NETWORK 2
