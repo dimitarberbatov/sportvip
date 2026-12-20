@@ -417,6 +417,55 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="" group-title="📺SPORTS m3u8📺",beIN SPORTS XTRA en Espanol
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.4s" gau-resolution="3840x2160" gau-bitrate="Không rõ",|4K| SKY SPORTS 2 UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1284556&extension=ts&play_token=uj6UCSet9J
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",ES - DAZN BAR 1 FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1108482&extension=ts&play_token=J65nCCdMwn
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",ES - DAZN BAR 1 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1108483&extension=ts&play_token=pPWJmQQk5z
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",ES - DAZN MOTOGP FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1366413&extension=ts&play_token=yhQT4SJJF6
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",IT - SKY DAZN WEB 2 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=601790&extension=ts&play_token=WxDkk64LFQ
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.8s" gau-resolution="1920x1080" gau-bitrate="Không rõ",PT - DAZN 1 UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=250642&extension=ts&play_token=h3Bncnh2xa
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",PT -  DAZN 2 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=812993&extension=ts&play_token=UIAvYSMe3r
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",PT - DAZN 2 UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=250641&extension=ts&play_token=MNFVzeLcgc
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",PT - DAZN 4 UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=250639&extension=ts&play_token=b5iIDl82y6
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS MAIN EVENTS UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577997&extension=ts&play_token=LVvfKbOefG
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS PL UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577996&extension=ts&play_token=eEJPpYEb0E
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.7s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS NEWS UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577994&extension=ts&play_token=pMt9JNiRn8
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="3.0s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS CRICKET UHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577991&extension=ts&play_token=y2o6GyaOuF
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="2.1s" gau-resolution="3840x2160" gau-bitrate="Không rõ",UK - SKY SPORTS MAIN EVENT FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577978&extension=ts&play_token=JCujxj0RE7
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS DARTS FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577972&extension=ts&play_token=dP42AJxl2E
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS MIX FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577970&extension=ts&play_token=8cXoQ9cDys
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.4s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS NEWS FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577969&extension=ts&play_token=VD1LuAE5Wf
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS RACING FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577968&extension=ts&play_token=3svkuTdXHG
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - TNT SPORTS 2 FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577966&extension=ts&play_token=RH9hEtwew9
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - TNT SPORTS ESPN FHD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577964&extension=ts&play_token=1y9tJMKDLQ
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.5s" gau-resolution="1920x1080" gau-bitrate="Không rõ",UK - SKY SPORTS MIX
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=577939&extension=ts&play_token=idpqv7sgND
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="TẠM ĐƯỢC" gau-open="4.7s" gau-resolution="1920x1080" gau-bitrate="Không rõ",SBO 3: SKY SPORTS BOX OFFICE SD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=677309&extension=ts&play_token=tZBDCJzMDQ
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="RẤT MƯỢT" gau-open="1.4s" gau-resolution="1920x1080" gau-bitrate="Không rõ",F1 - SKY SPORTS F1
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1134458&extension=ts&play_token=VkoVflhsUg
+#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-expire="18/02/2027" gau-status="MƯỢT" gau-open="1.6s" gau-resolution="1920x1080" gau-bitrate="Không rõ",F1 - SKY SPORTS F1 HD
+http://mlnldino.xyz:80/play/live.php?mac=00:1A:79:6E:A0:31&stream=1134460&extension=ts&play_token=BBFfW0vcv3
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="" group-title="📺SPORTS m3u8📺",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
