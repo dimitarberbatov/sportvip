@@ -324,6 +324,36 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1
 #KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd
 
+#EXTINF:-1 tvg-id="DAZN DE " tvg-logo="" group-title="📺Sportlink DRM📺", DAZN DE - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gar4khwutu/out/v1/3daea7445d444de69b1b5e2fa9216a11/cenc.mpd
+
+#EXTINF:-1 tvg-id="beIN SPORTS " tvg-logo="" group-title="📺Sportlink DRM📺", beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
+
+#EXTINF:-1 tvg-id="FUBO SPORTS " tvg-logo="" group-title="📺Sportlink DRM📺", FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
+
+#EXTINF:-1 tvg-id="FUBO SPORTS " tvg-logo="" group-title="📺Sportlink DRM📺", FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
+
+#EXTINF:-1 tvg-id="DAZN ITALIA " tvg-logo="" group-title="📺Sportlink DRM📺", DAZN ITALIA - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd
+
 
 ================================
 
