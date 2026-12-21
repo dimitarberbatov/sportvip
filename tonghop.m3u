@@ -1,7 +1,14 @@
 #EXTM3U url-tvg="https://tv.ngoibut-cachmang.workers.dev/epgc.xml,https://epg-coocaa.vercel.app/light-epg.xml.gz,https://epg-coocaa.vercel.app/light-epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz"
 
 
+====================================
 
+
+#EXTINF:-1 tvg-id="Матч! Премьер" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Матч! Премьер
+acestream://d9ce32c513ff44cf96477953076d78eebe5b3e9e
+
+#EXTINF:-1 tvg-id="Brunette" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Adult IPTV Brunette (18+)
+acestream://b651f83b15c3c38616f7f311906a7dc5fa778a4c
 
 
 ====================================
