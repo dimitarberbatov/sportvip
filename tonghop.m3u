@@ -4,11 +4,32 @@
 ====================================
 
 
-#EXTINF:-1 tvg-id="Матч! Премьер" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Матч! Премьер
-acestream://d9ce32c513ff44cf96477953076d78eebe5b3e9e
+#EXTINF:-1 tvg-id="QSport" tvg-logo="" group-logo="" group-title="📺Test Ace📺",QSport Arena HD
+acestream://1543eea9cd9ae60955b5770f2090481b963e8db0
 
-#EXTINF:-1 tvg-id="Brunette" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Adult IPTV Brunette (18+)
-acestream://b651f83b15c3c38616f7f311906a7dc5fa778a4c
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",beIN SPORTS HD 1 [TR]
+acestream://118416583faa3fb4f03800173429b6b844b43a52
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",beIN SPORTS HD 2 [TR]
+acestream://48bee10b883f17c7186d60f1e8022dca0ba41a05
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",beIN SPORTS HD 3 [TR]
+acestream://ed81c333815247536edfcdb2755147e8c4144d62
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",beIN SPORTS HD 4 [TR]
+acestream://7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",beIN SPORTS XTRA
+acestream://e8e459656f964f601ad4bcda8b81a43ba41c68f9
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",BeIN Sports 1 [BE]
+acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",BeIN Sports 2 [BE]
+acestream://edb507e38394d614c9ff55805c9d354ae13210bc
+
+#EXTINF:-1 tvg-id="beIN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",BeIN Sports 3 [BE]
+acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8
 
 
 ====================================
