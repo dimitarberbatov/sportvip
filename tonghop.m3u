@@ -8099,6 +8099,26 @@ acestream://fcd7621df513f600652b4813d5d8fd1daed60058
 acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
 #EXTINF:-1 tvg-id="Ziggo.Sport.6.nl" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-ziggo-golf-287.png" group-logo="" group-title="📺SPORTS Ace Stream📺",ZIGGO SPORT 6
 acestream://9231f38e71a85ad24b4c11a5e360992e30c916ed
+#EXTINF:-1 group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-canal-sport-cz-2780.png",CANAL+ SPORT CZ FHD
+#acestream://fc702b72e42792a13c1f531004c2df2ac8242b69
+#EXTINF:-1 group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-canal-sport-2-cz-2774.png",CANAL+ SPORT 2 CZ FHD
+#acestream://bfc8eb5d8ef61518f4b03c3a3c57f817b477d61a
+#EXTINF:-1 group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-canal-sport-3-cz-2775.png",CANAL+ SPORT 3 CZ FHD
+#acestream://3a4e20dae3ded815d8e005c493bbf0867324ae2b
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-il-sport-1-1021.png" group-title="📺SPORTS Ace Stream📺",SPORT 1 IL FHD
+#acestream://188ae96292ab09ddffa1adf649606cadc77a1c76
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-il-sport-2-1022.png" group-title="📺SPORTS Ace Stream📺",SPORT 2 IL FHD
+#acestream://91d55b166a56acf8604f114be8c4e4a01b255a9f
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-3-1023.png" group-title="📺SPORTS Ace Stream📺",SPORT 3 IL FHD
+#acestream://e4fe8f324753ec40b2d3a238a64febd68c87cb0a
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-4-1024.png" group-title="📺SPORTS Ace Stream📺",SPORT 4 IL FHD
+#acestream://440265fecde5d316e06fea019775208cf4c3feec
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-5-1025.png" group-title="📺SPORTS Ace Stream📺",SPORT 5 IL FHD
+#acestream://df6a549d5defc547f34eb52c114ff08d8332fe13
+#EXTINF:-1 tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-5-plus-1026.png" group-title="📺SPORTS Ace Stream📺",SPORT 5+ IL FHD
+#acestream://020dd0e3c99c04b9ec60ffcb9fb83ad1849b35eb
+
+
 
 
 ====================================
