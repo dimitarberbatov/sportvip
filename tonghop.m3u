@@ -4,6 +4,18 @@
 ====================================
 
 
+#EXTINF:-1 tvg-id="VIASAT" tvg-logo="" group-logo="" group-title="📺Test Ace📺",VIASAT FOTBOLL DK
+acestream://30a3c520dce487e89bcb975e1f68b50629c45cdd
+
+#EXTINF:-1 tvg-id="CANAL" tvg-logo="" group-logo="" group-title="📺Test Ace📺",CANAL LA LIGA
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+
+#EXTINF:-1 tvg-id="Sport" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Sport TV 2
+acestream://1b25b195b1b84d4b96830410657718e9e275ad49
+
+#EXTINF:-1 tvg-id="Sky" tvg-logo="" group-logo="" group-title="📺Test Ace📺",Sky Sports Mix HD
+acestream://98c7766d1c631f9882a4de19293d1e29bf312976
+
 #EXTINF:-1 tvg-id="DAZN" tvg-logo="" group-logo="" group-title="📺Test Ace📺",DAZN LaLiga
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 
