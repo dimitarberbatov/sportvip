@@ -7962,8 +7962,8 @@ acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
 acestream://664eb5fe460b96941aed633959a845b185cd8394
 #EXTINF:-1 tvg-id="Espn.2.be" group-logo="" group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-nl-espn-2-242.png",ESPN 2 BE FHD
 acestream://3e0ba6867173f345d482d80c771f1a5dc3b37e63
-#EXTINF:-1 group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-nl-espn-3-243.png",ESPN 3 BE FHD
-#acestream://a97cafedefe189d63e52eadc5c9bbc351b01540a
+#EXTINF:-1 tvg-id="Espn.3.be" group-logo="" group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-nl-espn-3-243.png",ESPN 3 BE FHD
+acestream://a97cafedefe189d63e52eadc5c9bbc351b01540a
 #EXTINF:-1 tvg-id="Espn.4.be" group-logo="" group-title="📺SPORTS Ace Stream📺" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-nl-espn-4-244.png",ESPN 4 BE FHD
 acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a
 #EXTINF:-1 tvg-id="Eurosport.1.de" tvg-logo="https://img.sport-tv-guide.live/images/tv-station-de-eurosport-1-150.png" group-logo="" group-title="📺SPORTS Ace Stream📺",EUROSPORT 1 🇩🇪
