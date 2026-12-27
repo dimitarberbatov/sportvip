@@ -399,14 +399,6 @@ http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/377450
 http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/283405
 #EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-03-25fcad35-c9fa-4dec-9be7-f8ff8766870c.jpg" group-title="📺SPORTS m3u8📺", ES: DAZN LaLiga HD
 http://4connect.link:80/kwgrRGUfIh/MecYhcUK0z/284190
-#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 1 FHD
-http://royallivetv.club:80/gTTUesHD/YWRzphB913/9636
-#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 1 HD
-http://royallivetv.club:80/gTTUesHD/YWRzphB913/304070
-#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 2 FHD
-http://royallivetv.club:80/gTTUesHD/YWRzphB913/90555
-#EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://cdn.phototourl.com/free/2026-09-02-b7b6f1bd-4be2-43bf-8d20-1b97b97d07dc.png", UK: Premier Sports 2 HD
-http://royallivetv.club:80/gTTUesHD/YWRzphB913/304071
 #EXTINF:-1 group-title="📺SPORTS m3u8📺" tvg-logo="https://raw.githubusercontent.com/aderandi/iptv-playlist/refs/heads/main/icon-DiktaTV/CCTV%205.png",CCTV 5
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
