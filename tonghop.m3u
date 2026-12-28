@@ -5715,1197 +5715,493 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/8mxwjn
 ========================================
 
 
-
-#EXTINF:-1 tvg-id="30AGolfKingdom.us" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-logo="" group-title="🛰| Thể Thao 🌍",30A Golf Kingdom
+#EXTINF:-1 tvg-id="30AGolfKingdom.us" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
-
-#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="" group-title="🛰| Thể Thao 🌍",A Spor
+#EXTINF:-1 tvg-id="A.SPOR.tr" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/nepal/action-sports-1-hd-np.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Action Sports 1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2bb7f4489e5f421eb0de90035cffb2bc:96b09b69c638dac184f42910e0095933
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/nepal/action-sports-1-hd-np.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Action Sports 1
 https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/nepal/action-sports-2-hd-np.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Action Sports 2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e6136af0960e4fb8b535dd6b1dd307c8:7e73113b6fbcc167612a0b2e58715bd8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/nepal/action-sports-2-hd-np.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Action Sports 2
 https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd
-
-#EXTINF:-1 tvg-id="Alkass.One.HD.ae" tvg-logo="https://i.imgur.com/10mmlha.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass One
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
-
-#EXTINF:-1 tvg-id="Alkass.Four.ae" tvg-logo="https://i.imgur.com/iDL65Wu.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Four
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassFive.qa" tvg-logo="https://i.imgur.com/6RGNGsM.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Five
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSeven.qa" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Seven
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSHOOF.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass SHOOF
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSHOOF2.qa" tvg-logo="https://shoof.alkass.net/assets/images/shoof2.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass SHOOF 2
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
-
-#EXTINF:-1 tvg-id="Alkass.Two.HD.ae" tvg-logo="https://i.imgur.com/8w61kFX.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Two
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
-
-#EXTINF:-1 tvg-id="Alkass.Three.ae" tvg-logo="https://i.imgur.com/d57BdFh.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Three
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSix.qa" tvg-logo="https://i.imgur.com/CrPSPSC.png" group-logo="" group-title="🛰| Thể Thao 🌍",Alkass Six
-http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
-
-#EXTINF:-1 tvg-id="Arena.Sport.1.HD.sk" tvg-logo="https://i.imgur.com/2qf67zW.png" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport 1
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+#EXTINF:-1 tvg-id="Arena.Sport.1.HD.sk" tvg-logo="https://i.imgur.com/2qf67zW.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport 1
 https://dash2.antik.sk/stream/hisi_arena_sport1/playlist_cbcs.mpd
-
-#EXTINF:-1 tvg-id="Arena.Sport.2.HD.sk" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/ArenaSport2.png" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport 2
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+#EXTINF:-1 tvg-id="Arena.Sport.2.HD.sk" tvg-logo="https://github.com/iprtl/p1/raw/master/logo/ArenaSport2.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport 2
 https://dash2.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
-
-#EXTINF:-1 tvg-id="Arena Sport 4 Premium.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-premium-4-ba.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport 4 Premium
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+#EXTINF:-1 tvg-id="Arena Sport 4 Premium.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-premium-4-ba.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport 4 Premium
 https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=browsernull-cdn.sam.net
-
-#EXTINF:-1 tvg-id="Arena Sport 5 Premium.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-premium-5-ba.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport 5 Premium
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+#EXTINF:-1 tvg-id="Arena Sport 5 Premium.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-premium-5-ba.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport 5 Premium
 https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=browsernull-cdn.sam.net
-
-#EXTINF:-1 tvg-id="Arenasport 7.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-7-ba.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+#EXTINF:-1 tvg-id="Arenasport 7.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-7-ba.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport 7
 https://webtvstream.bhtelecom.ba/hls10/arena7.mpd?n=browsernull-cdn.sam.net
-
-#EXTINF:-1 tvg-id="Arenasport Tennis.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-tenis-ba.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Arena Sport Tenis
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
+#EXTINF:-1 tvg-id="Arenasport Tennis.ba" tvg-logo="https://logo-coocaa.vercel.app/logo/bosniaandherzegovina/arena-sport-tenis-ba.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena Sport Tenis
 https://webtvstream.bhtelecom.ba/hls14/arena_tenis.mpd?n=browsernull-cdn.sam.net
-
-#EXTINF:-1 tvg-id="AS3SportTV.ve" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-logo="" group-title="🛰| Thể Thao 🌍",AS3 Sport TV
+#EXTINF:-1 tvg-id="AS3SportTV.ve" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",AS3 Sport TV
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-id="ATGLive.se" tvg-logo="https://i.imgur.com/bPWFXkL.png" group-logo="" group-title="🛰| Thể Thao 🌍",ATG Live
+#EXTINF:-1 tvg-id="ATGLive.se" tvg-logo="https://i.imgur.com/bPWFXkL.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ATG Live
 https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8
-
-#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bahrain Sports 1
+#EXTINF:-1 tvg-id="BahrainSports1.bh" tvg-logo="https://i.imgur.com/fBpLsbC.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bahrain Sports 1
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bahrain Sports 2
+#EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-logo="https://i.imgur.com/ZkuZmIo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bahrain Sports 2
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="9210a8fbeab66e9d1ce20c187804ee7d" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/9210a8fbeab66e9d1ce20c187804ee7d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749678868866_BassmasterChannel_InfoHUDChannelIdentifier_260x147.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bassmaster
+#EXTINF:-1 tvg-id="9210a8fbeab66e9d1ce20c187804ee7d" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/9210a8fbeab66e9d1ce20c187804ee7d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749678868866_BassmasterChannel_InfoHUDChannelIdentifier_260x147.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bassmaster
 https://jmp2.uk/rok-9210a8fbeab66e9d1ce20c187804ee7d.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-1-au.webp" group-logo="" group-title="🛰| Thể Thao 🌍",beIN Sports 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="beINSports1.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-1-au.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN Sports 1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-2-au.webp" group-logo="" group-title="🛰| Thể Thao 🌍",beIN Sports 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-2-au.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN Sports 2
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-id="beINSports3.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-3-au.webp" group-logo="" group-title="🛰| Thể Thao 🌍",beIN Sports 3
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="beINSports3.au" tvg-logo="https://logo-coocaa.vercel.app/logo/australia/bein-sports-3-au.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN Sports 3
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-logo="https://i.imgur.com/uqVwDrB.png" group-logo="" group-title="🛰| Thể Thao 🌍", beIN Sports English 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-logo="" group-title="🛰| Thể Thao 🌍", beIN Sports News
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://i.imgur.com/uJosqHh.png" group-logo="" group-title="🛰| Thể Thao 🌍",beIN SPORTS XTRA
-https://bein-xtra-xumo.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra1.qa" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-logo="" group-title="🛰| Thể Thao 🌍", beIN Sports Xtra 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra2.qa" tvg-logo="https://i.imgur.com/08Y2CW1.png" group-logo="" group-title="🛰| Thể Thao 🌍", beIN Sports Xtra 2
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="" group-title="🛰| Thể Thao 🌍",beIN SPORTS XTRA en Espanol
+#EXTINF:-1 tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://i.imgur.com/uJosqHh.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN SPORTS XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN SPORTS XTRA en Espanol
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-
-#EXTINF:-1 tvg-id="BEKSports.us" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/united-states/bek-sports-us.png" group-logo="" group-title="🛰| Thể Thao 🌍",BEK Sports
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-logo="" group-title="🛰| Thể Thao 🌍",Belarus 5
+#EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Belarus 5
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Belarus5.by_3" tvg-logo="https://i.imgur.com/NJsRFud.png" group-logo="" group-title="🛰| Thể Thao 🌍",Belarus-5
-https://streaming.thestream.cyou/live/7001.m3u8
-
-#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bellator MMA
+#EXTINF:-1 tvg-id="5ebc8688f3697d00072f7cf8" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-
-#EXTINF:-1 tvg-id="Best4Sport.TV-2.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/best4sport2hd-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",BEST4SPORT TV 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"219cc55327835fbfab687ad9eb5f3f19":"f02eae834c27e797a54cda4c7dbc7c2e","1eb3ffd4516d5e14bd13e37aaef0110d":"b22527ccb5120b067a1af99c7bd440fa","6cb59a4b88bd5b069d274ecbfc8f8277":"265956c16b0e23d8b7139a76a369df24"}
+#EXTINF:-1 tvg-id="Best4Sport.TV-2.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/best4sport2hd-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",BEST4SPORT TV 2
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/231_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="Best4Sport.TV.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/best4sport-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",BEST4SPORT TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"c8d5bae519e75748b308159a417aa491":"e59d55a9cd600a71c426929c45ca0a4b","ecafae1261995201833e09a3c73910cd":"39f3623ff46e4257ae8eeb886ba7c36b","894dd6a9814d593db9967db81dba0692":"b2167ca5b0d08ae3ee6bae31490450ca"}
+#EXTINF:-1 tvg-id="Best4Sport.TV.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/best4sport-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",BEST4SPORT TV
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/185_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="BicolorPlus.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bicolor+
+#EXTINF:-1 tvg-id="BicolorPlus.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790182833200/6a8e1eb7f5d6_640_360.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BicolorPlusPremium.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bicolor+ Premium
+#EXTINF:-1 tvg-id="BicolorPlusPremium.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_640_360.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bicolor+ Premium
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
-
-#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bicolor+ Premium 2
+#EXTINF:-1 tvg-id="BicolorPlusPremium2.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_640_360.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bicolor+ Premium 2
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-logo="" group-title="🛰| Thể Thao 🌍",Bicolor+ Premium 3
+#EXTINF:-1 tvg-id="BicolorPlusPremium3.pe" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194198636/d91910da3254_640_360.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bicolor+ Premium 3
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalMotor.no" tvg-logo="https://i.imgur.com/nCAt3QN.png" group-logo="" group-title="🛰| Thể Thao 🌍",Canal Motor
+#EXTINF:-1 tvg-id="CanalMotor.no" tvg-logo="https://i.imgur.com/nCAt3QN.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Canal Motor
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
-
-#EXTINF:-1 tvg-id="Claro.Sports.1.mx" tvg-logo="https://i.imgur.com/n0kd17r.png" group-logo="" group-title="🛰| Thể Thao 🌍",Claro Sports
-https://cdnbarinas.tvzamora.com/clarosport/index.m3u8
-
-#EXTINF:-1 tvg-id="6320d2755e54db000783fd87" tvg-logo="https://i.imgur.com/n0kd17r.png" group-logo="" group-title="🛰| Thể Thao 🌍",Claro Sports
-https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Cricket.Gold.plex" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-logo="" group-title="🛰| Thể Thao 🌍",Cricket Gold
+#EXTINF:-1 tvg-id="plex.tv.Cricket.Gold.plex" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Cricket Gold
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.DAZN.Ringside.plex" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b6a492b04d7d534fa0e9e69380382d02/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694819506729_DAZN_TV_Ringside_Channel_HUD_Logo.png" group-logo="" group-title="🛰| Thể Thao 🌍",DAZN Ringside
-https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DD.Sports.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-logo="" group-title="🛰| Thể Thao 🌍",DD Sports
+#EXTINF:-1 tvg-id="DD.Sports.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DD Sports
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-
-#EXTINF:-1 tvg-id="DraftKings.Network.us2" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-logo="" group-title="🛰| Thể Thao 🌍",DraftKings Network
+#EXTINF:-1 tvg-id="DraftKings.Network.us2" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DraftKings Network
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-us.webp" group-logo="" group-title="🛰| Thể Thao 🌍",DSPORTS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4f4c3a9912ea752e88f4497864a1bc8b:278128004fe8c6ffb2cd2a0c154a241a
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DSPORTS
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/x0srg3jjpz/out/v1/f779c49314394d61886d63f58d9d52e4/cenc.mpd
-
-#EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-logo="https://logo-coocaa.vercel.app/logo/argentina/dsports-ar.webp" group-logo="" group-title="🛰| Thể Thao 🌍",DSPORTS 🇦🇷
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-logo="https://logo-coocaa.vercel.app/logo/argentina/dsports-ar.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DSPORTS 🇦🇷
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-plus-us.webp" group-logo="" group-title="🛰| Thể Thao 🌍",DSPORTS +
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8afa490e1640be969729fb459182e4ec:6f129820cdd5b6978a98c604c72cf05b
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-plus-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DSPORTS +
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/kp7qfx2tly/out/v1/bbfb730b45b74d4ea875d75786ea3f13/cenc-sd.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-2-us.webp" group-logo="" group-title="🛰| Thể Thao 🌍",DSPORTS 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=18044a84b7e6c1bbf852591797e53a2c:38b3b6f8810917d89636927bddb79294
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/dsports-2-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DSPORTS 2
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/hufm7lgnhx/out/v1/5045630288d44123ba85427b2c36f29f/cenc-sd.mpd
-
-#EXTINF:-1 tvg-id="DSPORTS.2.HD.dtvsp" tvg-logo="https://logo-coocaa.vercel.app/logo/argentina/dsports-2-ar.webp" group-logo="" group-title="🛰| Thể Thao 🌍",DSPORTS 2 🇦🇷
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+#EXTINF:-1 tvg-id="DSPORTS.2.HD.dtvsp" tvg-logo="https://logo-coocaa.vercel.app/logo/argentina/dsports-2-ar.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",DSPORTS 2 🇦🇷
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
-
-#EXTINF:-1 tvg-id="Equidia.fr" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-logo="" group-title="🛰| Thể Thao 🌍",Equidia
+#EXTINF:-1 tvg-id="Equidia.fr" tvg-logo="https://i.imgur.com/QPpbRcZ.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Equidia
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8
-
-#EXTINF:-1 tvg-id="ESPNPremium.ar_2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🌍",ESPN Premium
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-
-#EXTINF:-1 tvg-id="Esport3.es@Originals" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/esport-3-es.png" group-logo="" group-title="🛰| Thể Thao 🌍",Esport3
+#EXTINF:-1 tvg-id="Esport3.es@Originals" tvg-logo="https://cdn.jsdelivr.net/gh/tv-logo/tv-logos@main/countries/spain/esport-3-es.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Esport3
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-
-#EXTINF:-1 tvg-id="eSportsMaxTV.ve" tvg-logo="https://i.imgur.com/OprRgQN.png" group-logo="" group-title="🛰| Thể Thao 🌍",eSports Max TV
+#EXTINF:-1 tvg-id="eSportsMaxTV.ve" tvg-logo="https://i.imgur.com/OprRgQN.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",eSports Max TV
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/international/eurosport.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Eurosport
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=30cceb96616646fcb9d0d4337d6b1d67:636003cec1d74b159b599f8dd7260e97
-https://cnt1-streamer2.cdn.3bbtv.com:8443/3bb/live/403/403.mpd
-
-#EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🌍",Eurosport 1
+#EXTINF:-1 tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EUROSPORT.1.HD.tr" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🌍", Eurosport 1 🇹🇷
-https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-
-#EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🌍",Eurosport 2
+#EXTINF:-1 tvg-id="Eurosport2.fr@UK" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="UK:.Eurovision.Sport.be" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-logo="" group-title="🛰| Thể Thao 🌍",Eurovision Sport
+#EXTINF:-1 tvg-id="UK:.Eurovision.Sport.be" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.F1.Channel.plex" tvg-logo="https://cdn.prod.website-files.com/61b372525d9e220633140352/6313d097695072614d9b202a_F1TV_Logo.png" group-logo="" group-title="🛰| Thể Thao 🌍",F1 TV
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=505616380de706936e493fdd1c25d0b6:5b313f49c63c682236eab3357400e216
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="plex.tv.F1.Channel.plex" tvg-logo="https://cdn.prod.website-files.com/61b372525d9e220633140352/6313d097695072614d9b202a_F1TV_Logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",F1 TV
 https://a184aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd
-
-#EXTINF:-1 tvg-id="Fast&amp;Funbox.HD.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fast-and-fun-box-hd.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Fast&FunBox HD
+#EXTINF:-1 tvg-id="Fast&amp;Funbox.HD.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fast-and-fun-box-hd.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fast&FunBox HD
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FBTV.tr" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-logo="" group-title="🛰| Thể Thao 🌍",FB TV
+#EXTINF:-1 tvg-id="FBTV.tr" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FCKLovinderne.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoSVG_1756124330660.svg" group-logo="" group-title="🛰| Thể Thao 🌍",FCK Lovinderne
+#EXTINF:-1 tvg-id="FCKLovinderne.se@DK" tvg-logo="https://images.pluto.tv/channels/68ac5403de4a734954b5ab75/colorLogoSVG_1756124330660.svg" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FCK Lovinderne
 https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
-
-#EXTINF:-1 tvg-id="UK:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ English
+#EXTINF:-1 tvg-id="UK:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ English
 https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
-
-#EXTINF:-1 tvg-id="FR:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ French
+#EXTINF:-1 tvg-id="FR:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ French
 https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DE:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ German
+#EXTINF:-1 tvg-id="DE:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ German
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="IT:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ Italy
+#EXTINF:-1 tvg-id="IT:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ Italy
 https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PL:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ Portuguese
+#EXTINF:-1 tvg-id="PL:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ Portuguese
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ES:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ Spain
+#EXTINF:-1 tvg-id="ES:.FIFA+.be" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ Spain
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FIFAPlusWomen.uk" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus-women.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+ Women English
+#EXTINF:-1 tvg-id="FIFAPlusWomen.uk" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus-women.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+ Women English
 https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FightBox.HD.pl" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fightbox-hd.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FightBox HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+#EXTINF:-1 tvg-id="FightBox.HD.pl" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fightbox-hd.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FightBox HD
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-logo="" group-title="🛰| Thể Thao 🌍",FOX DEPORTES
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX DEPORTES
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#EXTINF:-1 tvg-id="FOX SPORTS.mx"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🌍",FOX SPORTS 🇲🇽
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2fbdaa3bea0d0323ae011b318d1db716:8726ef7eaf5b9dce15fb6aa9f80bd53f
+#EXTINF:-1 tvg-id="FOX SPORTS.mx"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX SPORTS 🇲🇽
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
-
-#EXTINF:-1 tvg-id="FOX SPORTS 2.mx"  tvg-logo="https://i.imgur.com/oG7HzEf.png" group-logo="" group-title="🛰| Thể Thao 🌍",FOX SPORTS 2 🇲🇽
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
+#EXTINF:-1 tvg-id="FOX SPORTS 2.mx"  tvg-logo="https://i.imgur.com/oG7HzEf.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX SPORTS 2 🇲🇽
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
-
-#EXTINF:-1 tvg-id="FOX SPORTS 3.mx"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🌍",FOX SPORTS 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11c8c1c2ef0385cf1e64d44bb9c3a395:5769730ffbdc4b2fd8945929d9ace063
+#EXTINF:-1 tvg-id="FOX SPORTS 3.mx"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX SPORTS 3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
-
-#EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-logo="" group-title="🛰| Thể Thao 🌍",Fox Sports News
+#EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-
-#EXTINF:-1 tvg-id="FOX SPORTS PREMIUM.mx"  tvg-logo="https://i.imgur.com/3lOZWeD.png" group-logo="" group-title="🛰| Thể Thao 🌍",FOX SPORTS PREMIUM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+#EXTINF:-1 tvg-id="FOX SPORTS PREMIUM.mx"  tvg-logo="https://i.imgur.com/3lOZWeD.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX SPORTS PREMIUM
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-
-#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-logo="" group-title="🛰| Thể Thao 🌍",Fubo Sports Network
-#EXTVLCOPT:http-user-agent="Dalvik/2.1.0 (Linux; U; Android 13; Subsystem for Android(TM) Build/TQ3A.230901.001)"
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fubo Sports Network
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 tvg-id="plex.tv.FUEL.TV.plex" tvg-logo="https://i.imgur.com/I8mviBy.png" group-logo="" group-title="🛰| Thể Thao 🌍",FUEL TV
+#EXTINF:-1 tvg-id="plex.tv.FUEL.TV.plex" tvg-logo="https://i.imgur.com/I8mviBy.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FUEL TV
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Futbol.tj" tvg-logo="https://i.imgur.com/RngmCDn.png" group-logo="" group-title="🛰| Thể Thao 🌍",Futbol
+#EXTINF:-1 tvg-id="Futbol.tj" tvg-logo="https://i.imgur.com/RngmCDn.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Futbol
 http://185.121.1.163:8083/FootballHD/index.m3u8
-
-#EXTINF:-1 tvg-id="Game+.Game.Plus.HD.us2" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-logo="" group-title="🛰| Thể Thao 🌍",Game+
+#EXTINF:-1 tvg-id="Game+.Game.Plus.HD.us2" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Game+
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GarageTV.ar" tvg-logo="https://i.imgur.com/FqFxog1.png" group-logo="" group-title="🛰| Thể Thao 🌍",Garage TV
+#EXTINF:-1 tvg-id="GarageTV.ar" tvg-logo="https://i.imgur.com/FqFxog1.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://globalfan.tv/wp-content/uploads/2026/02/GFN-Pro-Logo-1024x935.png" group-logo="" group-title="🛰| Thể Thao 🌍",GFN Football
-https://e562e489.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9HRk5Tb2NjZXJfSExT/manifest.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.GLORY.Kickboxing.plex" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-logo="" group-title="🛰| Thể Thao 🌍",Glory Kickboxing
+#EXTINF:-1 tvg-id="plex.tv.GLORY.Kickboxing.plex" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Glory Kickboxing
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Go3.Sport.1.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-1-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",GO3 Sport 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"d61dd42538485231a29c656720dda04b":"d9657dd12e5fb59722aaf6adaf4c157a","9c8bc0cd6b255ad18b921387cf875f21":"64fb3b05953c7005d1e16e53bb54a0ae","a4ca788259405bd68cff11f6ea1ce8e4":"a236125571a004d4c073e16895c21f71"}
+#EXTINF:-1 tvg-id="Go3.Sport.1.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-1-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",GO3 Sport 1
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/212_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="Go3.Sport.2.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-2-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Go3 SPORT 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"76e9be4fab3e5816bce280f6ca3f73d5":"344103b77cc9bcb1b4b5461b3071639c","7026b3c03cb15e7c90bb5d98d2918eea":"66c6f85f004fb9936ed20733e5eae60c","f7839d964c5356be9acc7491cc721860":"f84a6ee22df39731fdaa7b9e5c676dd1"}
+#EXTINF:-1 tvg-id="Go3.Sport.2.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-2-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Go3 SPORT 2
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/153_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="Go3.Sport.3.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-3-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",GO3 Sport 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"757befd1199455e6ae24feff9b9b9477":"3a3f0db50fc4a4d87ae3788595219c03","34335d157d24530fa14b83c585a06257":"0a6ffd237e4ba6dc12c679aa3a36b675","aca0097e8ed3547785a29828f72fe713":"1f62d3b9bf2937cb180bf69475580544"}
+#EXTINF:-1 tvg-id="Go3.Sport.3.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-3-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",GO3 Sport 3
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/166_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="Go3.Sport.Open.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-open-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",GO3 Sport Open
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"a55253dc8ada542f9908892a16165207":"b3271fd768a7650aa651d4a47e353c4f","f6062d0e8cf65e97a567e7395cb0d5d9":"0864c690f302f8ad17a3358d842b0acf","318d2477980651e0aed4ad175955eae9":"c238b596496635e74041b7b7730ad95b"}
+#EXTINF:-1 tvg-id="Go3.Sport.Open.HD.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/go3-sport-open-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",GO3 Sport Open
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/229_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="PL:.Hard.Knocks.Fighting.Championship.be" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/13b0a6c7-4307-4c8d-9fc4-df2a4f8e8b38-hard-knocks-fighting-1602077398-width200-quality90.jpeg" group-logo="" group-title="🛰| Thể Thao 🌍",Hard Knocks Fighting Championship
+#EXTINF:-1 tvg-id="PL:.Hard.Knocks.Fighting.Championship.be" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/13b0a6c7-4307-4c8d-9fc4-df2a4f8e8b38-hard-knocks-fighting-1602077398-width200-quality90.jpeg" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Hard Knocks Fighting Championship
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
-
-#EXTINF:-1 tvg-id="HT.SPOR.tr" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-logo="" group-title="🛰| Thể Thao 🌍",HTSpor TV
+#EXTINF:-1 tvg-id="HT.SPOR.tr" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-
-#EXTINF:-1 tvg-id="plex.tv.ITV.Deportes.plex" tvg-logo="https://iili.io/J1kV1Bn.png" group-logo="" group-title="🛰| Thể Thao 🌍",ITV Deportes
+#EXTINF:-1 tvg-id="plex.tv.ITV.Deportes.plex" tvg-logo="https://iili.io/J1kV1Bn.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ITV Deportes
 https://thm-it-roku.otteravision.com/thm/it/it.m3u8
-
-#EXTINF:-1 tvg-id="JOJ.ŠPORT.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/slovakia/joj-sport-sk.webp" group-logo="" group-title="🛰| Thể Thao 🌍",JOJ Šport
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="JOJ.ŠPORT.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/slovakia/joj-sport-sk.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",JOJ Šport
 https://dash2.antik.sk/stream/nvidia_joj_sport/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="JOJ.Šport.2.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/slovakia/joj-sport2-sk.webp" group-logo="" group-title="🛰| Thể Thao 🌍",JOJ Šport 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="JOJ.Šport.2.cz" tvg-logo="https://logo-coocaa.vercel.app/logo/slovakia/joj-sport2-sk.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",JOJ Šport 2
 https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Jordan.Sport.HD.ae" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-logo="" group-title="🛰| Thể Thao 🌍",Jordan Sport
+#EXTINF:-1 tvg-id="Jordan.Sport.HD.ae" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Jordan Sport
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
-
-#EXTINF:-1 tvg-id="KOZOOM.TV.distro" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-logo="" group-title="🛰| Thể Thao 🌍",Kozoom TV
+#EXTINF:-1 tvg-id="KOZOOM.TV.distro" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Kozoom TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
-
-#EXTINF:-1 tvg-id="Kuwait.Sport.HD.ae" tvg-logo="https://i.imgur.com/R1hGX1d.png" group-logo="" group-title="🛰| Thể Thao 🌍",KTV Sport
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="Kuwait.TV.Sport.Plus.HD.ae" tvg-logo="https://i.imgur.com/l4oX0gf.png" group-logo="" group-title="🛰| Thể Thao 🌍",KTV Sport Plus
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="Kuwait Sport HD.ps" tvg-logo="https://i.ibb.co.com/vCJkd04n/kwtsport.png" group-logo="" group-title="🛰| Thể Thao 🌍",KUWAIT SPORT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/index.m3u8
-
-#EXTINF:-1 tvg-id="Kuwait Sport HD.ps" tvg-logo="https://i.ibb.co.com/vCJkd04n/kwtsport.png" group-logo="" group-title="🛰| Thể Thao 🌍",KUWAIT SPORT 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/index.m3u8
-
-#EXTINF:-1 tvg-id="L1Max.pe" tvg-logo="https://i.imgur.com/2fziU2B.png" group-logo="" group-title="🛰| Thể Thao 🌍",L1 Max
+#EXTINF:-1 tvg-id="L1Max.pe" tvg-logo="https://i.imgur.com/2fziU2B.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",L1 Max
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
-
-#EXTINF:-1 tvg-id="LaLiga.TV.Hypermotion.es" tvg-logo="https://logo-coocaa.vercel.app/logo/spain/laliga-tv-hypermotion-es.webp" group-logo="" group-title="🛰| Thể Thao 🌍",LaLiga TV Hypermotion
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+#EXTINF:-1 tvg-id="LaLiga.TV.Hypermotion.es" tvg-logo="https://logo-coocaa.vercel.app/logo/spain/laliga-tv-hypermotion-es.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",LaLiga TV Hypermotion
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
-
-#EXTINF:-1 tvg-id="MSports.pk" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-logo="" group-title="🛰| Thể Thao 🌍",M Sports
+#EXTINF:-1 tvg-id="MSports.pk" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",M Sports
 https://cdn.rabta.stream/M-Sports/index.m3u8
-
-#EXTINF:-1 tvg-id="MadeinBOTV.it" tvg-logo="https://i.imgur.com/47X44DD.png" group-logo="" group-title="🛰| Thể Thao 🌍",MadeinBO TV
+#EXTINF:-1 tvg-id="MadeinBOTV.it" tvg-logo="https://i.imgur.com/47X44DD.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MaimonTVCanal3.do" tvg-logo="https://i.imgur.com/twldaaC.png" group-logo="" group-title="🛰| Thể Thao 🌍",Maimon TV Canal 3
+#EXTINF:-1 tvg-id="MaimonTVCanal3.do" tvg-logo="https://i.imgur.com/twldaaC.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Maimon TV Canal 3
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="FRBC3900003ZH" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png" group-logo="" group-title="🛰| Thể Thao 🌍",MGG E-Sport
+#EXTINF:-1 tvg-id="FRBC3900003ZH" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MGG E-Sport
 https://d1mdvi698umja9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kuib43fy5umqi-ssai-prd/mgg.m3u8
-
-#EXTINF:-1 tvg-id="MNB.Sport.mn" tvg-logo="https://i.imgur.com/z854PC3.png" group-logo="" group-title="🛰| Thể Thao 🌍",MNB Sport
+#EXTINF:-1 tvg-id="MNB.Sport.mn" tvg-logo="https://i.imgur.com/z854PC3.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MNB Sport
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-
-#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-logo="" group-title="🛰| Thể Thao 🌍",More Than Sports TV
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-logo="https://i.imgur.com/SLrjImc.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.MotoGP.Channel.plex" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fd5b19340-b4d9-498d-8f89-2a69bc30fc4b%2FMotoGPChannel_1500x1000_logo_for_dark_bgd_-_Eddie_Hunter-Higgins.png" group-logo="" group-title="🛰| Thể Thao 🌍",MotoGP
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
+#EXTINF:-1 tvg-id="plex.tv.MotoGP.Channel.plex" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fd5b19340-b4d9-498d-8f89-2a69bc30fc4b%2FMotoGPChannel_1500x1000_logo_for_dark_bgd_-_Eddie_Hunter-Higgins.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MotoGP
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
-
-#EXTINF:-1 tvg-id="Motorvision.TV.de" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-logo="" group-title="🛰| Thể Thao 🌍",Motorvision
-#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-
-#EXTINF:-1 tvg-id="Motorvision+.de" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-logo="" group-title="🛰| Thể Thao 🌍",Motorvision+
+#EXTINF:-1 tvg-id="Motorvision+.de" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Motorvision+
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AM928735" tvg-name="Mtrspt1 🇬🇧" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/KraveMedia/LG/Logo/LogowithTagline/MTR-LogoTagline-wht-LG.png" group-logo="" group-title="🛰| Thể Thao 🌍",Mtrspt1
+#EXTINF:-1 tvg-id="AM928735" tvg-name="Mtrspt1 🇬🇧" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/KraveMedia/LG/Logo/LogowithTagline/MTR-LogoTagline-wht-LG.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Mtrspt1
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-lges/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-logo="" group-title="🛰| Thể Thao 🌍",MUTV
+#EXTINF:-1 tvg-id="MUTV.HD.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MUTV
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="Nova.Sport.1.HD.sk" tvg-name="" tvg-logo="https://logo.m3uassets.com/novasport1.png" group-logo="" group-title="🛰| Thể Thao 🌍",Nova Sport 1
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Nova.Sport.1.HD.sk" tvg-name="" tvg-logo="https://logo.m3uassets.com/novasport1.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Nova Sport 1
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Nova.Sport.2.HD.sk" tvg-name="" tvg-logo="https://logo.m3uassets.com/novasport2.png" group-logo="" group-title="🛰| Thể Thao 🌍",Nova Sport 2
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Nova.Sport.2.HD.sk" tvg-name="" tvg-logo="https://logo.m3uassets.com/novasport2.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Nova Sport 2
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Oman.TV.Sport.HD.ae" tvg-logo="https://i.imgur.com/1omi7p8.png" group-logo="" group-title="🛰| Thể Thao 🌍",Oman Sports TV
+#EXTINF:-1 tvg-id="Oman.TV.Sport.HD.ae" tvg-logo="https://i.imgur.com/1omi7p8.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Oman Sports TV
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="ORF.SPORT1+.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png" group-logo="" group-title="🛰| Thể Thao 🌍",ORF Sport+
+#EXTINF:-1 tvg-id="ORF.SPORT1+.at" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/ORF_Sport%2B.svg/960px-ORF_Sport%2B.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ORF Sport+
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
-
-#EXTINF:-1 tvg-id="OvacionTV.pe" tvg-logo="https://i.imgur.com/7Xndgxk.png" group-logo="" group-title="🛰| Thể Thao 🌍",Ovacion TV
-http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" tvg-id="PersianaFight.fr" group-logo="" group-title="🛰| Thể Thao 🌍",Persiana Fight
+#EXTINF:-1 tvg-logo="" tvg-id="PersianaFight.fr" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.PFL.MMA.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-logo="" group-title="🛰| Thể Thao 🌍",PFL MMA
+#EXTINF:-1 tvg-id="plex.tv.PFL.MMA.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",PFL MMA
 https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PickleballNow.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png" group-logo="" group-title="🛰| Thể Thao 🌍",Pickleball Now
+#EXTINF:-1 tvg-id="PickleballNow.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Pickleball Now
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.PickleballTV.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/pickleball-us.webp" group-logo="" group-title="🛰| Thể Thao 🌍",PickleballTV
-#EXTVLCOPT:http-referrer=https://stream.pickleballtv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="plex.tv.PickleballTV.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/pickleball-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",PickleballTV
 https://amg01444-tennischannel-amg01444c3-tennischannel-us-1912.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-pickleball-tennischannelus/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Premier.Sports.1.HD.ie" tvg-logo="https://logo-coocaa.vercel.app/logo/international/premier-sports-1-asia.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Premier Sports 1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTINF:-1 tvg-id="Premier.Sports.1.HD.ie" tvg-logo="https://logo-coocaa.vercel.app/logo/international/premier-sports-1-asia.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premier Sports 1
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 tvg-id="Premier.Sports.2.HD.ie" tvg-logo="https://logo-coocaa.vercel.app/logo/international/premier-sports-1-asia.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Premier Sports 2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.ie" tvg-logo="https://logo-coocaa.vercel.app/logo/international/premier-sports-1-asia.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premier Sports 2
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 tvg-id="Rally.TV.de" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-logo="" group-title="🛰| Thể Thao 🌍",Rally TV
+#EXTINF:-1 tvg-id="Rally.TV.de" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Rally TV
 https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/es_US/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Redbull.Dummy.us" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Red_Bull_TV.png" group-logo="" group-title="🛰| Thể Thao 🌍",Red Bull TV
+#EXTINF:-1 tvg-id="Redbull.Dummy.us" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Red_Bull_TV.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-
-#EXTINF:-1 tvg-id="UK:.RugbyPass.TV.be" tvg-logo="https://content-images.onvesper.com/prod/AUTOx600-webp/dce.worldrugby/settings/RPTV_HORIZONTAL_COLOUR_NEG_281_29.qKwB9.png?ts=1725868726" group-logo="" group-title="🛰| Thể Thao 🌍",RugbyPass TV
+#EXTINF:-1 tvg-id="UK:.RugbyPass.TV.be" tvg-logo="https://content-images.onvesper.com/prod/AUTOx600-webp/dce.worldrugby/settings/RPTV_HORIZONTAL_COLOUR_NEG_281_29.qKwB9.png?ts=1725868726" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",RugbyPass TV
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
-
-#EXTINF:-1 tvg-id="SanMarinoRTVSport.sm" tvg-logo="https://www.sanmarinortv.sm/assets/frontend/img/footer-logo-sport-bn.png?v63" group-logo="" group-title="🛰| Thể Thao 🌍",San Marino RTV Sport
-#EXTVLCOPT:http-referrer=https://www.sanmarinortv.sm/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
-https://smrtvlive.b-cdn.net/bcdn_token=0hgfdO09ZyARRAlD7QYDJRVc5qdl03UE5PqtZA4VaWg&token_path=%2Flive&expires=1797445236/live/smrtv-ch02/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Sat.1.at" tvg-logo="https://logo-coocaa.vercel.app/logo/international/sat-1.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Sat.1 🇦🇹
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=47d68f825cdea389eb3b75a39275fc61:97e8875d20f9b95a2b59ed79b4a358a1
+#EXTINF:-1 tvg-id="Sat.1.at" tvg-logo="https://logo-coocaa.vercel.app/logo/international/sat-1.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sat.1 🇦🇹
 https://ac-001.live.p7s1video.net/a30b657a/t_001/sat1-at/cenc-default.mpd
-
-#EXTINF:-1 tvg-id="Sat.1.de" tvg-logo="https://logo-coocaa.vercel.app/logo/international/sat-1.webp" group-logo="" group-title="🛰| Thể Thao 🌍",Sat.1 🇩🇪
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=540313f2e5eda2c17df277afc085f33c:3a2ac903e4299a7815111e256369d9d4
+#EXTINF:-1 tvg-id="Sat.1.de" tvg-logo="https://logo-coocaa.vercel.app/logo/international/sat-1.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sat.1 🇩🇪
 https://ac-009.live.p7s1video.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
-
-#EXTINF:-1 tvg-id="SetantaSports3.ge" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-logo="" group-title="🛰| Thể Thao 🌍",Setanta Sports 3
+#EXTINF:-1 tvg-id="SetantaSports3.ge" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
-
-#EXTINF:-1 tvg-id="mjh-sky-racing-1" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sky Racing 1
+#EXTINF:-1 tvg-id="mjh-sky-racing-1" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sky Racing 1
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.Fball.uk" tvg-name="Sky Sports Football" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sky Sports Football
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stmify.com/
+#EXTINF:-1 tvg-id="SkySp.Fball.uk" tvg-name="Sky Sports Football" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sky Sports Football
 https://cdn.stmify.com/out/v3/SKY_SPORTS_FOOTBALL/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.Mix.HD.uk" tvg-name="Sky Sports Mix" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sky Sports Mix
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stmify.com/
+#EXTINF:-1 tvg-id="SkySp.Mix.HD.uk" tvg-name="Sky Sports Mix" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sky Sports Mix
 https://cdn.stmify.com/out/v3/SKY_SPORTS_MIX/index.m3u8
-
-#EXTINF:-1 tvg-id="SOSKanalPlus.rs" tvg-logo="https://i.imgur.com/9SD40uH.png" group-logo="" group-title="🛰| Thể Thao 🌍",SOS Kanal Plus
-https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Sport.sk" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sport
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Sport.sk" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport
 https://dash2.antik.sk/stream/nvidia_rtvs_sport/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Sport.Fishing.TV.us" tvg-logo="https://image.roku.com/developer_channels/prod/544a94230cea5344d76dcdce9a67d6ad0454d586fc0b8b36b8abbeceb913019c.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sport Fishing TV
+#EXTINF:-1 tvg-id="Sport.Fishing.TV.us" tvg-logo="https://image.roku.com/developer_channels/prod/544a94230cea5344d76dcdce9a67d6ad0454d586fc0b8b36b8abbeceb913019c.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport Fishing TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
-
-#EXTINF:-1 tvg-id="SportTotalFM.ro" tvg-logo="https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sport Total FM
+#EXTINF:-1 tvg-id="SportTotalFM.ro" tvg-logo="https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport Total FM
 https://livesptfm.com/SPTFM/Live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SportTV.by_2" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sport TV
-http://media1.skifnet.by/sporttv/index.m3u8
-
-#EXTINF:-1 tvg-id="NL:.SportOutdoor.TV.be" tvg-logo="https://www.sportoutdoor.tv/img/logo-sportoutdoor.png" group-logo="" group-title="🛰| Thể Thao 🌍",Sportoutdoor.tv
+#EXTINF:-1 tvg-id="NL:.SportOutdoor.TV.be" tvg-logo="https://www.sportoutdoor.tv/img/logo-sportoutdoor.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sportoutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Star.Sports.Khel.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-logo="" group-title="🛰| Thể Thao 🌍",Star Sports Khel
+#EXTINF:-1 tvg-id="Star.Sports.Khel.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Star Sports Khel
 http://103.175.73.12:8080/live/151/151_0.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Strongman.Champions.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" group-logo="" group-title="🛰| Thể Thao 🌍",Strongman Champions League
+#EXTINF:-1 tvg-id="plex.tv.Strongman.Champions.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Strongman Champions League
 https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="iptv36.tsports" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-logo="" group-title="🛰| Thể Thao 🌍",T Sports 7
-https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TalentTV.lk" tvg-logo="https://talenttv.lk/logo-footer.png" group-logo="" group-title="🛰| Thể Thao 🌍",Talent TV
+#EXTINF:-1 tvg-id="iptv36.tsports" tvg-logo="https://i.imgur.com/KyI0s5n.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",T Sports 7
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/7/7.mpd
+#EXTINF:-1 tvg-id="TalentTV.lk" tvg-logo="https://talenttv.lk/logo-footer.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Talent TV
 http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
-
-#EXTINF:-1 tvg-id="talkSPORT.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-logo="" group-title="🛰| Thể Thao 🌍",talkSPORT
+#EXTINF:-1 tvg-id="talkSPORT.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Tennis Channel.de" tvg-logo="https://iptvboss.xyz/logos/USA/TennisChannel.us.png" group-logo="" group-title="🛰| Thể Thao 🌍",Tennis Channel
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab
+#EXTINF:-1 tvg-id="Tennis Channel.de" tvg-logo="https://iptvboss.xyz/logos/USA/TennisChannel.us.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Tennis Channel
 https://ac-009.live.p7s1video.net/e335a8ac/t_009/tennis-channel-hd/cenc-default.mpd
-
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-logo="https://i.imgur.com/xwntWOP.png" group-logo="" group-title="🛰| Thể Thao 🌍",The Cowboy Channel Canada
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-logo="https://i.imgur.com/xwntWOP.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",The Cowboy Channel Canada
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TJKTV.tr" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-logo="" group-title="🛰| Thể Thao 🌍",TJK TV
+#EXTINF:-1 tvg-id="TJKTV.tr" tvg-logo="https://i.imgur.com/3zHdkYG.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.TNA.Wrestling.Channel.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-logo="" group-title="🛰| Thể Thao 🌍",TNA Wrestling Channel
+#EXTINF:-1 tvg-id="plex.tv.TNA.Wrestling.Channel.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TNA Wrestling Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
-
-#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" group-logo="" group-title="🛰| Thể Thao 🌍",TOP Barca
-https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TourSpotTV.do" tvg-logo="https://imgur.com/khj869k.png" group-logo="" group-title="🛰| Thể Thao 🌍",Tour Spot TV
-https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Trace.Sport.Stars.HD.(BIH).ba" tvg-logo="https://i.imgur.com/FabFP5A.png" group-logo="" group-title="🛰| Thể Thao 🌍",Trace Sport Stars
+#EXTINF:-1 tvg-id="Trace.Sport.Stars.HD.(BIH).ba" tvg-logo="https://i.imgur.com/FabFP5A.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TRT.SPOR.YILDIZ.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🌍",TRT Spor Yildiz
+#EXTINF:-1 tvg-id="TRT.SPOR.YILDIZ.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TRT Spor Yildiz
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bf522deb7f424133b087" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-logo="" group-title="🛰| Thể Thao 🌍",TSN The Ocho
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6685bf522deb7f424133b087" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TSN The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
-
-#EXTINF:-1 tvg-id="Canal.TUDN.(México).mx" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-logo="" group-title="🛰| Thể Thao 🌍",TUDN
+#EXTINF:-1 tvg-id="Canal.TUDN.(México).mx" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TUDN
 https://streaming.onnethn.com/TUDN_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TurfMovil.cl" tvg-logo="https://i.imgur.com/TwIe4lK.png" group-logo="" group-title="🛰| Thể Thao 🌍",Turf Movil
+#EXTINF:-1 tvg-id="TurfMovil.cl" tvg-logo="https://i.imgur.com/TwIe4lK.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Turf Movil
 https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
-
-#EXTINF:-1 tvg-id="TV.Extra.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/xtra-lv.webp" group-logo="" group-title="🛰| Thể Thao 🌍",TV EXTRA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"5bd42aa9742958ceba2b91fdc4f36245":"c1a05ad47b31300d3176785ff0d5ff47","229a5ba55fbb58229b20abe2bba823a6":"72ec455ee28fbbdded54d9a53d82b705"}
+#EXTINF:-1 tvg-id="TV.Extra.lv" tvg-logo="https://logo-coocaa.vercel.app/logo/latvia/xtra-lv.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TV EXTRA
 https://shortcut-edgeware.helio.lv/__cl/cg:EDW-Production_HTTP/__c/104_HTTP/__op/dash-widevine/__f/manifest.mpd
-
-#EXTINF:-1 tvg-id="TVPSport.pl" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-logo="" group-title="🛰| Thể Thao 🌍",TVP Sport
+#EXTINF:-1 tvg-id="TVPSport.pl" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8
-
-#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-logo="https://i.imgur.com/30ZoF75.png" group-logo="" group-title="🛰| Thể Thao 🌍",TVS Boxing
+#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-logo="https://i.imgur.com/30ZoF75.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TVS Boxing
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
-
-#EXTINF:-1 tvg-id="ViaMatele.fr" tvg-logo="https://i.imgur.com/XVCV9rj.png" group-logo="" group-title="🛰| Thể Thao 🌍",ViaMatele
-https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Win.Sports.co" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-logo="" group-title="🛰| Thể Thao 🌍",Win Sports
+#EXTINF:-1 tvg-id="Win.Sports.co" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Win Sports
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.World.Billiards.TV.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png" group-logo="" group-title="🛰| Thể Thao 🌍",World Billiards
+#EXTINF:-1 tvg-id="plex.tv.World.Billiards.TV.plex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",World Billiards
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PL:.World.of.Freesports.be" tvg-logo="https://i.imgur.com/lta5Mog.png" group-logo="" group-title="🛰| Thể Thao 🌍",World of Freesports
+#EXTINF:-1 tvg-id="PL:.World.of.Freesports.be" tvg-logo="https://i.imgur.com/lta5Mog.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.The.World.Poker.Tour.plex" tvg-logo="https://i.imgur.com/98kLMjj.png" group-logo="" group-title="🛰| Thể Thao 🌍",World Poker Tour
+#EXTINF:-1 tvg-id="plex.tv.The.World.Poker.Tour.plex" tvg-logo="https://i.imgur.com/98kLMjj.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",World Poker Tour
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
-
-#EXTINF:-1 tvg-id="São.Paulo/SP..Band.Sports.br" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Band Sports
+#EXTINF:-1 tvg-id="São.Paulo/SP..Band.Sports.br" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
-
-#EXTINF:-1 tvg-id="CazeTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/caze-tv-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",CazeTV
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+#EXTINF:-1 tvg-id="CazeTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/caze-tv-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",CazeTV
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
-
-#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Espn
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Espn
 http://45.235.37.226/espnhd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Espn 2
+#EXTINF:-1 tvg-id="ESPN.2.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Espn 2
 http://45.235.37.226/espn2hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Espn 3
+#EXTINF:-1 tvg-id="ESPN.3.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Espn 3
 http://45.235.37.226/espn3hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.4.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/espn-4-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Espn 4
+#EXTINF:-1 tvg-id="ESPN.4.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/espn-4-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Espn 4
 http://179.0.44.23:22080/ESPN_4/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.5.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🇧🇷",ESPN 5
-http://181.78.12.119:16123/play/ch19/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.5.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/espn-5-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Espn 5
-#EXTINF:-1 tvg-id="GBBD1100008YW" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="" group-title="🛰| Thể Thao 🌍",FIFA+
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=61b535258a2c45b1a3f899b39e03a75b:665713a1678fe41efe5510d32bfbe26d
+#EXTINF:-1 tvg-id="GBBD1100008YW" tvg-logo="https://logo-coocaa.vercel.app/logo/international/fifa-plus.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FIFA+
 https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/pjpsn1xdop/out/v1/c9699d08ed434e53bd49b709f8b3136d/cenc.mpd
-
-#EXTINF:-1 tvg-id="geTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/ge-tv-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",ge TV
+#EXTINF:-1 tvg-id="geTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/ge-tv-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ge TV
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
-
-#EXTINF:-1 tvg-name="Premiere Clubes.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
+#EXTINF:-1 tvg-name="Premiere Clubes.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premiere
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.2.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9dc40460c93087aea84d6315f08ecb64:f69c8d4624fddff4ca89bd0b31bdc4a7
+#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.2.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premiere 2
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.3.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 3
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8
+#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.3.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premiere 3
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.4.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 4
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94
+#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.4.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premiere 4
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.5.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 5
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
+#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.5.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Premiere 5
 https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.6.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 6
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05cedc366ce4ec735ee4b33fcefbf01f:475d6dd40eaba6896e02b26a6cf34d95
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/phxwb8s3u9/out/v1/45162b5b3c62402aa2e763b38517be9d/cenc.mpd
-
-#EXTINF:-1 tvg-name="São.Paulo/SP..Premiere.7.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 7
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7ce96e01eee54fb77e5cc4e7b753d6b0:184f94303d3357b9a7381ccdeee9b611
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/s818vishap/out/v1/7a63dfa162b443ceb195075092adbb21/cenc.mpd
-
-#EXTINF:-1 tvg-name="PREMIERE8 HD.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/premiere-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",Premiere 8
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7ba384f9d983c731ab1e3702c16e2faf:f28adca4375e8a041fd22aef26440009
-https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/wwinlbo2f3/out/v1/3f77baf7841a4fdeb9001961b9541a08/cenc.mpd
-
-#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",SporTV
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",SporTV
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd?amznDtid=AOAGZA014O5RE&amznPN=xp&amznPV=ATVWebPlayerSDK-1.0.238964.0
-
-#EXTINF:-1 tvg-id="SporTV.2.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-2-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",SporTV 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3de028eafb3b2caffec03be1c1c818b3:8fbdd8a9ae6748696bb13e547bb093fc
+#EXTINF:-1 tvg-id="SporTV.2.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-2-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",SporTV 2
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
-
-#EXTINF:-1 tvg-id="SporTV.3.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-3-br.webp" group-logo="" group-title="🛰| Thể Thao 🇧🇷",SporTV 3
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
+#EXTINF:-1 tvg-id="SporTV.3.br" tvg-logo="https://logo-coocaa.vercel.app/logo/brazil/sportv-3-br.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",SporTV 3
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
-
-#EXTINF:-1 tvg-id="TSN.1.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-1-ca.png" group-logo="" group-title="🛰| Thể Thao 🇨🇦",TSN 1
-https://tvsen5.aynaott.com/tsn1/index.m3u8
-
-#EXTINF:-1 tvg-id="TSN.2.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-2-ca.png" group-logo="" group-title="🛰| Thể Thao 🇨🇦",TSN 2
-https://tvsen5.aynaott.com/tsn2/index.m3u8
-
-#EXTINF:-1 tvg-id="TSN.3.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-logo="" group-title="🛰| Thể Thao 🇨🇦",TSN 3
-https://tvsen5.aynaott.com/tsn3/index.m3u8
-
-#EXTINF:-1 tvg-id="TSN.4.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-logo="" group-title="🛰| Thể Thao 🇨🇦",TSN 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTc0NDc2MDg1NDg6Y2RubGl2ZXR2LnR2OmRmZWZmYTQzODRmOTJhZDguNDQ2NmU3Mjg4MmJlNDZiMTA1MjhlYzIzN2E0MGQ0NjYzZjMyZGRjOTI0NmYyNzVhZjY2MGE4Y2VhZTBlZjUwMA
-
-#EXTINF:-1 tvg-id="TSN.5.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-logo="" group-title="🛰| Thể Thao 🇨🇦",TSN 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTc0NDc2MDg3NTk6Y2RubGl2ZXR2LnR2OjgyMzM0YzAzMjQ2MzgyZDAuNTUyYTQ4MWM0ZGNiZjM4ZWU3YmMwZmVhZWE3N2I1ZTg2NDEyOWZiMTliMWVlMDhmMjBhNGMwOThmYjgxYTE4Ng
-
-#EXTINF:-1 tvg-id="ČT.sport.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",CT Sport
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="TSN.3.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TSN 3
+https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8
+#EXTINF:-1 tvg-id="ČT.sport.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",CT Sport
 https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Eurosport.1.cz" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",Eurosport 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Eurosport.1.cz" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Eurosport.2.cz" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",Eurosport 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Eurosport.2.cz" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="GolfChannel.cz" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",Golf Channel
+#EXTINF:-1 tvg-id="GolfChannel.cz" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Golf Channel
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Sport1.cz" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",Sport1
+#EXTINF:-1 tvg-id="Sport1.cz" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport1
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Sport2.cz" tvg-logo="https://i.imgur.com/UxflVoU.png" group-logo="" group-title="🛰| Thể Thao 🇨🇿",Sport2
-#EXTVLCOPT:http-referer=https://webtv.sk/tv/
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTINF:-1 tvg-id="Sport2.cz" tvg-logo="https://i.imgur.com/UxflVoU.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport2
 https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="Eurosport.1.fr" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🇫🇷",Eurosport 1
+#EXTINF:-1 tvg-id="Eurosport.1.fr" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.2.fr" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🇫🇷",Eurosport 2
+#EXTINF:-1 tvg-id="Eurosport.2.fr" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FR200016Y5" tvg-logo="https://i.imgur.com/t35zhM9.png" group-logo="" group-title="🛰| Thể Thao 🇫🇷",L'Equipe
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/france/ligue-1-plus-fr.webp" group-logo="" group-title="🛰| Thể Thao 🇫🇷",Ligue 1+
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="FR200016Y5" tvg-logo="https://i.imgur.com/t35zhM9.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",L'Equipe
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/france/ligue-1-plus-fr.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Ligue 1+
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd
-
-#EXTINF:-1 tvg-id="Arena4.hu" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Arena4
+#EXTINF:-1 tvg-id="Arena4.hu" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Arena4
 http://88.212.7.14/live/arena4/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.HD.hu" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Eurosport 1
+#EXTINF:-1 tvg-id="Eurosport.HD.hu" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 http://88.212.7.14/live/esp1_hun/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.2.HD.hu" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Eurosport 2
+#EXTINF:-1 tvg-id="Eurosport.2.HD.hu" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 http://88.212.7.14/live/esp2_hun/index.m3u8
-
-#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Spiler 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Spiler1.hu" tvg-logo="https://i.imgur.com/pbk8c4x.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Spiler 1
 http://88.212.7.14/live/spiler1/index.m3u8
-
-#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Spiler 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Spiler2.hu" tvg-logo="https://i.imgur.com/1e0VsVH.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Spiler 2
 http://88.212.7.14/live/spiler2/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport1.hu" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Sport 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Sport1.hu" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport 1
 http://88.212.7.14/live/sport1_hun/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport2.hu" tvg-logo="https://i.imgur.com/UxflVoU.png" group-logo="" group-title="🛰| Thể Thao 🇭🇺",Sport 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="Sport2.hu" tvg-logo="https://i.imgur.com/UxflVoU.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sport 2
 http://88.212.7.14/live/sport2_hun/index.m3u8
-
-#EXTINF:-1 tvg-id="5GOLD.il" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Gold
+#EXTINF:-1 tvg-id="5GOLD.il" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Gold
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5LIVE.HD.il" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Live
+#EXTINF:-1 tvg-id="5LIVE.HD.il" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Live
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5Max.il" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Max
+#EXTINF:-1 tvg-id="5Max.il" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Max
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5PLUS.HD.il" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Plus
+#EXTINF:-1 tvg-id="5PLUS.HD.il" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Plus
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5Sport.il" tvg-logo="https://i.imgur.com/dRVsB89.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Sport
+#EXTINF:-1 tvg-id="5Sport.il" tvg-logo="https://i.imgur.com/dRVsB89.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5Sport4K.il" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Sport
+#EXTINF:-1 tvg-id="5Sport4K.il" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5STARS.il" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",5Stars
+#EXTINF:-1 tvg-id="5STARS.il" tvg-logo="https://i.imgur.com/IQtAKIa.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",5Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="One.il" tvg-logo="https://i.imgur.com/hYrP2P0.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",One
+#EXTINF:-1 tvg-id="One.il" tvg-logo="https://i.imgur.com/hYrP2P0.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",One
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="One2.il" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-logo="" group-title="🛰| Thể Thao 🇮🇱",One 2
+#EXTINF:-1 tvg-id="One2.il" tvg-logo="https://i.imgur.com/JQLhYEs.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",One 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ACI.Sport.Tv.it" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",ACI Sport TV
+#EXTINF:-1 tvg-id="ACI.Sport.Tv.it" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.Italia.it" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Eurosport 1
+#EXTINF:-1 tvg-id="Eurosport.Italia.it" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.2.Italia.it" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Eurosport 2
+#EXTINF:-1 tvg-id="Eurosport.2.Italia.it" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Inter.TV.it" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Inter TV
+#EXTINF:-1 tvg-id="Inter.TV.it" tvg-logo="https://i.imgur.com/FUTqh2L.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
-
-#EXTINF:-1 tvg-id="Milan.TV.it" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Milan TV
+#EXTINF:-1 tvg-id="Milan.TV.it" tvg-logo="https://i.imgur.com/gAMQfUw.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Milan TV
 http://team-tv.co:81/milan/index.m3u8
-
-#EXTINF:-1 tvg-id="Nautical.Channel.pl" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Nautical Channel
+#EXTINF:-1 tvg-id="Nautical.Channel.pl" tvg-logo="https://i.imgur.com/2ByDyzL.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Nautical Channel
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Sportitalia.HD.it" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Sportitalia
-https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
-
-#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it_3" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",Sportitalia Solocalcio
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it_3" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sportitalia Solocalcio
 https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TRSport.it" tvg-logo="https://i.imgur.com/ELXmaqg.png" group-logo="" group-title="🛰| Thể Thao 🇮🇹",TR Sport
+#EXTINF:-1 tvg-id="TRSport.it" tvg-logo="https://i.imgur.com/ELXmaqg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TR Sport
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" tvg-id="AntenaPlayEvents.ro" group-logo="" group-title="🛰| Thể Thao 🇷🇴",AntenaPlay Events
+#EXTINF:-1 tvg-logo="" tvg-id="AntenaPlayEvents.ro" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",AntenaPlay Events
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
-
-#EXTINF:-1 tvg-id="AntenaSport.ro" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-logo="" group-title="🛰| Thể Thao 🇷🇴",AntenaSport
+#EXTINF:-1 tvg-id="AntenaSport.ro" tvg-logo="https://cdn.as.ro/wp-content/themes/antenasport/images/icons-as/as.svg" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="Digi.Sport.1.ro" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Digi Sport 1
-http://92.83.151.161:8808/play/a041/index.m3u8
-
-#EXTINF:-1 tvg-id="Digi.Sport.2.ro" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Digi Sport 2
-http://92.83.151.161:8808/play/a046/index.m3u8
-
-#EXTINF:-1 tvg-id="Digi.Sport.3.HD.ro" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Digi Sport 3
-http://92.83.151.161:8808/play/a048/index.m3u8
-
-#EXTINF:-1 tvg-id="Digi.Sport.4.ro" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Digi Sport 4
-http://92.83.151.161:8808/play/a04d/index.m3u8
-
-#EXTINF:-1 tvg-id="NBAAntenaPlay.ro" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",NBA AntenaPlay
+#EXTINF:-1 tvg-id="NBAAntenaPlay.ro" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBA AntenaPlay
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",NHL AntenaPlay
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="Prima.Sport.1.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-1hd-ro.webp" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Prima Sport 1
+#EXTINF:-1 tvg-id="Prima.Sport.1.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-1hd-ro.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Prima Sport 1
 http://91.235.165.117:8001/play/a07x/index.m3u8
-
-#EXTINF:-1 tvg-id="Prima.Sport.2.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-2hd-ro.webp" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Prima Sport 2
+#EXTINF:-1 tvg-id="Prima.Sport.2.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-2hd-ro.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Prima Sport 2
 http://91.235.165.117:8001/play/a07y/index.m3u8
-
-#EXTINF:-1 tvg-id="Prima.Sport.3.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-3hd-ro.webp" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Prima Sport 3
+#EXTINF:-1 tvg-id="Prima.Sport.3.HD.ro" tvg-logo="https://logo-coocaa.vercel.app/logo/romania/prima-sport-3hd-ro.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Prima Sport 3
 http://91.235.165.117:8001/play/a07z/index.m3u8
-
-#EXTINF:-1 tvg-id="RealitateaSportiva.ro" tvg-logo="https://i.imgur.com/BaEyZto.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",Realitatea Sportiva
+#EXTINF:-1 tvg-id="RealitateaSportiva.ro" tvg-logo="https://i.imgur.com/BaEyZto.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Realitatea Sportiva
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVR.Sport.HD.ro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" group-logo="" group-title="🛰| Thể Thao 🇷🇴",TVR Sport
+#EXTINF:-1 tvg-id="TVR.Sport.HD.ro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="2052" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Eurosport 1
+#EXTINF:-1 tvg-id="2052" tvg-logo="https://i.imgur.com/olQJgm7.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 1
 https://s7.iptv-24.net/1439/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Eurosport 2
+#EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://s7.iptv-24.net/1452/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FONTV.ru" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-logo="" group-title="🛰| Thể Thao 🇷🇺",FON TV
+#EXTINF:-1 tvg-id="FONTV.ru" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FON TV
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Ingushetia.ru" tvg-logo="https://i.imgur.com/Fw2Hkk4.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Ingushetia
+#EXTINF:-1 tvg-id="Ingushetia.ru" tvg-logo="https://i.imgur.com/Fw2Hkk4.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Ingushetia
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Матч! ТВ.ru" tvg-logo="https://i.ibb.co.com/580BTxg/matchru.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH!
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e1c798b16d24dc8cbfc7819abf77b4d:4ba5d9aeba2239b425d1cf7b45474333
+#EXTINF:-1 tvg-id="Матч! ТВ.ru" tvg-logo="https://i.ibb.co.com/580BTxg/matchru.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH!
 https://video.beeline.tv/live/d/channel317.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="2003" tvg-logo="https://i.ibb.co.com/FsfgCJG/matcharena.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH! ARENA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9839b170b4fc384f243bffd8929b71a2:34cdd6f3e1bf6a9f9d54e9165abf8c09
+#EXTINF:-1 tvg-id="2003" tvg-logo="https://i.ibb.co.com/FsfgCJG/matcharena.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH! ARENA
 https://video.beeline.tv/live/d/channel512.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="2054" tvg-logo="https://i.ibb.co.com/FwcxRWP/matchfight.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH! FIGHT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=660a37a91aa00b7e2e0bc7dca349b982:3593a4a2bfbd7d9585efff083b769cf5
+#EXTINF:-1 tvg-id="2054" tvg-logo="https://i.ibb.co.com/FwcxRWP/matchfight.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH! FIGHT
 https://video.beeline.tv/live/d/channel377.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="Матч! Игра.ru" tvg-logo="https://i.ibb.co.com/kVXQjdZZ/matchigra.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH! IGRA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=076fd3d5688d47758ecf14a8935827a8:257b7de78413814d67227f7a834aaf04
+#EXTINF:-1 tvg-id="Матч! Игра.ru" tvg-logo="https://i.ibb.co.com/kVXQjdZZ/matchigra.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH! IGRA
 https://video.beeline.tv/live/d/channel510.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="MatchPremier.ru" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Match! Premier
+#EXTINF:-1 tvg-id="MatchPremier.ru" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-
-#EXTINF:-1 tvg-id="2250" tvg-logo="https://i.ibb.co.com/6HMSwdy/matchpremier.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH! PREMIERE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2bb7b314771ed5eeddd8f44a9aa42740:01f2a8f11bd891655a752c1749f478ec
+#EXTINF:-1 tvg-id="2250" tvg-logo="https://i.ibb.co.com/6HMSwdy/matchpremier.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH! PREMIERE
 https://video.beeline.tv/live/d/channel318.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="2042" tvg-logo="https://i.ibb.co.com/0ppxSZSw/matchstrna.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MATCH! STRANA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dadaa697622b0ad0083acc9b6dd0c294:beb4fbc34be9b1c5ff12964830002c89
+#EXTINF:-1 tvg-id="2042" tvg-logo="https://i.ibb.co.com/0ppxSZSw/matchstrna.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MATCH! STRANA
 https://video.beeline.tv/live/d/channel304.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mr8LZ8W7/mirbasket.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",MIR BASKETBOLA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a21b3a63ec7a17a8a6c5da6a48cab3d5:b33b26a922c281d2fc73d639b83ee54c
-https://video.beeline.tv/live/d/channel423.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Sportivnyy
-https://live-3.otcnet.ru/sportivny/index.m3u8
-
-#EXTINF:-1 tvg-id="2044" tvg-logo="https://i.imgur.com/XS2BB02.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Матч! Футбол 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9145a6e0f778e61866f573d4944dd533:d02173d40515fea5c83944f21d0f3114
+#EXTINF:-1 tvg-id="MatchUltra.ru@4K" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Match! Ultra
+http://45.132.87.69:8080/match/index.m3u8
+#EXTINF:-1 tvg-id="2044" tvg-logo="https://i.imgur.com/XS2BB02.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Матч! Футбол 1
 https://video.beeline.tv/live/d/channel319.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="1042" tvg-logo="https://i.imgur.com/WhdGfSo.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Матч! Футбол 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ce7cf9b28d1a8d874accebc44d7e1fcd:cda18d4d20abd5cc778315abe277feb9
+#EXTINF:-1 tvg-id="1042" tvg-logo="https://i.imgur.com/WhdGfSo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Матч! Футбол 2
 https://video.beeline.tv/live/d/channel320.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="2005" tvg-logo="https://i.imgur.com/P2ReH1u.png" group-logo="" group-title="🛰| Thể Thao 🇷🇺",Матч! Футбол 3
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6cfb55b12aaa9df1626a8adaa4f26329:84486e2e8e5fdee2ef8240019923078c
+#EXTINF:-1 tvg-id="2005" tvg-logo="https://i.imgur.com/P2ReH1u.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Матч! Футбол 3
 https://video.beeline.tv/live/d/channel321.isml/manifest-stb.mpd
-
-#EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Action
-http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.Cricket.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-cricket-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Cricket
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTc0NDc2MDU4NzU6Y2RubGl2ZXR2LnR2OjA3OTNmNWJjMmVhMDAwNGMuNDE5OGY3MTM1NzcyYzVkZmRiMTY3MzNjN2I3Yzc4ZjUwZmEzMTg4YWMxYTFhMDFlZjQyZDZjMzk2NjZjNGUyNA
-
-#EXTINF:-1 tvg-id="SkySp.F1.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-f1-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports F1
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.Fball.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Football
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTc0NDc2MDYwODE6Y2RubGl2ZXR2LnR2OmRiYjFkZDQ4ZjE0MGNlZGUuY2E5ZTQyMTdmMWU2Y2Q5NmQ2OGJjMTI0MzFmZTc1ZDI5M2U0NTczZjc3ZjI3YmY3ZGUyYTc2MDc3MWMxYjQyNw
-
-#EXTINF:-1 tvg-id="SkySp.Golf.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-golf-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Golf
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTc0NDc2MDYyODE6Y2RubGl2ZXR2LnR2Ojk0YWY0OGM3NzY2YmUzMzIuMzM4MDAzMzMyMmMyNDcyYTZmODkzNmM5ZTBhMmU0MWQxYjM3Y2ZiZDkxNGM5ZWI4ZTM2ODIzZTNiZDYyNGYzYg
-
-#EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Main Event
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTc0NDc2MDY0ODc6Y2RubGl2ZXR2LnR2OmM3YmMwZjI3NzM3MTlhMjYuOGQ5NDYxMjE3OTE0MmI3M2I4YzA4OWY4NjQ2ZTVjNDRhZGJkNTI2N2Y2MWE0MmU5OTU3Nzc1ZTY0YmQ3ZDBhOQ
-
-#EXTINF:-1 tvg-id="SkySp.Mix.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Mix
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTc0NDc2MDY2ODk6Y2RubGl2ZXR2LnR2OjEzNTA5ZWM2NWIzM2ZlNmUuMWVmZGFkYjNiNWVlMzQ1MzhlNjBlN2MyODFmNTc3NDBmZDU3OTI3OTViNGQ5ZGU4MTQ3OTE5NjAwN2E0NzFhMA
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Premier League
-http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.Racing.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-racing-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Racing
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTc0NDc2MDY4OTg6Y2RubGl2ZXR2LnR2OmExYTc2YWFhNDY5N2RkZjEuMTU0ODRhNjBkOGViYzczYzA3MDYzYjUyNjM2MWY3YzU2MWQ0OWY1ZDg4NTFlNzEwZWJkNjFlOTJjMWNmYWU0Yg
-
-#EXTINF:-1 tvg-id="SkySp.Tennis.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-tennis-icon-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",Sky Sports Tennis
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTc0NDc2MDcxMDI6Y2RubGl2ZXR2LnR2OmFlYTE4ODYwNjFkN2RlY2MuMDhhNTExM2E3NTcyZjVjOTE4ODNmZGVkYmY4MTYxOTZlNWI5MThmYzY2ZmRmNjRiOTExYzYxNDBhZTI2Yjk2Nw
-
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",TNT Sports 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTc0NDc2MDc3MTQ6Y2RubGl2ZXR2LnR2OmY2NDdkM2U3ODEyODg4ZTIuMTNlZmFlMDdjZWQ2NTBmMTdjOWRhNzk0NWJjNTRjOTZkZmU5ZjM5MzdkMGFhZjFiY2I2MDUzZDNmYjcwYWRkMg
-
-#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-2-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",TNT Sports 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTc0NDc2MDc5MjE6Y2RubGl2ZXR2LnR2OmQxZTMxNjE0OWFlZTdmYzYuMmQ5NjEzNThkYWQyYmExNWMyYjE0ZTU5Y2JjZmRjMGFhYWRkN2YyZWNkYWFlN2I4NWVhYzY1NzkwYmNhM2Q2MA
-
-#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-3-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",TNT Sports 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTc0NDc2MDgxNDU6Y2RubGl2ZXR2LnR2OmU1OGI3M2JkNmRhNmU4YWIuNmJhZWZkNjJjNWQxMjEyNzYwZTEwNDliOTM4ZGIwNjc0MDc2M2UxZWI5Y2NmNzMxOWU3OGYwMTBlNmY1NDkxZQ
-
-#EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" group-logo="" group-title="🛰| Thể Thao 🇬🇧",TNT Sports 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTc0NDc2MDgzMzE6Y2RubGl2ZXR2LnR2OmNmYzQ4MzA1ZTBiZjQ4ZjYuNGM2YjIzMjk2OTIzYTJkNWY2N2IyNzI2NjY0N2RiMTA0ZDBkZjcxYzE3M2Y2MTVkNDI3Yjc0ZWEwM2I0N2ZhMw
-
-#EXTINF:-1 tvg-id="plex.tv.ACCDN.plex" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",ACC Digital Network
+#EXTINF:-1 tvg-id="plex.tv.ACCDN.plex" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.ACL.Cornhole.TV.plex" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",ACL Cornhole TV
+#EXTINF:-1 tvg-id="plex.tv.ACL.Cornhole.TV.plex" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ACL Cornhole TV
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
-
-#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Big Ten Network
+#EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-
-#EXTINF:-1 tvg-id="us-eleven_bowlingtv_1" tvg-logo="http://img.platform.wurl.dev/channel/2195/lg/c55840/LG-768x432_v2.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Bowling TV
+#EXTINF:-1 tvg-id="us-eleven_bowlingtv_1" tvg-logo="http://img.platform.wurl.dev/channel/2195/lg/c55840/LG-768x432_v2.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Bowling TV
 https://wurltripleb.global.transmit.live/hls/695eb4986d2aa32b698bbf81/v1/eleven_bowlingtv_1/lg_us/latest/main/hls/bowl.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/cbs-sports-golazo-network-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",CBS Sports Golazo Network
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/cbs-sports-golazo-network-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",CBS Sports Golazo Network
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",ESPN
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2.HD.us2" tvg-logo="https://i.imgur.com/00tsvjE.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-logo="https://i.imgur.com/HiBrysh.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",ESPNU
+#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-logo="https://i.imgur.com/HiBrysh.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="FITE.TV.Dummy.us" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",FITE 24/7
+#EXTINF:-1 tvg-id="FITE.TV.Dummy.us" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FITE 24/7
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NO:.FloHockey.24/7.be" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",FloHockey
+#EXTINF:-1 tvg-id="NO:.FloHockey.24/7.be" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FloHockey
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",FloRacing
+#EXTINF:-1 tvg-id="58e6bfd1c4819af32ead547dbc82e1f8" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.FOX.Sports.plex" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/foxsports_logo_white-ko_4k-copy.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",FOX SPORTS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1f68713028d439ec03be07f56c1d6213:20093db6455160fffed4c394def3193d
+#EXTINF:-1 tvg-id="plex.tv.FOX.Sports.plex" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/foxsports_logo_white-ko_4k-copy.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FOX SPORTS
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d30c91fc65458789b84209d3fa22e4/cenc.mpd
-
-#EXTINF:-1 tvg-id="FS1.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/fox-sports-1-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Fox Sports 1
+#EXTINF:-1 tvg-id="FS1.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/fox-sports-1-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="FS2.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/fox-sports-2-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Fox Sports 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTc0NDc2MDQ2NDg6Y2RubGl2ZXR2LnR2OmMzNmEzOWZjMjgzMGFmNmIuZmVmZDc5YmQxZmYwMGZlNGVjOWJkOGJhMjM4MjJiMjA4NGVhMzAxYTAwOGZmMDNmMGU5ZTFhOTAyMGNkOTg4Yg
-
-#EXTINF:-1 tvg-id="plex.tv.FTF.Sports.plex" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",FTF Sports
+#EXTINF:-1 tvg-id="plex.tv.FTF.Sports.plex" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FTF Sports
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Fubo.Sports.Network.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Fubo Sports Network
+#EXTINF:-1 tvg-id="plex.tv.Fubo.Sports.Network.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fubo Sports Network
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
-
-#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&h=270" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Golf Channel
-https://tvsen6.aynaott.com/golfchannelxdfthsryh/index.m3u8
-
-#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",HBCU-GO Sports
+#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",HBCU-GO Sports
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.HBO.Boxing.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/hbo-boxing-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",HBO BOXING
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4b2fe10c9d62d32220e8ea2dceda6f9:e6e1173c892f7fbd60a37a76a78935cb
+#EXTINF:-1 tvg-id="plex.tv.HBO.Boxing.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/hbo-boxing-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",HBO BOXING
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
-
-#EXTINF:-1 tvg-id="LacrosseTV.us" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Lacrosse TV
+#EXTINF:-1 tvg-id="LacrosseTV.us" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Lacrosse TV
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="65c69b683ba51e00084534a3" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Monster Jam
+#EXTINF:-1 tvg-id="65c69b683ba51e00084534a3" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Monster Jam
 https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",NBA TV
+#EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-
-#EXTINF:-1 tvg-id="The Golf Channel.us" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/nbc-golf-channel-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",NBC Golf Channel
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:3f9a6a4b15d8e0eba9f6733ce7c066e5
+#EXTINF:-1 tvg-id="The Golf Channel.us" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/nbc-golf-channel-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBC Golf Channel
 https://lott-web-opus.cdn.avp.telus.net/232006003169/vxfmt=dp/manifest.mpd?device_profile=dashvmx
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",NBC Sports NOW
+#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBC Sports NOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s32571_dark_360w_270h.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",NBC Sports Philadelphia
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbcsn-philadelphia-us.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBC Sports Philadelphia
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/nfl-network-us.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",NFL NETWORK
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b26a662a10074eb0756404c8e90e765a:76e376bd25f92bed939435d982f92d3f
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/nfl-network-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NFL NETWORK
 https://ac-009.live.p7s1video.net/e0e064c8/t_004/ran-nflnetwork-de-hd/cenc-default.mpd
-
-#EXTINF:-1 tvg-id="plex.tv.Pac-12.Insider.plex" tvg-logo="https://i.imgur.com/736QREy.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Pac-12 Insider
+#EXTINF:-1 tvg-id="NHL.Network.HD.us2" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NHL Network
+https://nhl-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="plex.tv.Pac-12.Insider.plex" tvg-logo="https://i.imgur.com/736QREy.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Pac-12 Insider
 https://pac12-firetv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="60d39387706fe50007fda8e8" tvg-logo="https://i.imgur.com/gUxH97E.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",PBR RidePass
+#EXTINF:-1 tvg-id="60d39387706fe50007fda8e8" tvg-logo="https://i.imgur.com/gUxH97E.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",PBR RidePass
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
-
-#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",SEC Network
+#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-logo="https://i.imgur.com/ulGKX30.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",SportsGrid
+#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-logo="https://i.imgur.com/ulGKX30.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Stadium.plex" tvg-logo="https://i.imgur.com/SnZOiER.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Stadium
+#EXTINF:-1 tvg-id="plex.tv.Stadium.plex" tvg-logo="https://i.imgur.com/SnZOiER.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Stadium
 https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-logo="https://i.imgur.com/tsljAnY.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Tennis Channel
+#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-logo="https://i.imgur.com/tsljAnY.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
-
-#EXTINF:-1 tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/international/tennis-channel-2.webp" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Tennis Channel 2
+#EXTINF:-1 tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/international/tennis-channel-2.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-
-#EXTINF:-1 tvg-id="99951369" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Unbeaten
+#EXTINF:-1 tvg-id="99951369" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Unbeaten
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="6972546cc62833833a187f50" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Willow Sports
-https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WomensSportsNetwork.us_4" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Women's Sports Network
-https://womensnetwork-vizio.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621670feab2095ca85353ad4" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669890fbac4421ebc533650/images/logo_20231219_224405_58.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",XFC TV
-#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621670feab2095ca85353ad4" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669890fbac4421ebc533650/images/logo_20231219_224405_58.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",XFC TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
-
-#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png" group-logo="" group-title="🛰| Thể Thao 🇺🇸",Yes Network
+#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Yes Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 
 
