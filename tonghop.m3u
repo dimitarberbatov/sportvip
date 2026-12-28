@@ -5787,7 +5787,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-id="plex.tv.beIN.SPORTS.XTRA.plex" tvg-logo="https://i.imgur.com/uJosqHh.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN SPORTS XTRA
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
+https://bein-xtra-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.beIN.Sports.Xtra.en.Español.plex" tvg-logo="https://i.imgur.com/V562tpO.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",beIN SPORTS XTRA en Espanol
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by" tvg-logo="https://i.imgur.com/NJsRFud.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Belarus 5
@@ -6044,6 +6044,10 @@ https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 tvg-id="UK:.RugbyPass.TV.be" tvg-logo="https://content-images.onvesper.com/prod/AUTOx600-webp/dce.worldrugby/settings/RPTV_HORIZONTAL_COLOUR_NEG_281_29.qKwB9.png?ts=1725868726" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",RugbyPass TV
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
+#EXTINF:-1 tvg-id="SanMarinoRTVSport.sm" tvg-logo="https://www.sanmarinortv.sm/assets/frontend/img/footer-logo-sport-bn.png?v63" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",San Marino RTV Sport
+#EXTVLCOPT:http-referrer=https://www.sanmarinortv.sm/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+https://smrtvlive.b-cdn.net/bcdn_token=2W6tYJnG-diN4Wkf9uCUrs94ZRDQ3Xoa_Bz3VcgGWrI&token_path=%2Flive&expires=1798464442/live/smrtv-ch02/playlist.m3u8
 #EXTINF:-1 tvg-id="Sat.1.at" tvg-logo="https://logo-coocaa.vercel.app/logo/international/sat-1.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Sat.1 🇦🇹
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=47d68f825cdea389eb3b75a39275fc61:97e8875d20f9b95a2b59ed79b4a358a1
@@ -6190,11 +6194,6 @@ https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/6otiglnptp/out/v1/ad
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8
-#EXTINF:-1 tvg-id="TSN.5.ca2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",TSN 5
-#EXTVLCOPT:http-origin=https://tvnow.st
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8
 #EXTINF:-1 tvg-id="ČT.sport.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/%C4%8CT_sport_logo.png/960px-%C4%8CT_sport_logo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",CT Sport
 #EXTVLCOPT:http-referer=https://webtv.sk/tv/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -6228,8 +6227,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.
 #EXTINF:-1 tvg-id="Eurosport.2.fr" tvg-logo="https://i.imgur.com/f56dHgR.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FR200016Y5" tvg-logo="https://i.imgur.com/t35zhM9.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",L'Equipe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
-https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://logo-coocaa.vercel.app/logo/france/ligue-1-plus-fr.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Ligue 1+
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -6355,6 +6353,18 @@ http://45.132.87.69:8080/match/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9145a6e0f778e61866f573d4944dd533:d02173d40515fea5c83944f21d0f3114
 https://video.beeline.tv/live/d/channel319.isml/manifest-stb.mpd
+#EXTINF:-1 tvg-id="1042" tvg-logo="https://i.imgur.com/WhdGfSo.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Матч! Футбол 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ce7cf9b28d1a8d874accebc44d7e1fcd:cda18d4d20abd5cc778315abe277feb9
+https://video.beeline.tv/live/d/channel320.isml/manifest-stb.mpd
+#EXTINF:-1 tvg-id="2005" tvg-logo="https://i.imgur.com/P2ReH1u.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Матч! Футбол 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6cfb55b12aaa9df1626a8adaa4f26329:84486e2e8e5fdee2ef8240019923078c
+https://video.beeline.tv/live/d/channel321.isml/manifest-stb.mpd
 #EXTINF:-1 tvg-id="plex.tv.ACCDN.plex" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.ACL.Cornhole.TV.plex" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ACL Cornhole TV
@@ -6374,8 +6384,6 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-logo="https://i.imgur.com/HiBrysh.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-#EXTINF:-1 tvg-id="FanDuel.TV.us" tvg-logo="https://i.imgur.com/YPHrFU0.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FanDuel TV
-http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 #EXTINF:-1 tvg-id="FITE.TV.Dummy.us" tvg-logo="https://i.imgur.com/ESV6qgH.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FITE 24/7
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="NO:.FloHockey.24/7.be" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FloHockey
@@ -6389,10 +6397,14 @@ https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playl
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d30c91fc65458789b84209d3fa22e4/cenc.mpd
 #EXTINF:-1 tvg-id="FS1.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/fox-sports-1-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-id="FS2.HD.us2" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/fox-sports-2-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fox Sports 2
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.FTF.Sports.plex" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",FTF Sports
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Fubo.Sports.Network.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Fubo Sports Network
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=512&h=270" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Golf Channel
+https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
 #EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",HBCU-GO Sports
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.HBO.Boxing.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/united-states/hbo-boxing-us.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",HBO BOXING
@@ -6402,8 +6414,6 @@ https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
 #EXTINF:-1 tvg-id="LacrosseTV.us" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Lacrosse TV
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="MLB.Network.HD.us2" tvg-logo="https://i.imgur.com/sA5V39D.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",MLB Network
-http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
 #EXTINF:-1 tvg-id="65c69b683ba51e00084534a3" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Monster Jam
 https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="NBA.TV.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",NBA TV
@@ -6435,7 +6445,7 @@ https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadi
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-logo="https://i.imgur.com/tsljAnY.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Tennis.Channel.2.plex" tvg-logo="https://logo-coocaa.vercel.app/logo/international/tennis-channel-2.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Tennis Channel 2
-https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="99951369" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",Unbeaten
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="5e20b730f2f8d5003d739db7-621670feab2095ca85353ad4" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669890fbac4421ebc533650/images/logo_20231219_224405_58.png" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺Coocaa Sports📺",XFC TV
