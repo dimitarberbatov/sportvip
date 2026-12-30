@@ -2271,24 +2271,14 @@ https://vmttv.dpdns.org/tv360/?id=vtv10
 
 =======================================
 
-#EXTINF:-1 tvg-id="onviegiaitri" group-title="📺VTVcab📺" tvg-logo="https://i.ytimg.com/vi/fyT_xa-g-Pk/hq720.jpg", ON Vie Giải Trí
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-1-vie-giai-tri-hd
-#EXTINF:-1 tvg-id="onphimviet" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/ONPHIMVIET.png", ON Phim Việt
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd
+
 #EXTINF:-1 tvg-id="onsports" group-title="📺VTVcab📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/16.png", On Sports 50fps
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM2/THETHAO_HD/manifest.mpd
-#EXTINF:-1 tvg-id="onmovies" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onmovies.png", On Movies - You TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-4-on-movies
-#EXTINF:-1 tvg-id="onechannel" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onechannel.png", ON E- Channel
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-5-e-channel-hd
+
 #EXTINF:-1 tvg-id="onsportsplus" group-title="📺VTVcab📺" tvg-logo="https://assets-vtvcab.gviet.vn/images/hq/posters/onsportscongmoi1.jpg", ON SPORTS+ 
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2297,56 +2287,85 @@ https://vmttv.dpdns.org/tv360/?id=vtvcab-5-e-channel-hd
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339,4e619c5b54494762b131f65fc34a885b:676d9f5a28d409d7d601514baa147c9d
 https://livevlisctcdnw.seenow.vn/livesnv2/HAY_TV/manifest.mpd
 https://livevliatmcdw.seenow.vn/live/data8/HAY_TV/Live_DASHDRM/HAY_TV.mpd
-#EXTINF:-1 tvg-id="ono2tv" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/ono2tv.png", On O2TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=o2tv
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#EXTINF:-1 tvg-id="onbibi" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onbibi.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=205&time=${start}&offset=${duration}", On BiBi
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-8-bi-bi-sd
-#EXTINF:-1 tvg-id="oninfotv" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/oninfotv.png" catchup="default" catchup-days="2" catchup-source="http://sv.cvtv.xyz:3000/mytvod.m3u8?id=437&time=${start}&offset=${duration}", ON Info TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-9-infotv-hd
-#EXTINF:-1 tvg-id="oncine" group-title="📺VTVcab📺" tvg-logo="https://i.ytimg.com/vi/rwhsuTvSXxo/maxresdefault.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab10-on-cine/${start}/${offset}", ON Cine
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab10-on-cine-hd
-#EXTINF:-1 tvg-id="onstyle" group-title="📺VTVcab📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/onstyle.png" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab12-style-tv/${start}/${offset}", ON Style TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab-12-styletv-hd
-#EXTINF:-1 tvg-id="onmusic" group-title="📺VTVcab📺" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/07/20/10/1689822524259/0f3a4d1ebfaf_640_360.png" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab15/${start}/${offset}", On Music
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab15-on-music
+
 #EXTINF:-1 tvg-id="onfootball" group-title="📺VTVcab📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/26.png", On Football 50fps
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inpustream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74ab34e600004dce9d96825059bc2745:b6f8a710e2d642aaa0a54fd7514a1348
 https://livevliatmcdw.seenow.vn/live/data8/BONGDA_HD/Live_DASHDRM/BONGDA_HD.mpd
-#EXTINF:-1 tvg-id="ontrending" group-title="📺VTVcab📺" tvg-logo="https://i.ibb.co/k1ccQNr/vcab17.webp", ON TRENDING TV
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab17-trending-tv
+
 #EXTINF:-1 tvg-id="onsportsnews" group-title="📺VTVcab📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/28.png", On Sports News 50fps
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inpustream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/THETHAO_TINTUC_HD/manifest.mpd
-#EXTINF:-1 tvg-id="onviedramas" group-title="📺VTVcab📺" tvg-logo="https://i.ytimg.com/vi/4SqDlPT8oEI/maxresdefault.jpg" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vie-dramas-hd/${start}/${offset}", ON Vie Dramas
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=vtvcab19-vie-dramas
-#EXTINF:-1 tvg-id="onvfamily" type="stream" group-title="📺VTVcab📺" tvg-logo="https://i.ibb.co/HHfL7Dq/cocab20.webp", ON V Family
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=vtvcab-20-v-family-hd
-#EXTINF:-1 tvg-id="onkids" group-title="📺VTVcab📺" tvg-logo="https://assets-vtvcab.gviet.vn/images/v2/channel/20220613/2022061306/onkids5_1675158859.webp" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab21-cartoon-kid/${start}/${offset}", On Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=vtvcab-21-cartoon-kids-hd
-#EXTINF:-1 tvg-id="onlife" group-title="📺VTVcab📺" tvg-logo="https://img-ali1.tv360.vn/image1/2023/07/19/09/1689732652862/f124f55c3587_640_360.png" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab22-life-tv/${start}/${offset}", On Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=vtvcab-22-life-tv-hd
-#EXTINF:-1 tvg-id="ongolf" group-title="📺VTVcab📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/33.png", On Golf
+
+#EXTINF:-1 tvg-id="onviegiaitri.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab1-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Vie Giải Trí
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/GIAITRI_TV_HD/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onphimviet.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab2-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Phim Việt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/PHIM_VIET/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onmovies.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab4-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Movies
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/VAN_HOA/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onechannel.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab5-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Echannel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/E_CHANNEL/sc-gaFEAQ/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ono2tv.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab7-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON O2TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/O2_TV/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onbibi.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab8-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON BiBi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/BIBI/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="oninfotv.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab9-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Info TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/INFO_TV/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="oncine.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab10-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Cine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/FILM_TV/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="ontrending.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab17-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Trending TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/YEAH1_TV/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onviedramas.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab19-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Vie DRAMAS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/D_DRAMAS_HD/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onvfamily.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab20-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON VFamily
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/VFAMILY/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="onlife.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab22-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referer=http://onsports.vn
+http://cdnet-cdn-01.onsports.vn/vtvcabvtvgo/LIFE_TV/sc-gaFEAQ/index.m3u8
+
+#EXTINF:-1 tvg-id="ongolf.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtvcab23-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺VTVcab📺",ON Golf
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
-
 
 ==================================
 
