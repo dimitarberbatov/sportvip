@@ -2473,61 +2473,61 @@ https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/WO/manifest.mpd
 
 ===========================================================
 
-#EXTINF:-1 tvg-id="htvthethao.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv-thethao-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV Thể Thao
+#EXTINF:-1 tvg-id="htvthethao.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv-thethao-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV Thể Thao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV-THETHAO-HD-1080p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv1.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv1-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV1
+#EXTINF:-1 tvg-id="htv1.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv1-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv2.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv2-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV2
+#EXTINF:-1 tvg-id="htv2.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv2-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV2-HD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv3.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv3-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV3
+#EXTINF:-1 tvg-id="htv3.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv3-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV3-SD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv4.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv4-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV4
+#EXTINF:-1 tvg-id="htv4.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv4-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=https://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv5.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv5-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV5
+#EXTINF:-1 tvg-id="htv5.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv5-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=https://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htv7.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv7-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV7
+#EXTINF:-1 tvg-id="htv7.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv7-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTV7-HD-1080p/chunks.m3u8
 
-#EXTINF:-1 tvg-id="htv9.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv9-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTV9
+#EXTINF:-1 tvg-id="htv9.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htv9-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTV9
 #EXTVLCOPT:http-referer=http://vtvdigital.vn
 http://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-htv9tv/playlist_720p.m3u8
 
-#EXTINF:-1 tvg-id="htvcgiadinh.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-giadinh-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTVC Gia Ðình
+#EXTINF:-1 tvg-id="htvcgiadinh.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-giadinh-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTVC Gia Ðình
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTVC-GIADINH-HD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htvcphim.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-phim-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTVC Phim
+#EXTINF:-1 tvg-id="htvcphim.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-phim-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTVC Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTVC-PHIM-HD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htvcphunu.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-phunu-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTVC Phụ Nữ
+#EXTINF:-1 tvg-id="htvcphunu.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-phunu-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTVC Phụ Nữ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTVC-PHUNU-HD-ABR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="htvcplus.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-plus-vn.webp" group-logo="https://logo-coocaa.vercel.app/logo/coocaa.png" group-title="📺HTV & HTVC📺",HTVC+
+#EXTINF:-1 tvg-id="htvcplus.vn" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/htvc-plus-vn.webp" group-logo="" group-title="📺HTV & HTVC📺",HTVC+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
 #EXTVLCOPT:http-referer=http://htvc.com.vn
 https://1011154949.vnns.net/CDN-FPT/HTVC-PLUS-HD-ABR/playlist.m3u8
