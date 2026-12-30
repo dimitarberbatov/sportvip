@@ -2242,32 +2242,56 @@ https://qipmgzougxliv.vcdn.cloud/app/stream/master.m3u8
 =========================================
 
 
-#EXTINF:-1 tvg-id="vtv1hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/1.png", VTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=2
-#EXTINF:-1 tvg-id="vtv2hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/2.png", VTV2
-https://vmttv.dpdns.org/tv360/?id=vtv2
-#EXTINF:-1 tvg-id="vtv3hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/3.png", VTV3
+#EXTINF:-1 tvg-id="vtv1.vn" tvg-name="VTV1" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv1-vn.webp" group-logo="" group-title="📺VTV📺",VTV1
+https://vmttv.dpdns.org/tv360/?id=vtv1
+
+#EXTINF:-1 tvg-id="vtv2.vn" tvg-name="VTV2" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv2-vn.webp" group-logo="" group-title="📺VTV📺",VTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=http://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv2__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv3.vn" tvg-name="VTV3" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv3-vn.webp" group-logo="" group-title="📺VTV📺",VTV3
 https://vmttv.dpdns.org/tv360/?id=vtv3
-#EXTINF:-1 tvg-id="vtv4hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/4.png" , VTV4
+
+#EXTINF:-1 tvg-id="vtv4.vn" tvg-name="VTV4" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv4-vn.webp" group-logo="" group-title="📺VTV📺",VTV4
 https://vmttv.dpdns.org/tv360/?id=vtv4
-#EXTINF:-1 tvg-id="vietnamtoday" group-title="📺VTV📺" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/VietnamToday.jpg", Vietnam Today
-https://freem3u.xyz/api/live/play.m3u8?vid=9951
-#EXTINF:-1 tvg-id="vtv5hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/5.png" , VTV5
-https://freem3u.xyz/api/live/play.m3u8?vid=110
-#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/6.png", VTV5 Tây Nam Bộ
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
-#EXTINF:-1 tvg-id="vtv5hdtn" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/7.png", VTV5 Tây Nguyên
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
-#EXTINF:-1 tvg-id="vtv6hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/8.png", VTV6
-https://vmttv.dpdns.org/tv360/mpd.php?id=10043
-#EXTINF:-1 tvg-id="vtv7hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/9.png", VTV7
+
+#EXTINF:-1 tvg-id="vtv5.vn" tvg-name="VTV5" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv5-vn.webp" group-logo="" group-title="📺VTV📺",VTV5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=https://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv5taynambo.vn" tvg-name="VTV5 tây nam bộ" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv5tnb-vn.webp" group-logo="" group-title="📺VTV📺",VTV5 Tây Nam Bộ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=https://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5tnb__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv5taynguyen.vn" tvg-name="VTV5 tây nguyên" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv5tn-vn.webp" group-logo="" group-title="📺VTV📺",VTV5 Tây Nguyên
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=https://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5tn__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv6.vn" tvg-name="VTV6" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv6-vn.webp" group-logo="" group-title="📺VTV📺",VTV6
+https://vmttv.dpdns.org/tv360/?id=vtv6
+
+#EXTINF:-1 tvg-id="vtv7.vn" tvg-name="VTV7" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv7-vn.webp" group-logo="" group-title="📺VTV📺",VTV7
 https://vmttv.dpdns.org/tv360/?id=vtv7
-#EXTINF:-1 tvg-id="vtv8hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/10.png" catchup="default" catchup-days="2", VTV8
-https://vmttv.dpdns.org/tv360/?id=vtv8
-#EXTINF:-1 tvg-id="vtv9hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/11.png", VTV9
-https://vmttv.dpdns.org/tv360/?id=vtv9
-#EXTINF:-1 tvg-id="vtv10hd" group-title="📺VTV📺" tvg-logo="https://r2.epg.io.vn/2026-09-17/12.png", VTV10
-https://vmttv.dpdns.org/tv360/?id=vtv10
+
+#EXTINF:-1 tvg-id="vtv8.vn" tvg-name="VTV8" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv8-vn.webp" group-logo="" group-title="📺VTV📺",VTV8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=http://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv8__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv9.vn" tvg-name="VTV9" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv9-vn.webp" group-logo="" group-title="📺VTV📺",VTV9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=http://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9__vtv1080p-h264/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv10.vn" tvg-name="VTV10" tvg-logo="https://logo-coocaa.vercel.app/logo/vietnam/vtv10-vn.webp" group-logo="" group-title="📺VTV📺",VTV10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:125.0) Gecko/20100101 Firefox/125.0
+#EXTVLCOPT:http-referer=http://vtvdigital.vn
+http://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10__vtv1080p-h264/index.m3u8
+
 
 =======================================
 
